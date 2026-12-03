@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 250" role="img" aria-label="MRR vs pulse on-time: MRR versus pulse duration">
+<style>text{font-family:Inter,Arial,sans-serif;fill:#222}.t{font-size:13px;font-weight:700}.a{font-size:11.5px}.n{font-size:10.5px;fill:#444}</style>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<rect width="340" height="250" fill="#fff"/>
+<text x="52" y="18" class="t">MRR vs pulse on-time</text>
+<line x1="52" y1="202" x2="330" y2="202" stroke="#222" stroke-width="1.4" marker-end="url(#ar)"/>
+<line x1="52" y1="202" x2="52" y2="22" stroke="#222" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="322" y="236" text-anchor="end" class="a">pulse duration →</text>
+<text transform="translate(16,202)rotate(-90)" class="a">MRR →</text>
+<line x1="111.4" y1="202" x2="111.4" y2="30" stroke="#888" stroke-dasharray="4 3"/>
+<text x="115.4" y="193.4" class="n">optimum</text>
+<polyline points="57.4,83.1 60.6,79.5 63.9,76.0 67.1,72.6 70.4,69.4 73.6,66.3 76.8,63.3 80.1,60.6 83.3,58.1 86.6,55.8 89.8,53.8 93.0,52.0 96.3,50.5 99.5,49.2 102.8,48.3 106.0,47.6 109.2,47.3 112.5,47.2 115.7,47.5 119.0,48.0 122.2,48.9 125.4,50.0 128.7,51.4 131.9,53.1 135.2,55.1 138.4,57.3 141.6,59.8 144.9,62.4 148.1,65.3 151.4,68.3 154.6,71.5 157.8,74.9 161.1,78.3 164.3,81.9 167.6,85.6 170.8,89.3 174.0,93.1 177.3,96.9 180.5,100.6 183.8,104.4 187.0,108.2 190.2,111.9 193.5,115.5 196.7,119.1 200.0,122.6 203.2,126.0 206.4,129.3 209.7,132.5 212.9,135.5 216.2,138.5 219.4,141.3 222.6,143.9 225.9,146.5 229.1,148.9 232.4,151.1 235.6,153.3 238.8,155.3 242.1,157.1 245.3,158.9 248.6,160.5 251.8,162.0 255.0,163.4 258.3,164.7 261.5,165.9 264.8,166.9 268.0,167.9 271.2,168.8 274.5,169.6 277.7,170.4 281.0,171.0 284.2,171.6 287.4,172.2 290.7,172.7 293.9,173.1 297.2,173.5 300.4,173.8 303.6,174.1 306.9,174.4 310.1,174.7 313.4,174.9 316.6,175.0" fill="none" stroke="#b4441c" stroke-width="2.4"/>
+<text x="6" y="247" class="n" style="font-size:9.5px;fill:#777">Jain Fig 7.12a</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 250" role="img" aria-label="ECDM: current vs voltage: mean current versus applied voltage">
+<style>text{font-family:Inter,Arial,sans-serif;fill:#222}.t{font-size:13px;font-weight:700}.a{font-size:11.5px}.n{font-size:10.5px;fill:#444}</style>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<rect width="340" height="250" fill="#fff"/>
+<text x="52" y="18" class="t">ECDM: current vs voltage</text>
+<line x1="52" y1="202" x2="330" y2="202" stroke="#222" stroke-width="1.4" marker-end="url(#ar)"/>
+<line x1="52" y1="202" x2="52" y2="22" stroke="#222" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="322" y="236" text-anchor="end" class="a">applied voltage →</text>
+<text transform="translate(16,202)rotate(-90)" class="a">mean current →</text>
+<line x1="173.5" y1="202" x2="173.5" y2="30" stroke="#888" stroke-dasharray="4 3"/>
+<text x="177.5" y="193.4" class="n">critical V</text>
+<polyline points="57.4,195.1 60.6,191.0 63.9,186.9 67.1,182.7 70.4,178.6 73.6,174.5 76.8,170.4 80.1,166.2 83.3,162.1 86.6,158.0 89.8,153.8 93.0,149.7 96.3,145.6 99.5,141.5 102.8,137.3 106.0,133.2 109.2,129.1 112.5,124.9 115.7,120.8 119.0,116.7 122.2,112.6 125.4,108.4 128.7,104.3 131.9,100.2 135.2,96.0 138.4,91.9 141.6,87.8 144.9,83.7 148.1,79.5 151.4,75.4 154.6,71.3 157.8,67.2 161.1,63.0 164.3,58.9 167.6,54.8 170.8,50.6 174.0,48.0 177.3,52.5 180.5,57.0 183.8,61.6 187.0,66.1 190.2,70.7 193.5,75.2 196.7,79.7 200.0,84.3 203.2,88.8 206.4,93.4 209.7,97.9 212.9,102.4 216.2,103.8 219.4,103.4 222.6,103.1 225.9,102.8 229.1,102.5 232.4,102.2 235.6,101.9 238.8,101.6 242.1,101.3 245.3,101.0 248.6,100.7 251.8,100.3 255.0,100.0 258.3,99.7 261.5,99.4 264.8,99.1 268.0,98.8 271.2,98.5 274.5,98.2 277.7,97.9 281.0,97.6 284.2,97.3 287.4,96.9 290.7,96.6 293.9,96.3 297.2,96.0 300.4,95.7 303.6,95.4 306.9,95.1 310.1,94.8 313.4,94.5 316.6,94.2" fill="none" stroke="#b4441c" stroke-width="2.4"/>
+<text x="65.5" y="55.800000000000004" class="n">electrolysis</text>
+<text x="227.5" y="116.0" class="n">discharges</text>
+<text x="6" y="247" class="n" style="font-size:9.5px;fill:#777">Wüthrich &amp; Fascio (2005)</text>
+</svg>

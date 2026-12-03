@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 250" role="img" aria-label="AFM: removal vs media viscosity: material removed versus media viscosity (LV → HMV)">
+<style>text{font-family:Inter,Arial,sans-serif;fill:#222}.t{font-size:13px;font-weight:700}.a{font-size:11.5px}.n{font-size:10.5px;fill:#444}</style>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<rect width="340" height="250" fill="#fff"/>
+<text x="52" y="18" class="t">AFM: removal vs media viscosity</text>
+<line x1="52" y1="202" x2="330" y2="202" stroke="#222" stroke-width="1.4" marker-end="url(#ar)"/>
+<line x1="52" y1="202" x2="52" y2="22" stroke="#222" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="322" y="236" text-anchor="end" class="a">media viscosity (LV → HMV) →</text>
+<text transform="translate(16,202)rotate(-90)" class="a">material removed →</text>
+<polyline points="57.4,182.6 60.6,172.0 63.9,162.1 67.1,152.9 70.4,144.4 73.6,136.4 76.8,129.0 80.1,122.2 83.3,115.8 86.6,109.8 89.8,104.3 93.0,99.1 96.3,94.3 99.5,89.8 102.8,85.7 106.0,81.8 109.2,78.2 112.5,74.9 115.7,71.7 119.0,68.8 122.2,66.1 125.4,63.6 128.7,61.3 131.9,59.1 135.2,57.1 138.4,55.2 141.6,53.5 144.9,51.8 148.1,50.3 151.4,48.9 154.6,47.6 157.8,46.4 161.1,45.2 164.3,44.2 167.6,43.2 170.8,42.3 174.0,41.4 177.3,40.6 180.5,39.9 183.8,39.2 187.0,38.6 190.2,38.0 193.5,37.4 196.7,36.9 200.0,36.4 203.2,36.0 206.4,35.6 209.7,35.2 212.9,34.8 216.2,34.5 219.4,34.2 222.6,33.9 225.9,33.6 229.1,33.4 232.4,33.1 235.6,32.9 238.8,32.7 242.1,32.5 245.3,32.3 248.6,32.2 251.8,32.0 255.0,31.9 258.3,31.8 261.5,31.6 264.8,31.5 268.0,31.4 271.2,31.3 274.5,31.2 277.7,31.1 281.0,31.1 284.2,31.0 287.4,30.9 290.7,30.9 293.9,30.8 297.2,30.7 300.4,30.7 303.6,30.6 306.9,30.6 310.1,30.6 313.4,30.5 316.6,30.5" fill="none" stroke="#b4441c" stroke-width="2.4"/>
+<text x="6" y="247" class="n" style="font-size:9.5px;fill:#777">Jain Fig 4.8b</text>
+</svg>

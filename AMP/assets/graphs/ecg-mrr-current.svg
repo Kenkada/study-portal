@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 250" role="img" aria-label="ECG: MRR vs current density: MRR (and finish) versus current density">
+<style>text{font-family:Inter,Arial,sans-serif;fill:#222}.t{font-size:13px;font-weight:700}.a{font-size:11.5px}.n{font-size:10.5px;fill:#444}</style>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<rect width="340" height="250" fill="#fff"/>
+<text x="52" y="18" class="t">ECG: MRR vs current density</text>
+<line x1="52" y1="202" x2="330" y2="202" stroke="#222" stroke-width="1.4" marker-end="url(#ar)"/>
+<line x1="52" y1="202" x2="52" y2="22" stroke="#222" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="322" y="236" text-anchor="end" class="a">current density →</text>
+<text transform="translate(16,202)rotate(-90)" class="a">MRR (and finish) →</text>
+<polyline points="57.4,190.5 60.6,188.7 63.9,187.0 67.1,185.2 70.4,183.5 73.6,181.7 76.8,179.9 80.1,178.2 83.3,176.4 86.6,174.7 89.8,172.9 93.0,171.2 96.3,169.4 99.5,167.7 102.8,165.9 106.0,164.2 109.2,162.4 112.5,160.7 115.7,158.9 119.0,157.1 122.2,155.4 125.4,153.6 128.7,151.9 131.9,150.1 135.2,148.4 138.4,146.6 141.6,144.9 144.9,143.1 148.1,141.4 151.4,139.6 154.6,137.8 157.8,136.1 161.1,134.3 164.3,132.6 167.6,130.8 170.8,129.1 174.0,127.3 177.3,125.6 180.5,123.8 183.8,122.1 187.0,120.3 190.2,118.5 193.5,116.8 196.7,115.0 200.0,113.3 203.2,111.5 206.4,109.8 209.7,108.0 212.9,106.3 216.2,104.5 219.4,102.8 222.6,101.0 225.9,99.2 229.1,97.5 232.4,95.7 235.6,94.0 238.8,92.2 242.1,90.5 245.3,88.7 248.6,87.0 251.8,85.2 255.0,83.5 258.3,81.7 261.5,79.9 264.8,78.2 268.0,76.4 271.2,74.7 274.5,72.9 277.7,71.2 281.0,69.4 284.2,67.7 287.4,65.9 290.7,64.2 293.9,62.4 297.2,60.7 300.4,58.9 303.6,57.1 306.9,55.4 310.1,53.6 313.4,51.9 316.6,50.1" fill="none" stroke="#b4441c" stroke-width="2.4"/>
+<text x="6" y="247" class="n" style="font-size:9.5px;fill:#777">Jain p.285</text>
+</svg>

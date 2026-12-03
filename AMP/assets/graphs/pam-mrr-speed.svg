@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 250" role="img" aria-label="PAM: MRR vs traverse speed: volumetric MRR versus surface (traverse) speed">
+<style>text{font-family:Inter,Arial,sans-serif;fill:#222}.t{font-size:13px;font-weight:700}.a{font-size:11.5px}.n{font-size:10.5px;fill:#444}</style>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<rect width="340" height="250" fill="#fff"/>
+<text x="52" y="18" class="t">PAM: MRR vs traverse speed</text>
+<line x1="52" y1="202" x2="330" y2="202" stroke="#222" stroke-width="1.4" marker-end="url(#ar)"/>
+<line x1="52" y1="202" x2="52" y2="22" stroke="#222" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="322" y="236" text-anchor="end" class="a">surface (traverse) speed →</text>
+<text transform="translate(16,202)rotate(-90)" class="a">volumetric MRR →</text>
+<line x1="173.5" y1="202" x2="173.5" y2="30" stroke="#888" stroke-dasharray="4 3"/>
+<text x="177.5" y="193.4" class="n">max</text>
+<polyline points="57.4,159.6 60.6,157.1 63.9,154.5 67.1,151.7 70.4,148.8 73.6,145.7 76.8,142.4 80.1,139.0 83.3,135.4 86.6,131.7 89.8,127.9 93.0,123.9 96.3,119.9 99.5,115.7 102.8,111.5 106.0,107.3 109.2,103.0 112.5,98.7 115.7,94.4 119.0,90.2 122.2,86.0 125.4,81.9 128.7,78.0 131.9,74.1 135.2,70.5 138.4,67.0 141.6,63.7 144.9,60.7 148.1,57.9 151.4,55.4 154.6,53.3 157.8,51.4 161.1,49.8 164.3,48.7 167.6,47.8 170.8,47.3 174.0,47.2 177.3,47.4 180.5,48.1 183.8,49.0 187.0,50.3 190.2,52.0 193.5,53.9 196.7,56.2 200.0,58.8 203.2,61.7 206.4,64.8 209.7,68.1 212.9,71.7 216.2,75.4 219.4,79.3 222.6,83.3 225.9,87.4 229.1,91.6 232.4,95.9 235.6,100.1 238.8,104.4 242.1,108.7 245.3,112.9 248.6,117.1 251.8,121.2 255.0,125.2 258.3,129.2 261.5,132.9 264.8,136.6 268.0,140.1 271.2,143.5 274.5,146.7 277.7,149.8 281.0,152.7 284.2,155.4 287.4,158.0 290.7,160.4 293.9,162.7 297.2,164.8 300.4,166.7 303.6,168.5 306.9,170.2 310.1,171.7 313.4,173.1 316.6,174.4" fill="none" stroke="#b4441c" stroke-width="2.4"/>
+<text x="6" y="247" class="n" style="font-size:9.5px;fill:#777">Jain p.211</text>
+</svg>

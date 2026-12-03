@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 250" role="img" aria-label="Electrode wear vs pulse on-time: relative electrode wear versus pulse duration">
+<style>text{font-family:Inter,Arial,sans-serif;fill:#222}.t{font-size:13px;font-weight:700}.a{font-size:11.5px}.n{font-size:10.5px;fill:#444}</style>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
+<rect width="340" height="250" fill="#fff"/>
+<text x="52" y="18" class="t">Electrode wear vs pulse on-time</text>
+<line x1="52" y1="202" x2="330" y2="202" stroke="#222" stroke-width="1.4" marker-end="url(#ar)"/>
+<line x1="52" y1="202" x2="52" y2="22" stroke="#222" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="322" y="236" text-anchor="end" class="a">pulse duration →</text>
+<text transform="translate(16,202)rotate(-90)" class="a">relative electrode wear →</text>
+<polyline points="57.4,37.7 60.6,42.2 63.9,46.5 67.1,50.7 70.4,54.7 73.6,58.7 76.8,62.5 80.1,66.2 83.3,69.8 86.6,73.3 89.8,76.7 93.0,80.0 96.3,83.2 99.5,86.3 102.8,89.3 106.0,92.3 109.2,95.1 112.5,97.9 115.7,100.5 119.0,103.1 122.2,105.6 125.4,108.1 128.7,110.4 131.9,112.7 135.2,115.0 138.4,117.1 141.6,119.2 144.9,121.3 148.1,123.3 151.4,125.2 154.6,127.0 157.8,128.9 161.1,130.6 164.3,132.3 167.6,134.0 170.8,135.6 174.0,137.1 177.3,138.6 180.5,140.1 183.8,141.5 187.0,142.9 190.2,144.2 193.5,145.5 196.7,146.8 200.0,148.0 203.2,149.2 206.4,150.4 209.7,151.5 212.9,152.6 216.2,153.6 219.4,154.7 222.6,155.6 225.9,156.6 229.1,157.5 232.4,158.5 235.6,159.3 238.8,160.2 242.1,161.0 245.3,161.8 248.6,162.6 251.8,163.4 255.0,164.1 258.3,164.8 261.5,165.5 264.8,166.2 268.0,166.8 271.2,167.5 274.5,168.1 277.7,168.7 281.0,169.2 284.2,169.8 287.4,170.4 290.7,170.9 293.9,171.4 297.2,171.9 300.4,172.4 303.6,172.8 306.9,173.3 310.1,173.7 313.4,174.2 316.6,174.6" fill="none" stroke="#b4441c" stroke-width="2.4"/>
+<text x="6" y="247" class="n" style="font-size:9.5px;fill:#777">Jain Fig 7.12c</text>
+</svg>

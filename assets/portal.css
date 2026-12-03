@@ -189,6 +189,11 @@ table.wide { min-width: 38rem; }
   .katex-display .katex .tag { position: static !important; display: block; text-align: right; margin-top: .1rem; font-size: .85em; color: var(--ink-3); }
   .katex-display .katex .katex-html { text-align: center; }
 }
+.graphs { display: grid; gap: .9rem; grid-template-columns: 1fr; margin: 1rem 0 1.5rem; }
+@media (min-width: 640px) { .graphs { grid-template-columns: 1fr 1fr; } }
+.graphs figure { margin: 0; }
+.graphs figcaption { font-size: .8rem; }
+.graphs figure a.zoom::after { display: none; }
 figure a.zoom { display: block; position: relative; }
 figure a.zoom::after {
   content: "tap to enlarge"; position: absolute; right: .4rem; bottom: .3rem;
