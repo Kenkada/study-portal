@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ECAM and ECDM · AMP Unit 4</title>
+<meta name="description" content="Electrochemical arc machining and electrochemical discharge machining: principles, the gas film, critical voltage, parameters, applications and limits.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/portal.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+</head>
+<body data-course="amp" data-lesson="0015">
+<header class="topbar">
+  <nav class="crumbs"><a href="../../index.html">Portal</a><span class="sep">/</span><a href="../index.html">AMP</a><span class="sep">/</span><span>Unit 4 · L15</span></nav>
+  <span class="spacer"></span>
+  <a class="pill" href="../reference/unit45-formula-sheet.html">Formulas</a>
+</header>
+<main>
+<p class="kicker">Unit 4 · Lesson 15 · ~20 min</p>
+<h1>ECAM and ECDM: when electrolysis meets sparks</h1>
+<p class="lede">Put a spark into an electrolyte and two things happen at once: metal dissolves and metal melts. ECAM uses this on conductive work; ECDM uses a gas film to spark even on glass.</p>
+<div class="meta"><span class="chip exam">End-sem 2025 Q4(b)</span><span class="chip">CO4</span></div>
+
+<div class="callout warn"><span class="label">Source note</span>
+<p>Neither of your books covers ECAM or ECDM. This lesson follows the research literature: Wüthrich &amp; Fascio's review of ECDM (Int. J. Machine Tools &amp; Manufacture 45, 2005, 1095–1108) and ECAM work by Khayry and De Silva (Edinburgh). Treat the numbers as typical, not fixed.</p></div>
+
+<div class="callout key"><span class="label">Your win today</span>
+<p>Explain the principle of each, say what work each can machine, sketch ECDM, and list parameters, applications and limits.</p></div>
+
+<h2>ECAM: electrochemical arc machining</h2>
+<p><strong>Principle.</strong> Pulsed DC is applied between a cathode tool and a conductive anode workpiece with electrolyte flowing in the gap. During each pulse, the work first dissolves electrochemically (as in ECM). Gas generated in the gap then breaks down and <strong>arcs or sparks</strong> erode material thermally (as in EDM). Both mechanisms remove metal in the same pulse.</p>
+<ul>
+<li><strong>Why:</strong> combine ECM's high MRR and stress-free finish with EDM's ability to keep going when the gap fills with gas. A patent on the process describes it as combining EDM's accuracy with ECM's removal rate and finish.</li>
+<li><strong>Equipment:</strong> pulsed DC supply, electrolyte (e.g. NaCl) supply and filtration, tool feed, gap monitoring.</li>
+<li><strong>Parameters:</strong> voltage, pulse on/off time, electrolyte concentration and flow, feed rate.</li>
+<li><strong>Applications:</strong> fast drilling, die sinking and shaping of hard conductive alloys.</li>
+<li><strong>Limits:</strong> arcs leave a thin recast/HAZ; tool wear from arcing; process control harder than ECM or EDM.</li>
+</ul>
+
+<h2>ECDM: electrochemical discharge machining</h2>
+<figure><div class="sheet"><img src="../assets/diagrams/ecdm.svg" alt="ECDM: tool cathode in alkaline electrolyte above glass work, hydrogen gas film with sparks around the tool tip, large counter anode."></div>
+<figcaption>ECDM (also called spark-assisted chemical engraving).</figcaption></figure>
+<ol class="steps">
+<li>A small <strong>tool cathode</strong> and a much larger <strong>counter anode</strong> are dipped in an alkaline electrolyte (NaOH or KOH). The <strong>workpiece sits below the tool</strong> and is <strong>not</strong> part of the circuit.</li>
+<li>Electrolysis produces hydrogen bubbles at the small cathode. As voltage rises they merge into an insulating <strong>gas film</strong> around the tool tip.</li>
+<li>Above a <strong>critical voltage</strong>, discharges jump across the gas film.</li>
+<li>Discharge heat melts or softens the nearby glass; the hot alkaline electrolyte also <strong>etches</strong> it chemically. Material is removed by both.</li>
+</ol>
+<p>Gas film thickness is the main factor governing discharges; thinner, more stable films give more repeatable machining (Wüthrich &amp; Hof, 2006).</p>
+<ul>
+<li><strong>Parameters:</strong> supply voltage (above critical), electrolyte type and concentration, tool material and size, tool feed or gravity feed, pulse vs DC, tool rotation.</li>
+<li><strong>Applications:</strong> micro-holes and channels in <strong>glass, quartz and ceramics</strong> for microfluidics and MEMS.</li>
+<li><strong>Limits:</strong> low MRR; hole depth limited by poor electrolyte flushing; heat-affected zones and microcracks in glass; tool wear.</li>
+</ul>
+
+<div class="table-wrap"><table class="wide compare">
+<thead><tr><th>Aspect</th><th>ECAM</th><th>ECDM</th></tr></thead>
+<tbody>
+<tr><td>Work</td><td>Conductive metals</td><td>Non-conductive glass, ceramics (also metals)</td></tr>
+<tr><td>Workpiece in circuit?</td><td>Yes (anode)</td><td>No; counter electrode is anode</td></tr>
+<tr><td>Mechanisms</td><td>ECD + arc/spark erosion</td><td>Discharge melting + chemical etching</td></tr>
+<tr><td>Scale</td><td>Macro shaping, drilling</td><td>Micro holes and channels</td></tr>
+</tbody></table></div>
+
+<h2>Practise</h2>
+<div class="recall" data-id="l15-r1">
+<p class="q"><span class="marks">3 marks</span>Explain how ECDM can machine glass, which is an insulator.</p>
+<div class="model">
+<p>The glass is not an electrode. Current flows between a small tool cathode and a large anode through alkaline electrolyte. Hydrogen from electrolysis forms an insulating gas film around the tool tip; above the critical voltage, sparks cross this film. Their heat melts/softens the glass right under the tool, and hot NaOH/KOH etches it. So removal = thermal + chemical, without the glass conducting.</p>
+</div></div>
+
+<h2>Quick check</h2>
+<div class="quiz">
+<p class="q">1. In ECDM, sparks occur across…</p>
+<ol class="opts">
+<li>The workpiece surface oxide</li>
+<li>The dielectric oil layer</li>
+<li>The counter electrode surface</li>
+<li data-correct>A hydrogen gas film</li>
+</ol>
+<p class="why">Hydrogen bubbles at the small cathode merge into a film; discharges cross it above the critical voltage.</p>
+</div>
+<div class="quiz">
+<p class="q">2. Which removes metal by both dissolution and arc erosion?</p>
+<ol class="opts">
+<li data-correct>ECAM</li>
+<li>LAM</li>
+<li>AWJM</li>
+<li>VAM</li>
+</ol>
+<p class="why">ECAM's pulses produce electrochemical dissolution and then arcs in the same gap.</p>
+</div>
+<div data-scoreboard></div>
+
+<div class="source"><span class="label">Primary source</span>
+R. Wüthrich and V. Fascio, "Machining of non-conducting materials using electrochemical discharge phenomenon – an overview", <em>Int. J. Machine Tools and Manufacture</em> 45 (2005) 1095–1108. For ECAM: De Silva, <em>Process developments in electrochemical arc machining</em>, PhD thesis, University of Edinburgh (1988).</div>
+<div class="ask"><strong>Ask your teacher:</strong> "What sets the critical voltage in ECDM?" or "Compare ECDM with laser drilling of glass."</div>
+
+<div class="done-box" data-done-slot></div>
+<nav class="pager">
+<a href="0014-electrochemical-grinding.html"><span>Previous</span>← Electrochemical grinding</a>
+<a class="next" href="0016-abrasive-water-jet-machining.html"><span>Next</span>Abrasive water jet machining →</a>
+</nav>
+</main>
+<script src="../../assets/learn.js"></script>
+</body>
+</html>

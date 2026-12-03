@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Units 4–5 Formula Sheet · AMP</title>
+<meta name="description" content="Formulas and worked-answer key for hybrid machining (Unit 4) and micromachining and advanced finishing (Unit 5).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/portal.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+</head>
+<body data-course="amp">
+<header class="topbar">
+  <nav class="crumbs"><a href="../../index.html">Portal</a><span class="sep">/</span><a href="../index.html">AMP</a><span class="sep">/</span><span>Units 4–5 formulas</span></nav>
+  <span class="spacer"></span>
+  <a class="pill" href="unit45-process-sheets.html">Process sheets</a>
+</header>
+<main>
+<p class="kicker">Reference · Units 4–5</p>
+<h1>Units 4–5 formula sheet</h1>
+<p class="lede">Fewer derivations than Unit 3, but every one here has appeared in a paper or underpins a numerical.</p>
+
+<h2>ECG (Faraday's law)</h2>
+<div class="formula">\[ \text{MRR}_{vol} = \frac{\eta\, I\, A}{Z\, F\, \rho}, \qquad F = 96{,}485\ \text{C/mol}; \quad \text{~90\% ECD + ~10\% abrasion} \]</div>
+
+<h2>AWJM</h2>
+<div class="formula">\[ v_w = C_v\sqrt{2P/\rho}, \quad Q = C_d\,\tfrac{\pi}{4}d^2 v_w, \quad P_{jet} = \tfrac12\rho Q v_w^2 = PQ, \quad v_{awj} = \frac{\dot m_w v_w}{\dot m_w + \dot m_a} \]</div>
+<p class="small">Depth of cut ∝ ṁ<sub>a</sub>v<sub>p</sub>² up to a critical abrasive flow rate; no cutting below the critical pressure (Jain Ch 6).</p>
+
+<h2>VAM</h2>
+<div class="formula">\[ \text{Tool–chip separation if } v_c < 2\pi f a \]</div>
+
+<h2>MAF (Jain Eqs 4.3–4.8)</h2>
+<div class="formula">\[ F_x = \tfrac{\pi D^3}{6}\kappa H\frac{\partial H}{\partial x}, \quad F_y = \tfrac{\pi D^3}{6}\kappa H\frac{\partial H}{\partial y} \]</div>
+<div class="formula">\[ P = \mu_0\frac{H_a^2}{4}\cdot\frac{3\pi(\mu_r-1)W}{3(2+\mu_r)+(\mu_r-1)W} \;\;(\propto H_a^2) \]</div>
+<div class="formula">\[ m = \Delta m\, n\, N \]
+\[ \Delta m = C\frac{\Delta f}{H_w\pi\tan\theta}\left(1-\frac{R_a}{R_{a0}}\right)v\,t \]</div>
+
+<h2>AFM</h2>
+<div class="formula">\[ F_s = \tau A, \quad W = F_s\,v\,t, \quad V_{removed} = W/u; \qquad C_d = \frac{\text{frequency}\times\text{time per stroke}}{\text{passage area}}\ \text{(active grains)} \]</div>
+
+<h2>CMP</h2>
+<div class="formula boxed">\[ \text{MRR} = k_p\,P\,V \quad \text{(Preston)} \]</div>
+
+<h2>Answer key</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Question</th><th class="num">Answer</th><th>Lesson</th></tr></thead>
+<tbody>
+<tr><td>End-sem 2025 Q4(c): jet velocity (350 MPa)</td><td class="num">836.7 m/s</td><td><a href="../lessons/0016-abrasive-water-jet-machining.html">L16</a></td></tr>
+<tr><td>Q4(c): flow rate (0.3 mm, C<sub>d</sub> 0.9)</td><td class="num">3.19 L/min</td><td>L16</td></tr>
+<tr><td>Q4(c): jet kinetic power</td><td class="num">18.6 kW</td><td>L16</td></tr>
+<tr><td>MSE 2025 Q2(b): AWJ velocity (3000 bar, 0.8 kg/min)</td><td class="num">242.7 m/s</td><td>L16</td></tr>
+<tr><td>ECG of iron, 300 A, η 0.9</td><td class="num">596 mm³/min</td><td><a href="../lessons/0014-electrochemical-grinding.html">L14</a></td></tr>
+<tr><td>VAM critical speed, 20 kHz, 5 µm</td><td class="num">37.7 m/min</td><td><a href="../lessons/0017-vibration-and-laser-assisted-machining.html">L17</a></td></tr>
+<tr><td>End-sem 2025 Q5(c): AFM work (assumed v = 0.1 m/s)</td><td class="num">480 J · 240 mm³</td><td><a href="../lessons/0020-abrasive-flow-machining.html">L20</a></td></tr>
+<tr><td>CMP, k<sub>p</sub> 10⁻¹³ Pa⁻¹, 35 kPa, 1 m/s</td><td class="num">210 nm/min</td><td><a href="../lessons/0023-chemical-mechanical-polishing.html">L23</a></td></tr>
+</tbody></table></div>
+</main>
+<script src="../../assets/learn.js"></script>
+</body>
+</html>

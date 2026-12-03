@@ -13,10 +13,10 @@
 <marker id="ai" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7b2cbf"/></marker></defs>
 <rect width="680" height="400" fill="#fff"/>
 <!-- vacuum chamber -->
-<rect x="20" y="40" width="460" height="230" rx="8" class="s" fill="#fbfbfb"/>
+<rect style="fill:#fbfbfb" x="20" y="40" width="460" height="230" rx="8" class="s"/>
 <text x="30" y="32" class="b">Vacuum chamber (~10⁻⁵–10⁻⁶ torr)</text>
 <!-- ion source -->
-<rect x="40" y="80" width="110" height="140" class="s" fill="#efe6f7"/>
+<rect style="fill:#efe6f7" x="40" y="80" width="110" height="140" class="s"/>
 <text x="50" y="100" class="b">Ion source</text>
 <path style="stroke:#c0392b" d="M60,130 l6,-10 l6,10 l6,-10 l6,10" class="s"/>
 <text x="50" y="150" class="sm">hot cathode</text>
@@ -44,7 +44,7 @@
 <text x="230" y="208" class="sm">broad Ar⁺ beam</text>
 <!-- mask + work -->
 <rect x="355" y="96" width="8" height="24" fill="#555"/><rect x="355" y="146" width="8" height="28" fill="#555"/><rect x="355" y="194" width="8" height="12" fill="#555"/>
-<rect x="363" y="92" width="34" height="118" class="s" fill="#d8d3c6"/>
+<rect style="fill:#d8d3c6" x="363" y="92" width="34" height="118" class="s"/>
 <text x="404" y="110" class="sm">mask</text>
 <text x="404" y="124" class="sm">(photoresist /</text>
 <text x="404" y="138" class="sm">low-yield C)</text>

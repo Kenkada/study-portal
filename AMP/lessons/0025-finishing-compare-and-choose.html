@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compare Finishing Processes · AMP Unit 5</title>
+<meta name="description" content="Unit 5 capstone: comparison of AFM, MAF, MRF, MRAFF, CMP, EEM and plasma-assisted polishing, with scenario drills.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/portal.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+</head>
+<body data-course="amp" data-lesson="0025">
+<header class="topbar">
+  <nav class="crumbs"><a href="../../index.html">Portal</a><span class="sep">/</span><a href="../index.html">AMP</a><span class="sep">/</span><span>Unit 5 · L25</span></nav>
+  <span class="spacer"></span>
+  <a class="pill" href="../reference/unit45-process-sheets.html">Formulas</a>
+</header>
+<main>
+<p class="kicker">Unit 5 · Lesson 25 · ~25 min · Exam drill</p>
+<h1>Compare and choose: advanced finishing processes</h1>
+<p class="lede">Seven finishing processes, three questions: what shape is the surface, what is the material, and how fine must it be?</p>
+<div class="meta"><span class="chip exam">Unit 5 · scenario and comparison questions</span></div>
+
+<div class="callout key"><span class="label">Your win today</span>
+<p>Tabulate all seven Unit 5 finishing processes from memory and pick one for any part with two reasons.</p></div>
+
+<h2>Master table</h2>
+<div class="table-wrap"><table class="wide">
+<thead><tr><th></th><th>AFM</th><th>MAF</th><th>MRF</th><th>MRAFF</th><th>CMP</th><th>EEM</th><th>PAP</th></tr></thead>
+<tbody>
+<tr><td><strong>Tool</strong></td><td>Viscoelastic abrasive putty</td><td>Magnetic abrasive brush</td><td>MR fluid ribbon on wheel</td><td>MR fluid extruded</td><td>Pad + chemical slurry</td><td>Ultrafine particles in water</td><td>Plasma + soft abrasive</td></tr>
+<tr><td><strong>Force control</strong></td><td>Extrusion pressure</td><td>Magnetic field</td><td>Magnetic field</td><td>Field + pressure</td><td>Down-force</td><td>No contact</td><td>Light polishing</td></tr>
+<tr><td><strong>Surfaces</strong></td><td>Internal passages, complex</td><td>Cylinders (in/out), flats</td><td>Optics, free-form</td><td>Internal passages</td><td>Flat wafers</td><td>Optics, flats</td><td>Flat crystals</td></tr>
+<tr><td><strong>Best finish</strong></td><td>~50 nm</td><td>~40 nm</td><td>sub-nm</td><td>~30 nm</td><td>nm, planar</td><td>atomic</td><td>~0.1 nm rms</td></tr>
+<tr><td><strong>Signature use</strong></td><td>Recast removal, dies, nozzles</td><td>Ceramic rollers, tubes, deburring</td><td>Precision lenses</td><td>Medical tubes, dies</td><td>IC planarisation</td><td>EUV mirrors</td><td>SiC wafers</td></tr>
+</tbody></table></div>
+<p class="small">Finishes: AFM, MAF from Jain (2002); MRAFF from Jha &amp; Jain (2008); PAP from Yamamura et al. (2011). MRF, CMP, EEM are qualitative.</p>
+
+<h2>Scenario drill</h2>
+<div class="recall" data-id="l25-s1"><p class="q">An EDM'd extrusion die has a 7 µm recast layer in its internal profile that must be removed before use.</p><div class="model"><p><strong>AFM</strong> (Jain Review Q9(a)): abrasive media flows through the die opening, removing the thin recast layer uniformly from inaccessible internal surfaces.</p></div></div>
+<div class="recall" data-id="l25-s2"><p class="q">Polish the outside of silicon nitride ceramic rollers to Ra &lt; 0.05 µm.</p><div class="model"><p><strong>MAF</strong>: magnetic abrasive brush with fine diamond on rotating cylinders; Jain reports Si₃N₄ finished from 0.45 to 0.04 µm. Work need not be magnetic.</p></div></div>
+<div class="recall" data-id="l25-s3"><p class="q">Correct figure errors of 50 nm on an aspheric telescope lens.</p><div class="model"><p><strong>MRF</strong>: deterministic sub-aperture polishing; CNC dwell time removes exactly the measured error.</p></div></div>
+<div class="recall" data-id="l25-s4"><p class="q">Planarise the oxide layer between copper interconnects on a 300 mm wafer.</p><div class="model"><p><strong>CMP</strong>: chemical softening plus abrasion; high spots removed first (Preston), giving global planarity.</p></div></div>
+<div class="recall" data-id="l25-s5"><p class="q">Damage-free atomically flat 4H-SiC power-device wafers.</p><div class="model"><p><strong>Plasma-assisted polishing</strong>: plasma oxidation softens SiC ~10×; CeO₂ removes only the oxide; ~0.1 nm rms without subsurface damage.</p></div></div>
+<div class="recall" data-id="l25-s6"><p class="q">Nanofinish the inside of a stainless-steel medical tube with controllable force.</p><div class="model"><p><strong>MRAFF</strong>: extrusion reaches the internal surface; the magnetic field sets the abrasive force; ~30 nm reported on stainless steel.</p></div></div>
+
+<h2>Interleaved quick-fire (Units 3–5)</h2>
+<div class="quiz">
+<p class="q">1. Deburr intersecting internal holes in a hydraulic valve body:</p>
+<ol class="opts"><li>CMP</li>
+<li>EEM</li>
+<li data-correct>AFM</li>
+<li>PAM</li>
+</ol>
+<p class="why">AFM media reaches internal intersections; this is the MSE 2025 Q4(a) scenario (Unit 2's ECD is the other good answer).</p>
+</div>
+<div class="quiz">
+<p class="q">2. Polish an X-ray mirror without any crystal damage:</p>
+<ol class="opts"><li>MAF</li>
+<li>AFM</li>
+<li>LBM</li>
+<li data-correct>EEM</li>
+</ol>
+<p class="why">Non-contact, atom-by-atom chemical removal.</p>
+</div>
+<div class="quiz">
+<p class="q">3. Sharpen carbide tool inserts without heat:</p>
+<ol class="opts"><li data-correct>ECG</li>
+<li>MRF</li>
+<li>CMP</li>
+<li>EBM</li>
+</ol>
+<p class="why">Unit 4: ECG dissolves most of the metal; no heat or burrs.</p>
+</div>
+<div data-scoreboard></div>
+
+<h2>Revision plan for Units 4–5</h2>
+<div class="callout exam"><span class="label">Spaced retrieval</span>
+<ul>
+<li><strong>Tomorrow:</strong> do only the Practise and scenario boxes in Lessons 13–25.</li>
+<li><strong>Day 3:</strong> the numericals on the <a href="../reference/unit45-formula-sheet.html">Units 4–5 formula sheet</a> without solutions.</li>
+<li><strong>Day 5:</strong> timed: End-sem 2025 Q4 and Q5 (all parts) in 40 minutes.</li>
+<li><strong>Before the exam:</strong> mix with the Unit 3 drill (Lesson 12).</li>
+</ul></div>
+
+<div class="source"><span class="label">Primary source</span>
+Lessons 19–24 and their sources; Jain Table 4.1 for the lapping/honing/MAF/AFM comparison.</div>
+<div class="ask"><strong>Ask your teacher:</strong> "Mark my Q5(b) answer" or "Give me 10 mixed scenarios from Units 1–5."</div>
+
+<div class="done-box" data-done-slot></div>
+<nav class="pager">
+<a href="0024-eem-and-plasma-assisted-polishing.html"><span>Previous</span>← EEM and plasma-assisted polishing</a>
+<a class="next" href="../index.html"><span>Unit 5 complete</span>Back to the AMP course →</a>
+</nav>
+</main>
+<script src="../../assets/learn.js"></script>
+</body>
+</html>

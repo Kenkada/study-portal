@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abrasive Flow Machining · AMP Unit 5</title>
+<meta name="description" content="AFM: principle, machine, tooling, media, process variables, performance, applications and the End-sem 2025 Q5(c) numerical.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/portal.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+</head>
+<body data-course="amp" data-lesson="0020">
+<header class="topbar">
+  <nav class="crumbs"><a href="../../index.html">Portal</a><span class="sep">/</span><a href="../index.html">AMP</a><span class="sep">/</span><span>Unit 5 · L20</span></nav>
+  <span class="spacer"></span>
+  <a class="pill" href="../reference/unit45-formula-sheet.html">Formulas</a>
+</header>
+<main>
+<p class="kicker">Unit 5 · Lesson 20 · ~22 min</p>
+<h1>Abrasive flow machining: a putty that polishes inside holes</h1>
+<p class="lede">Push an abrasive-loaded putty back and forth through a passage and it acts as a self-deforming grinding stone, finishing surfaces no tool can reach.</p>
+<div class="meta"><span class="chip exam">End-sem 2025 Q5(c)</span><span class="chip">Jain Ch 4(A)</span></div>
+
+<div class="callout key"><span class="label">Your win today</span>
+<p>Sketch AFM, explain machine, tooling and media, state parameter effects and performance, and do the work/removal numerical.</p></div>
+
+<h2>Principle</h2>
+<p>A <strong>semisolid abrasive-laden media</strong> (stiff enough to hold in your fingers) is extruded back and forth through the passage formed by the workpiece, or by the workpiece and tooling, using two <strong>vertically opposed cylinders</strong>. Abrasive grains held in the viscoelastic carrier scrape the walls: a multi-point, very low-MRR process. Finishing is greatest wherever the passage is most <strong>restrictive</strong> (Jain, p.59–61).</p>
+<figure><div class="sheet"><img src="../assets/diagrams/afm.svg" alt="AFM: upper and lower media cylinders with pistons, workpiece passage between them, media extruded up and down."></div>
+<figcaption>Two-way AFM (after Jain Fig 4.2).</figcaption></figure>
+
+<h2>Three elements</h2>
+<ol class="steps">
+<li><strong>Machine:</strong> hydraulic rams drive media between two cylinders at <strong>0.7–22 MPa</strong>. Controlled variables: media volume per stroke, number of strokes/cycles, pressure. Coolers keep media viscosity constant.</li>
+<li><strong>Tooling:</strong> holds the part and <strong>directs or blocks</strong> media flow; nylon/Teflon inserts create restriction for external surfaces (e.g. a cylinder around gear teeth). Many identical parts can be done in parallel.</li>
+<li><strong>Media:</strong> polymer + hydrocarbon gel base plus Al₂O₃, SiC, CBN or diamond grits. Stiff media for large holes and uniform finishing; soft media for small holes and larger edge radii. Discard after it has removed ~10% of its own weight.</li>
+</ol>
+
+<h2>Variables and performance</h2>
+<ul>
+<li>Variables: workpiece material, machine and tooling, extrusion pressure, number of cycles, passage geometry (L/D), media viscosity, flow volume, abrasive type, size and concentration.</li>
+<li>Higher viscosity holds grains firmly: lower roughness. Removal rises with pressure, little gain from 1000 to 1500 psi. Flow rate has an insignificant effect on removal. Most improvement occurs in the first few cycles (Jain, Figs 4.8–4.10).</li>
+<li>Finish down to ~0.05 µm; tolerance ±5 µm; hole sizes 0.22 mm up to ~1000 mm. It cannot correct out-of-roundness or taper, because it removes evenly everywhere.</li>
+</ul>
+
+<h2>Applications</h2>
+<ul>
+<li>Aerospace: airfoil surfaces, fuel spray nozzles, <strong>removing EDM/laser recast layers</strong>, deburring and radiusing cooling holes, raising fatigue strength.</li>
+<li>Dies and moulds: extrusion dies (hours of hand polishing in minutes), multiple passages at once.</li>
+<li>Automotive: engine heads and ports for better airflow; fuel injector parts at up to 30 per minute.</li>
+<li>Medical and semiconductor components; deburring intersecting holes in hydraulic valve bodies.</li>
+</ul>
+<div class="grid2">
+<div class="box pro"><h4>Advantages</h4><ul><li>Reaches inaccessible internal passages</li><li>Deburrs, radiuses and polishes in one go</li><li>Many parts at once; automatic, repeatable</li></ul></div>
+<div class="box con"><h4>Limitations</h4><ul><li>Very low MRR; cannot fix form errors</li><li>Tooling design per part; media wears</li><li>Blind holes are difficult; media cleaning needed</li></ul></div>
+</div>
+
+<h2>Numerical</h2>
+<div class="numeric" data-answer="480" data-tol="0.02" data-unit="J">
+<p class="q">End-sem 2025 Q5(c). Media pressure 10 MPa; shear stress on the surface 200 kPa; effective contact area 400 mm²; process time 60 s; average removal energy 2 J/mm³. Estimate the total work done and the material removed. <em>The paper gives no media velocity; assume it (here v = 0.1 m/s, a typical AFM media speed) and state it.</em></p>
+<div class="solution">
+\[ F_s = \tau A = (200\times10^3)(400\times10^{-6}) = 80 \text{ N} \]
+\[ W = F_s \, v\, t = 80 \times 0.1 \times 60 = 480 \text{ J} \]
+\[ V = \frac{W}{u} = \frac{480}{2} = 240 \text{ mm}^3 \]
+<div class="callout warn"><span class="label">Exam move</span><p>Write the assumption in a box. Work done scales directly with the assumed velocity. The 10 MPa extrusion pressure drives the flow but the work at the surface is done by the shear stress, so it does not enter this calculation.</p></div>
+</div></div>
+
+<h2>Quick check</h2>
+<div class="quiz">
+<p class="q">1. In AFM, finishing is greatest where the passage is…</p>
+<ol class="opts"><li data-correct>Narrowest and most restrictive</li>
+<li>Widest and the smoothest</li>
+<li>Closest to the piston</li>
+<li>Furthest from the tooling</li>
+</ol>
+<p class="why">Restriction raises media velocity and pressure on the walls (Jain Fig 4.5b).</p>
+</div>
+<div class="quiz">
+<p class="q">2. AFM cannot correct…</p>
+<ol class="opts"><li>Burrs at the hole intersections</li>
+<li>Recast layer left by EDM</li>
+<li>Roughness of a bored port</li>
+<li data-correct>Out-of-roundness and hole taper errors</li>
+</ol>
+<p class="why">It removes almost equally from all surfaces, so form errors remain.</p>
+</div>
+<div data-scoreboard></div>
+
+<div class="source"><span class="label">Primary source</span>
+Jain, Ch 4(A) "Abrasive Flow Finishing" (p.58–76), including the review and self-test questions.</div>
+<div class="ask"><strong>Ask your teacher:</strong> "Design tooling to finish 200 identical gears" (Jain Review Q5).</div>
+
+<div class="done-box" data-done-slot></div>
+<nav class="pager">
+<a href="0019-micromachining-overview.html"><span>Previous</span>← Micromachining overview</a>
+<a class="next" href="0021-magnetic-abrasive-finishing.html"><span>Next</span>Magnetic abrasive finishing →</a>
+</nav>
+</main>
+<script src="../../assets/learn.js"></script>
+</body>
+</html>

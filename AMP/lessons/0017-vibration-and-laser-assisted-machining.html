@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vibration and Laser Assisted Machining · AMP Unit 4</title>
+<meta name="description" content="Vibration-assisted and laser-assisted machining: principles, equipment, parameters, applications, advantages and limitations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/portal.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+</head>
+<body data-course="amp" data-lesson="0017">
+<header class="topbar">
+  <nav class="crumbs"><a href="../../index.html">Portal</a><span class="sep">/</span><a href="../index.html">AMP</a><span class="sep">/</span><span>Unit 4 · L17</span></nav>
+  <span class="spacer"></span>
+  <a class="pill" href="../reference/unit45-formula-sheet.html">Formulas</a>
+</header>
+<main>
+<p class="kicker">Unit 4 · Lesson 17 · ~20 min</p>
+<h1>Vibration- and laser-assisted machining: helping the tool cut</h1>
+<p class="lede">In both processes a normal cutting tool still removes the chip. One adds tiny, fast vibrations; the other heats the work just ahead of the tool. Both make hard materials cut like softer ones.</p>
+<div class="meta"><span class="chip exam">End-sem 2025 Q4(b)</span><span class="chip">CO4</span></div>
+
+<div class="callout warn"><span class="label">Source note</span>
+<p>VAM and LAM are not in either of your books. This lesson gives the standard treatment found in hybrid-machining texts such as syllabus reading #1 (Bhattacharyya &amp; Doloi). Ranges below are typical values, not textbook constants; check them against your class notes.</p></div>
+
+<div class="callout key"><span class="label">Your win today</span>
+<p>Explain how each assists cutting, list parameters, applications, advantages and limits, and know when to choose which.</p></div>
+
+<h2>Vibration-assisted machining (VAM)</h2>
+<p><strong>Principle.</strong> A small, high-frequency vibration (usually <strong>ultrasonic, ~20–40 kHz, amplitude a few µm</strong>) is superimposed on the tool or work during turning, drilling, milling or grinding. In vibration along the cutting direction, the tool <strong>repeatedly separates from the chip</strong> when its vibration velocity exceeds the cutting speed, so cutting becomes intermittent.</p>
+<ul>
+<li><strong>Equipment:</strong> ultrasonic generator → piezoelectric transducer → horn (booster/sonotrode) that amplifies amplitude → tool; or a vibrating workpiece table. Same chain as USM (Unit 1).</li>
+<li><strong>Parameters:</strong> frequency, amplitude, vibration direction (1D or elliptical), cutting speed (must stay below 2πfa for separation), feed, depth of cut.</li>
+<li><strong>Effects:</strong> lower cutting forces and temperature, better finish and form accuracy, better chip breaking, longer tool life, fewer burrs; <strong>ductile-mode cutting</strong> of brittle materials (glass, ceramics); clean holes with less delamination in CFRP.</li>
+<li><strong>Applications:</strong> turning Ti and Inconel, drilling CFRP/Ti stacks, diamond turning of steels and glass, rotary ultrasonic machining of ceramics.</li>
+<li><strong>Limits:</strong> cutting-speed ceiling, extra equipment and tuning, transducer heating, hard to retrofit large tools.</li>
+</ul>
+<div class="formula">\[ \text{Separation condition: } v_c < 2\pi f a \qquad (f\text{ frequency},\ a\text{ amplitude}) \]</div>
+<div class="numeric" data-answer="37.7" data-tol="0.02" data-unit="m/min">
+<p class="q">A turning tool vibrates at 20 kHz with 5 µm amplitude along the cutting direction. Above what cutting speed does the tool stop separating from the chip?</p>
+<div class="solution">\[ v_{crit} = 2\pi f a = 2\pi (20{,}000)(5\times10^{-6}) = 0.628 \text{ m/s} = 37.7 \text{ m/min} \]
+<p>Above ~38 m/min the tool stays in contact and the VAM benefit disappears, which is why VAM is a low-speed precision process.</p></div></div>
+
+<h2>Laser-assisted machining (LAM)</h2>
+<p><strong>Principle.</strong> A laser beam is focused on the workpiece just <strong>ahead of the cutting tool</strong>. The local temperature rises so that the material's yield strength and hardness drop before the tool arrives. The tool then cuts a softened layer; ceramics deform plastically instead of fracturing.</p>
+<ul>
+<li><strong>Equipment:</strong> CO₂, Nd:YAG, fibre or diode laser and optics mounted on a lathe or mill; pyrometer for temperature feedback; often coolant-free.</li>
+<li><strong>Parameters:</strong> laser power, spot size and its <strong>lead distance</strong> ahead of the tool, cutting speed and feed (set the heating time), depth of cut, material absorptivity.</li>
+<li><strong>Effects:</strong> lower cutting forces, longer tool life, higher MRR, better surface finish and integrity in hard-to-cut materials.</li>
+<li><strong>Applications:</strong> turning silicon nitride and other structural ceramics, Inconel and titanium alloys, hardened steels, metal-matrix composites.</li>
+<li><strong>Limits:</strong> high capital cost; risk of thermal damage, phase change or residual stress if over-heated; temperature control is critical; safety enclosure needed.</li>
+</ul>
+
+<div class="table-wrap"><table class="wide compare">
+<thead><tr><th>Aspect</th><th>VAM</th><th>LAM</th></tr></thead>
+<tbody>
+<tr><td>Assisting energy</td><td>Ultrasonic vibration</td><td>Laser heat</td></tr>
+<tr><td>How it helps</td><td>Intermittent contact, lower force/heat</td><td>Softens work ahead of tool</td></tr>
+<tr><td>Heat in work</td><td>Reduced</td><td>Deliberately raised</td></tr>
+<tr><td>Best for</td><td>Brittle materials (ductile mode), composites, precision</td><td>Ceramics, superalloys with high hot hardness</td></tr>
+<tr><td>Risk</td><td>Speed limit, tuning</td><td>Thermal damage, cost</td></tr>
+</tbody></table></div>
+
+<h2>Practise</h2>
+<div class="recall" data-id="l17-r1">
+<p class="q"><span class="marks">3 marks</span>Why does LAM let a carbide tool turn silicon nitride, which normally chips and wears tools rapidly?</p>
+<div class="model"><p>At room temperature Si₃N₄ is extremely hard and fails by brittle fracture. The laser heats the uncut layer just ahead of the tool, so its yield strength and hardness drop and it deforms plastically. The tool then cuts a softened, ductile layer: lower forces, less tool wear, no surface fracture. Correct lead distance and power keep the heat ahead of the tool without damaging the finished surface.</p></div></div>
+
+<h2>Quick check</h2>
+<div class="quiz">
+<p class="q">1. In VAM, cutting becomes intermittent when…</p>
+<ol class="opts">
+<li>Cutting speed rises above 2πfa</li>
+<li>Amplitude is set to zero</li>
+<li data-correct>Cutting speed stays below 2πfa</li>
+<li>Frequency falls below 1 Hz</li>
+</ol>
+<p class="why">The tool must move back faster than the work moves forward, so v<sub>c</sub> &lt; 2πfa.</p>
+</div>
+<div class="quiz">
+<p class="q">2. The laser spot in LAM is placed…</p>
+<ol class="opts">
+<li>Behind the tool on finished surface</li>
+<li>On the tool rake face itself</li>
+<li>On the chip after it forms</li>
+<li data-correct>Just ahead of the cutting tool</li>
+</ol>
+<p class="why">It must soften the material that is about to be cut.</p>
+</div>
+<div data-scoreboard></div>
+
+<div class="source"><span class="label">Primary source</span>
+Syllabus reading #1: Bhattacharyya &amp; Doloi, <em>Modern Machining Technology</em> (Academic Press), hybrid machining chapters on vibration- and laser-assisted machining. For USM fundamentals behind VAM, Jain Ch 3.</div>
+<div class="ask"><strong>Ask your teacher:</strong> "What is elliptical vibration cutting?" or "How is the laser lead distance chosen?"</div>
+
+<div class="done-box" data-done-slot></div>
+<nav class="pager">
+<a href="0016-abrasive-water-jet-machining.html"><span>Previous</span>← Abrasive water jet machining</a>
+<a class="next" href="0018-hybrid-compare-and-select.html"><span>Next</span>Compare and select hybrid processes →</a>
+</nav>
+</main>
+<script src="../../assets/learn.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EEM and Plasma Assisted Polishing · AMP Unit 5</title>
+<meta name="description" content="Elastic emission machining and plasma-assisted polishing: atomic-scale, damage-free finishing for optics and SiC.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/portal.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+</head>
+<body data-course="amp" data-lesson="0024">
+<header class="topbar">
+  <nav class="crumbs"><a href="../../index.html">Portal</a><span class="sep">/</span><a href="../index.html">AMP</a><span class="sep">/</span><span>Unit 5 · L24</span></nav>
+  <span class="spacer"></span>
+  <a class="pill" href="../reference/unit45-formula-sheet.html">Formulas</a>
+</header>
+<main>
+<p class="kicker">Unit 5 · Lesson 24 · ~18 min</p>
+<h1>EEM and plasma-assisted polishing: finishing atom by atom</h1>
+<p class="lede">Both remove material without scratching the crystal underneath. EEM lets tiny powder particles chemically pluck atoms off; plasma-assisted polishing first turns a rock-hard surface soft, then polishes it gently.</p>
+<div class="meta"><span class="chip">CO5</span><span class="chip">Syllabus Unit 5</span></div>
+
+<div class="callout warn"><span class="label">Source note</span>
+<p>Neither process is in your books. EEM follows Mori and Yamauchi's work at Osaka University; plasma-assisted polishing follows Yamamura et al., <em>CIRP Annals</em> 60 (2011) 571–574.</p></div>
+
+<div class="callout key"><span class="label">Your win today</span>
+<p>Explain the principle of each, why they give damage-free atomically smooth surfaces, and where each is used.</p></div>
+
+<h2>Elastic emission machining (EEM)</h2>
+<ol class="steps">
+<li><strong>Ultrafine powder particles</strong> (sub-micrometre ZrO₂, SiO₂, Al₂O₃ and similar) are suspended in water.</li>
+<li>A rotating <strong>polyurethane ball</strong> (or rotating sphere/nozzle) carries the slurry over the surface. A hydrodynamic film keeps the ball from touching the work: <strong>no contact, no mechanical load</strong> on the surface.</li>
+<li>Particles reach the surface and <strong>chemically bond</strong> (chemisorb) to surface atoms.</li>
+<li>When the flow carries the particle away, it takes a surface atom with it: removal <strong>atom by atom, without creating defects</strong>.</li>
+</ol>
+<ul>
+<li>Removal depends on the powder material (surface chemistry), not on hardness: it is a chemical rather than mechanical action.</li>
+<li><strong>Results:</strong> atomically smooth, crystallographically perfect surfaces; STM showed no pits or projections, unlike etched surfaces.</li>
+<li><strong>Applications:</strong> X-ray and EUV lithography mirrors, synchrotron optics, silicon surfaces for electronics.</li>
+<li><strong>Limits:</strong> extremely slow; complex numerical control of dwell time; specialised equipment.</li>
+</ul>
+
+<h2>Plasma-assisted polishing (PAP)</h2>
+<p>Single-crystal SiC (a power-electronics substrate) is so hard and chemically inert that conventional CMP removes less than ~0.5 µm/h and mechanical polishing leaves subsurface damage.</p>
+<ol class="steps">
+<li><strong>Atmospheric-pressure plasma</strong> (e.g. helium-based water-vapour plasma) irradiates the SiC surface and <strong>oxidises</strong> its top layer.</li>
+<li>The oxide is about <strong>an order of magnitude softer</strong> than SiC (nanoindentation).</li>
+<li><strong>Soft abrasive</strong> (CeO₂), softer than SiC but harder than the oxide, polishes away only the oxide, never scratching the SiC.</li>
+<li>Repeat (or do both simultaneously). Result: scratch-free, <strong>atomically flat surface (~0.1 nm rms)</strong> with no crystallographic subsurface damage (Yamamura et al., 2011).</li>
+</ol>
+<ul>
+<li><strong>Parameters:</strong> plasma gas (water vapour content), power, irradiation time, abrasive type, polishing pressure and speed.</li>
+<li><strong>Applications:</strong> SiC, GaN, diamond and other difficult-to-polish crystals for power devices and optics.</li>
+<li><strong>Limit:</strong> removal rate is limited by how fast the plasma modifies the surface.</li>
+</ul>
+
+<div class="table-wrap"><table class="wide compare">
+<thead><tr><th>Aspect</th><th>EEM</th><th>Plasma-assisted polishing</th><th>CMP</th></tr></thead>
+<tbody>
+<tr><td>Surface softening</td><td>None; chemical bonding of particles</td><td>Plasma oxidation</td><td>Slurry chemistry</td></tr>
+<tr><td>Mechanical contact</td><td>None (fluid film)</td><td>Soft abrasive on oxide only</td><td>Pad + abrasive</td></tr>
+<tr><td>Damage</td><td>None</td><td>None</td><td>Possible scratches</td></tr>
+<tr><td>Typical use</td><td>X-ray/EUV optics</td><td>SiC wafers</td><td>IC planarisation</td></tr>
+</tbody></table></div>
+
+<h2>Quick check</h2>
+<div class="quiz">
+<p class="q">1. In EEM, a surface atom is removed when…</p>
+<ol class="opts"><li>An abrasive grain fractures it off</li>
+<li data-correct>A bonded particle carries it away</li>
+<li>A spark simply melts it away</li>
+<li>An argon ion sputters it off</li>
+</ol>
+<p class="why">Particles chemisorb to surface atoms and take them away with the flow.</p>
+</div>
+<div class="quiz">
+<p class="q">2. Why can CeO₂ polish SiC without scratching it in PAP?</p>
+<ol class="opts"><li>It dissolves SiC by chemistry</li>
+<li>Plasma hardens the CeO₂ grains</li>
+<li>It never touches the surface</li>
+<li data-correct>It is softer than SiC</li>
+</ol>
+<p class="why">CeO₂ can remove the soft oxide but cannot scratch the harder SiC beneath.</p>
+</div>
+<div data-scoreboard></div>
+
+<div class="source"><span class="label">Primary source</span>
+K. Yamamura et al., "Plasma assisted polishing of single crystal SiC for obtaining atomically flat strain-free surface", <em>CIRP Annals</em> 60(1) (2011) 571–574. Y. Mori, K. Yamauchi et al., EEM papers (Osaka University).</div>
+<div class="ask"><strong>Ask your teacher:</strong> "Why are EUV mirrors finished by EEM?" or "Compare PAP with CMP for SiC."</div>
+
+<div class="done-box" data-done-slot></div>
+<nav class="pager">
+<a href="0023-chemical-mechanical-polishing.html"><span>Previous</span>← Chemical mechanical polishing</a>
+<a class="next" href="0025-finishing-compare-and-choose.html"><span>Next</span>Compare and choose finishing processes →</a>
+</nav>
+</main>
+<script src="../../assets/learn.js"></script>
+</body>
+</html>

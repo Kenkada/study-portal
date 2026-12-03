@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-label="Abrasive water jet machining: intensifier pump, accumulator, water orifice, mixing chamber with abrasive feed, focusing tube, workpiece and catcher">
+<style> .s{stroke:#222;stroke-width:1.6;fill:none} .thin{stroke:#222;stroke-width:1.1;fill:none} .f{stroke:#1d5a8c;stroke-width:1.8;fill:none} text{font-family:Inter,Arial,sans-serif;font-size:12.5px;fill:#222} .sm{font-size:11px;fill:#444} .b{font-weight:700}</style><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d5a8c"/></marker></defs>
+<rect width="640" height="440" fill="#fff"/>
+<rect style="fill:#f1f1f1" x="20" y="40" width="150" height="60" rx="4" class="s"/><text x="95" y="66" text-anchor="middle" class="b">Intensifier pump</text><text x="95" y="84" text-anchor="middle" class="sm">up to ~400 MPa</text>
+<rect style="fill:#f1f1f1" x="20" y="130" width="150" height="40" rx="4" class="s"/><text x="95" y="155" text-anchor="middle" class="b">Accumulator</text>
+<line x1="95" y1="100" x2="95" y2="130" class="s"/><polyline points="170,150 300,150 300,170" class="s"/><text x="190" y="142" class="sm">HP tubing</text>
+<path style="fill:#eef4f8" d="M270,170 L330,170 L330,210 L310,225 L290,225 L270,210 Z" class="s"/>
+<text x="340" y="190" class="sm">water orifice (sapphire,</text><text x="340" y="203" class="sm">Ø 0.075–0.635 mm)</text>
+<rect style="fill:#f6f6f6" x="282" y="225" width="36" height="40" class="s"/><text x="340" y="245" class="sm">mixing chamber</text>
+<line x1="200" y1="230" x2="280" y2="245" class="s" marker-end="url(#ar)"/><rect style="fill:#efe3c7" x="150" y="215" width="50" height="30" class="s"/><text x="120" y="268" class="sm">abrasive (garnet)</text>
+<rect style="fill:#ddd" x="290" y="265" width="20" height="90" class="s"/><text x="320" y="300" class="sm">focusing (mixing) tube</text><text x="320" y="313" class="sm">WC / B₄C</text>
+<line x1="300" y1="355" x2="300" y2="372" class="f" marker-end="url(#fa)"/>
+<text x="320" y="368" class="sm">SOD</text>
+<rect style="fill:#d8d3c6" x="180" y="372" width="240" height="26" class="s"/><rect style="fill:#fff" x="296" y="372" width="8" height="26" class="thin"/>
+<text x="430" y="390" class="sm">workpiece (any material)</text>
+<rect style="fill:#dcecf7" x="270" y="400" width="60" height="30" class="s"/><text x="340" y="420" class="sm">catcher</text>
+<text x="20" y="320" class="sm">Water jet momentum</text><text x="20" y="334" class="sm">is shared with the</text><text x="20" y="348" class="sm">abrasive in the</text><text x="20" y="362" class="sm">mixing tube.</text>
+</svg>

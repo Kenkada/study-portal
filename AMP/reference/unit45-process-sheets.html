@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Units 4–5 Process Sheets · AMP</title>
+<meta name="description" content="One revision card per Unit 4 hybrid process and Unit 5 finishing process: principle, sketch, parameters, applications, pros and cons.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="../../assets/portal.css">
+<style>
+ section.card-sheet { border: 1px solid var(--rule); border-radius: var(--radius); padding: 1rem; margin: 1.4rem 0; background: var(--paper); break-inside: avoid; }
+ section.card-sheet h2 { border-top: 0; margin-top: 0; padding-top: 0; font-size: 1.25rem; }
+ section.card-sheet ul { margin: .2rem 0; font-size: .95rem; }
+ .toc { display: flex; flex-wrap: wrap; gap: .4rem; font-family: var(--sans); font-size: .85rem; }
+ .toc a { border: 1px solid var(--rule); border-radius: 999px; padding: .2rem .7rem; text-decoration: none; }
+</style>
+</head>
+<body data-course="amp">
+<header class="topbar">
+  <nav class="crumbs"><a href="../../index.html">Portal</a><span class="sep">/</span><a href="../index.html">AMP</a><span class="sep">/</span><span>Units 4–5 sheets</span></nav>
+  <span class="spacer"></span>
+  <a class="pill" href="unit45-formula-sheet.html">Formulas</a>
+</header>
+<main>
+<p class="kicker">Reference · Units 4–5</p>
+<h1>Process sheets: hybrid and finishing processes</h1>
+<nav class="toc"><a href="#ecg">ECG</a><a href="#ecam">ECAM</a><a href="#ecdm">ECDM</a><a href="#awjm">AWJM</a><a href="#vam">VAM</a><a href="#lam">LAM</a><a href="#micro">Micro</a><a href="#afm">AFM</a><a href="#maf">MAF</a><a href="#mrf">MRF/MRAFF</a><a href="#cmp">CMP</a><a href="#eem">EEM</a><a href="#pap">PAP</a></nav>
+
+<section class="card-sheet" id="ecg"><h2>ECG</h2>
+<figure><div class="sheet"><img src="../assets/diagrams/ecg.svg" alt="ECG sketch."></div></figure>
+<ul><li><strong>Principle:</strong> work anode, metal-bonded abrasive wheel cathode, NaCl/NaNO₃; ~90% dissolution + ~10% abrasion; grits are gap spacers; three zones.</li>
+<li><strong>Parameters:</strong> current density (key), 4–15 V, feed, wheel speed 1200–1800 m/min, arc ≤ 19 mm.</li>
+<li><strong>Numbers:</strong> Ra 0.12–0.8 µm; ±0.0025 mm; MRR ~10× grinding on hard alloys; wheel life ~10×.</li>
+<li><strong>Uses:</strong> carbide inserts, hypodermic needles, turbine blades, gear re-profiling, honeycomb.</li>
+<li><strong>Pros / cons:</strong> no heat, burrs, stress / conductive only, electrolyte corrosion, fatigue pitting.</li></ul></section>
+
+<section class="card-sheet" id="ecam"><h2>ECAM</h2>
+<ul><li><strong>Principle:</strong> pulsed DC in electrolyte; electrochemical dissolution plus arc/spark erosion in each pulse; conductive work.</li>
+<li><strong>Uses:</strong> fast drilling and shaping of hard alloys. <strong>Cons:</strong> thin recast, tool wear, harder control.</li></ul></section>
+
+<section class="card-sheet" id="ecdm"><h2>ECDM</h2>
+<figure><div class="sheet"><img src="../assets/diagrams/ecdm.svg" alt="ECDM sketch."></div></figure>
+<ul><li><strong>Principle:</strong> small tool cathode + large anode in NaOH/KOH; H₂ gas film; discharges above critical voltage; melting + alkaline etching; work outside circuit.</li>
+<li><strong>Parameters:</strong> voltage, electrolyte concentration, tool size/material, feed, pulsing.</li>
+<li><strong>Uses:</strong> micro-holes/channels in glass, quartz, ceramics. <strong>Cons:</strong> low MRR, depth limit, cracks.</li></ul></section>
+
+<section class="card-sheet" id="awjm"><h2>AWJM</h2>
+<figure><div class="sheet"><img src="../assets/diagrams/awjm.svg" alt="AWJM sketch."></div></figure>
+<ul><li><strong>Principle:</strong> ~400 MPa water jet transfers momentum to abrasive in a mixing tube; erosion (cutting wear on top, deformation wear below).</li>
+<li><strong>Elements:</strong> intensifier pump, abrasive feeder, nozzle (sapphire orifice + WC/B₄C tube), catcher.</li>
+<li><strong>Parameters:</strong> critical pressure; optimum abrasive flow; size; traverse rate; small SOD; passes.</li>
+<li><strong>Numbers:</strong> up to 200 mm; kerf 0.75–2.25 mm; abrasive 0.1–5 kg/min.</li>
+<li><strong>Pros / cons:</strong> any material, cold, no delamination / noise, nozzle wear, taper.</li></ul></section>
+
+<section class="card-sheet" id="vam"><h2>VAM</h2>
+<ul><li><strong>Principle:</strong> ~20–40 kHz, few-µm vibration on tool or work; intermittent cutting if v<sub>c</sub> &lt; 2πfa.</li>
+<li><strong>Effects:</strong> lower force and heat, better finish, chip breaking, ductile mode in brittle materials.</li>
+<li><strong>Uses:</strong> Ti/Inconel turning, CFRP drilling, rotary ultrasonic machining of ceramics. <strong>Cons:</strong> speed ceiling, tuning.</li></ul></section>
+
+<section class="card-sheet" id="lam"><h2>LAM</h2>
+<ul><li><strong>Principle:</strong> laser heats work just ahead of the tool; yield strength drops; tool cuts softened layer.</li>
+<li><strong>Parameters:</strong> laser power, spot size, lead distance, speed, feed.</li>
+<li><strong>Uses:</strong> Si₃N₄ and other ceramics, Inconel, Ti. <strong>Cons:</strong> cost, thermal damage risk.</li></ul></section>
+
+<section class="card-sheet" id="micro"><h2>Micromachining (overview)</h2>
+<ul><li><strong>Definition:</strong> features ~1–999 µm or µm-level removal.</li>
+<li><strong>Classes:</strong> traditional micro cutting; advanced mechanical, thermal, chemical/electrochemical; nanofinishing.</li>
+<li><strong>Macro vs micro:</strong> minimum chip thickness and ploughing; size effect; grain-size effect; tool deflection; stiff machines; special metrology.</li></ul></section>
+
+<section class="card-sheet" id="afm"><h2>AFM</h2>
+<figure><div class="sheet"><img src="../assets/diagrams/afm.svg" alt="AFM sketch."></div></figure>
+<ul><li><strong>Principle:</strong> viscoelastic abrasive putty extruded back and forth (0.7–22 MPa) through restrictive passages; self-deforming stone.</li>
+<li><strong>Elements:</strong> machine, tooling, media.</li>
+<li><strong>Numbers:</strong> Ra to 0.05 µm; ±5 µm; holes 0.22–1000 mm.</li>
+<li><strong>Uses:</strong> recast removal, dies, nozzles, valve bodies, airfoils. <strong>Cons:</strong> low MRR, no form correction.</li></ul></section>
+
+<section class="card-sheet" id="maf"><h2>MAF</h2>
+<figure><div class="sheet"><img src="../assets/diagrams/maf.svg" alt="MAF sketch."></div></figure>
+<ul><li><strong>Principle:</strong> magnetic abrasives form a flexible brush between poles; field sets pressure (P ∝ H<sub>a</sub>²).</li>
+<li><strong>Parameters:</strong> flux density ↑ → removal ↑, Ra ↓; clearance ↑ → removal ↓; grain size ↑ → removal ↑, Ra ↑; iron size and mix ratio.</li>
+<li><strong>Numbers:</strong> Si₃N₄ 0.45 → 0.04 µm.</li>
+<li><strong>Uses:</strong> cylinders, tubes, flat ceramics, deburring.</li></ul></section>
+
+<section class="card-sheet" id="mrf"><h2>MRF and MRAFF</h2>
+<figure><div class="sheet"><img src="../assets/diagrams/mrf.svg" alt="MRF and MRAFF sketch."></div></figure>
+<ul><li><strong>MR fluid:</strong> carbonyl iron + abrasive + carrier; chains form in a field; field-controlled yield stress.</li>
+<li><strong>MRF:</strong> ribbon on wheel; deterministic dwell-time polishing of optics; sub-nm.</li>
+<li><strong>MRAFF:</strong> AFM extrusion + electromagnet at the passage; controllable internal nanofinishing; ~30 nm on stainless steel.</li></ul></section>
+
+<section class="card-sheet" id="cmp"><h2>CMP</h2>
+<figure><div class="sheet"><img src="../assets/diagrams/cmp.svg" alt="CMP sketch."></div></figure>
+<ul><li><strong>Principle:</strong> slurry chemistry softens top layer; abrasive/pad removes it; high points first; MRR = k<sub>p</sub>PV.</li>
+<li><strong>Uses:</strong> IC planarisation, wafers, disks. <strong>Defects:</strong> dishing, erosion, scratches.</li></ul></section>
+
+<section class="card-sheet" id="eem"><h2>EEM</h2>
+<ul><li><strong>Principle:</strong> ultrafine particles in water carried by a rotating ball without contact; particles chemisorb and remove surface atoms one at a time.</li>
+<li><strong>Uses:</strong> X-ray/EUV mirrors, Si surfaces. <strong>Cons:</strong> extremely slow.</li></ul></section>
+
+<section class="card-sheet" id="pap"><h2>Plasma-assisted polishing</h2>
+<ul><li><strong>Principle:</strong> atmospheric water-vapour plasma oxidises SiC (≈10× softer); soft CeO₂ abrasive removes only the oxide.</li>
+<li><strong>Result:</strong> ~0.1 nm rms, no subsurface damage. <strong>Limit:</strong> rate set by plasma modification.</li></ul></section>
+</main>
+<script src="../../assets/learn.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" role="img" aria-label="Left: magnetorheological finishing, MR fluid ribbon on a rotating wheel stiffened by a magnet under the lens. Right: MRAFF, MR polishing fluid extruded through a workpiece passage between two cylinders with an electromagnet around the passage.">
+<style> .s{stroke:#222;stroke-width:1.6;fill:none} .thin{stroke:#222;stroke-width:1.1;fill:none} .f{stroke:#1d5a8c;stroke-width:1.8;fill:none} text{font-family:Inter,Arial,sans-serif;font-size:12.5px;fill:#222} .sm{font-size:11px;fill:#444} .b{font-weight:700}</style><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d5a8c"/></marker></defs>
+<rect width="640" height="380" fill="#fff"/>
+<text x="20" y="24" class="b">(a) MRF (wheel)</text>
+<circle style="fill:#eee" cx="150" cy="210" r="90" class="s"/><path d="M80,155 A90,90 0 0,1 220,155" stroke="#5d4037" stroke-width="8" fill="none"/>
+<rect style="fill:#bbb" x="110" y="225" width="80" height="30" class="s"/><text x="122" y="244" class="sm">magnet</text>
+<path style="fill:#dff1ff" d="M90,110 L210,110 L200,124 L100,124 Z" class="s"/><text x="105" y="104" class="sm">optic / lens (held)</text>
+<text x="20" y="320" class="sm">MR fluid (carbonyl Fe + CeO₂/diamond + water)</text><text x="20" y="334" class="sm">stiffens only in the gap → a "sub-aperture lap"</text><text x="20" y="348" class="sm">with controlled shape; liquid again elsewhere.</text>
+<text x="340" y="24" class="b">(b) MRAFF</text>
+<rect style="fill:#d7ccc8" x="430" y="40" width="80" height="90" class="s"/><rect style="fill:#bbb" x="430" y="40" width="80" height="16" class="s"/>
+<rect style="fill:#d8d3c6" x="400" y="130" width="140" height="70" class="s"/><rect style="fill:#d7ccc8" x="460" y="130" width="20" height="70" class="s"/>
+<rect style="fill:#64b5f6" x="378" y="140" width="20" height="50" class="s"/><rect style="fill:#e57373" x="542" y="140" width="20" height="50" class="s"/>
+<rect style="fill:#d7ccc8" x="430" y="200" width="80" height="90" class="s"/><rect style="fill:#bbb" x="430" y="274" width="80" height="16" class="s"/>
+<text x="570" y="160" class="sm">electro-</text><text x="570" y="173" class="sm">magnet</text><text x="340" y="110" class="sm">MR polishing fluid</text>
+<text x="340" y="320" class="sm">AFM's extrusion + magnetic control of the</text><text x="340" y="334" class="sm">fluid's yield stress only in the finishing zone.</text>
+</svg>

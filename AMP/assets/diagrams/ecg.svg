@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Electrochemical grinding: metal-bonded abrasive wheel as cathode, workpiece anode, electrolyte nozzle, DC supply 4-15 V, and the three machining zones">
+<style> .s{stroke:#222;stroke-width:1.6;fill:none} .thin{stroke:#222;stroke-width:1.1;fill:none} .f{stroke:#1d5a8c;stroke-width:1.8;fill:none} text{font-family:Inter,Arial,sans-serif;font-size:12.5px;fill:#222} .sm{font-size:11px;fill:#444} .b{font-weight:700}</style><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d5a8c"/></marker></defs>
+<rect width="640" height="400" fill="#fff"/>
+<circle style="fill:#e9e3d6" cx="260" cy="140" r="100" class="s"/>
+<circle style="fill:#bbb" cx="260" cy="140" r="12" class="s"/>
+<g fill="#555"><circle cx="190" cy="212" r="3"/><circle cx="215" cy="228" r="3"/><circle cx="245" cy="238" r="3"/><circle cx="275" cy="239" r="3"/><circle cx="305" cy="230" r="3"/><circle cx="332" cy="212" r="3"/><circle cx="170" cy="190" r="3"/><circle cx="352" cy="190" r="3"/></g>
+<path d="M300,100 a50,50 0 0,1 0,80" class="thin" marker-end="url(#ar)"/>
+<text x="150" y="30" class="b">Metal-bonded abrasive wheel (cathode −)</text>
+<text x="150" y="46" class="sm">Cu/brass/Ni bond · Al₂O₃ or diamond grits act as insulating spacers</text>
+<rect style="fill:#d8d3c6" x="100" y="244" width="330" height="50" class="s"/>
+<text x="110" y="276" class="b">Workpiece (anode +)</text>
+<rect style="fill:#ddd" x="100" y="294" width="330" height="18" class="s"/>
+<line x1="440" y1="270" x2="500" y2="270" class="s" marker-end="url(#ar)"/><text x="446" y="262" class="sm">table feed</text>
+<path d="M60,170 L150,228" class="f" marker-end="url(#fa)"/>
+<text x="20" y="160" class="sm">electrolyte jet</text><text x="20" y="173" class="sm">(NaCl / NaNO₃)</text>
+<text x="128" y="240" class="sm">I</text><text x="250" y="258" class="sm">II</text><text x="372" y="240" class="sm">III</text>
+<rect style="fill:#f1f1f1" x="470" y="110" width="140" height="70" rx="4" class="s"/>
+<text x="540" y="138" text-anchor="middle" class="b">DC supply</text><text x="540" y="156" text-anchor="middle" class="sm">4–15 V, 50–3000 A</text>
+<polyline points="470,130 380,130 272,140" class="thin"/><text x="390" y="124" class="sm">− via brush</text>
+<polyline points="610,165 620,165 620,300 430,300" class="thin"/><text x="560" y="320" class="sm">+</text>
+<text x="20" y="350" class="sm">Zone I (leading edge): pure electrochemical dissolution.</text>
+<text x="20" y="366" class="sm">Zone II (contact): grits scrape off oxide film + abrasion (~10%), ECD (~90%).</text>
+<text x="20" y="382" class="sm">Zone III (trailing): pure ECD removes scratches and burrs. Gap ≈ grit protrusion (~0.025 mm).</text>
+</svg>

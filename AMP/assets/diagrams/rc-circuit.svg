@@ -34,10 +34,10 @@
 <!-- to gap -->
 <line x1="200" y1="70" x2="300" y2="70" class="s"/>
 <line x1="300" y1="70" x2="300" y2="112" class="s"/>
-<rect x="282" y="112" width="36" height="40" class="s" fill="#e6c29b"/>
+<rect style="fill:#e6c29b" x="282" y="112" width="36" height="40" class="s"/>
 <text x="326" y="134" class="sm">tool (−)</text>
 <polyline points="294,152 300,157 293,160 301,165" stroke="#c0392b" stroke-width="2" fill="none"/>
-<rect x="268" y="165" width="64" height="30" class="s" fill="#d8d3c6"/>
+<rect style="fill:#d8d3c6" x="268" y="165" width="64" height="30" class="s"/>
 <text x="338" y="185" class="sm">work (+)</text>
 <line x1="300" y1="195" x2="300" y2="250" class="s"/>
 <line x1="40" y1="250" x2="300" y2="250" class="s"/>

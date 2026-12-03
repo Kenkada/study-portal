@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chemical Mechanical Polishing · AMP Unit 5</title>
+<meta name="description" content="CMP: principle, equipment, Preston's equation, parameters, applications in IC planarisation, defects and limits.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/portal.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+</head>
+<body data-course="amp" data-lesson="0023">
+<header class="topbar">
+  <nav class="crumbs"><a href="../../index.html">Portal</a><span class="sep">/</span><a href="../index.html">AMP</a><span class="sep">/</span><span>Unit 5 · L23</span></nav>
+  <span class="spacer"></span>
+  <a class="pill" href="../reference/unit45-formula-sheet.html">Formulas</a>
+</header>
+<main>
+<p class="kicker">Unit 5 · Lesson 23 · ~18 min</p>
+<h1>Chemical mechanical polishing: chemistry softens, abrasion removes</h1>
+<p class="lede">Every computer chip is polished flat dozens of times during manufacture. CMP does it by letting a chemical slurry weaken the top layer while gentle abrasion wipes it away.</p>
+<div class="meta"><span class="chip">CO5</span><span class="chip">Syllabus Unit 5</span></div>
+
+<div class="callout warn"><span class="label">Source note</span>
+<p>CMP is not in your two books. This lesson gives the standard treatment (Preston's equation dates from F.W. Preston's 1927 glass-polishing work); see syllabus reading #4 for the course version.</p></div>
+
+<div class="callout key"><span class="label">Your win today</span>
+<p>Sketch CMP, explain the chemical + mechanical synergy, use Preston's equation, and list parameters, applications and defects.</p></div>
+
+<h2>Principle and equipment</h2>
+<figure><div class="sheet"><img src="../assets/diagrams/cmp.svg" alt="CMP: wafer face-down in a rotating carrier pressed onto a rotating polishing pad on a platen, slurry dispensed, pad conditioner."></div>
+<figcaption>Rotary CMP.</figcaption></figure>
+<ol class="steps">
+<li>The wafer is held face-down in a rotating <strong>carrier</strong> and pressed with down-force P onto a rotating <strong>polyurethane pad</strong> on a platen.</li>
+<li><strong>Slurry</strong> (nano-abrasive SiO₂, CeO₂ or Al₂O₃ in a chemical solution with controlled pH and oxidisers) flows onto the pad.</li>
+<li>The chemicals react with the top layer (oxidise, hydrate or complex it) to form a <strong>soft, weakly bonded layer</strong>.</li>
+<li>Abrasives and pad asperities wipe off this layer, mainly from <strong>high points</strong>, which feel more pressure. Fresh material is exposed and the cycle repeats: the surface becomes globally flat (<strong>planarised</strong>).</li>
+<li>A <strong>pad conditioner</strong> (diamond disc) keeps the pad rough and open.</li>
+</ol>
+<p>Neither alone works well: chemistry alone etches evenly (no flattening); abrasion alone scratches and damages. Together they give flat, damage-free surfaces.</p>
+
+<h2>Preston's equation</h2>
+<div class="formula boxed">\[ \text{MRR} = \frac{dh}{dt} = k_p\, P\, V \]</div>
+<p>P = pressure, V = relative velocity of pad and wafer, k<sub>p</sub> = Preston coefficient (depends on slurry, pad, material, temperature). Removal is proportional to pressure × speed, which is also why high spots go first.</p>
+<div class="numeric" data-answer="210" data-tol="0.02" data-unit="nm/min">
+<p class="q">Oxide CMP with k<sub>p</sub> = 1.0 × 10⁻¹³ Pa⁻¹, pressure 35 kPa (~5 psi), relative velocity 1.0 m/s. Find the removal rate.</p>
+<div class="solution">\[ \dot h = (10^{-13})(35\times10^3)(1.0) = 3.5\times10^{-9}\ \text{m/s} = 210\ \text{nm/min} \]</div></div>
+
+<h2>Parameters, applications, limits</h2>
+<ul>
+<li><strong>Parameters:</strong> down-force, platen and carrier speeds, slurry chemistry (pH, oxidiser), abrasive type, size and concentration, slurry flow, pad hardness and porosity, conditioning, temperature.</li>
+<li><strong>Applications:</strong> planarising interlayer dielectrics and copper/tungsten interconnects in ICs; finishing silicon, SiC and sapphire wafers; hard-disk substrates; optics.</li>
+<li><strong>Defects and limits:</strong> dishing and erosion of soft metal lines, scratches from agglomerated abrasive, slurry residue, pad wear; consumable cost and slurry waste; low rate on very hard, inert materials like SiC (which motivates plasma-assisted polishing, next lesson).</li>
+</ul>
+
+<h2>Quick check</h2>
+<div class="quiz">
+<p class="q">1. Preston's equation says removal rate is proportional to…</p>
+<ol class="opts"><li data-correct>Pressure times velocity</li>
+<li>Abrasive size alone</li>
+<li>Slurry pH squared</li>
+<li>Pad thickness only</li>
+</ol>
+<p class="why">MRR = k<sub>p</sub>PV.</p>
+</div>
+<div class="quiz">
+<p class="q">2. Why does CMP flatten rather than just thin the surface?</p>
+<ol class="opts"><li>Chemistry attacks only low points</li>
+<li>The pad is perfectly rigid</li>
+<li data-correct>High points see higher pressure</li>
+<li>Abrasives settle into the valleys</li>
+</ol>
+<p class="why">Higher local pressure on peaks means faster removal there (Preston).</p>
+</div>
+<div data-scoreboard></div>
+
+<div class="source"><span class="label">Primary source</span>
+Syllabus reading #4: V.K. Jain (ed.), <em>Introduction to Micromachining</em>, chemical mechanical polishing chapter. Preston, F.W., "The theory and design of plate glass polishing machines", <em>J. Soc. Glass Technology</em> 11 (1927).</div>
+<div class="ask"><strong>Ask your teacher:</strong> "What is dishing in copper CMP?" or "Why is SiC so slow to polish?"</div>
+
+<div class="done-box" data-done-slot></div>
+<nav class="pager">
+<a href="0022-mrf-and-mraff.html"><span>Previous</span>← MRF and MRAFF</a>
+<a class="next" href="0024-eem-and-plasma-assisted-polishing.html"><span>Next</span>EEM and plasma-assisted polishing →</a>
+</nav>
+</main>
+<script src="../../assets/learn.js"></script>
+</body>
+</html>

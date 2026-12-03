@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MRF and MRAFF · AMP Unit 5</title>
+<meta name="description" content="Magnetorheological finishing and magnetorheological abrasive flow finishing: MR fluids, principles, parameters and applications.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/portal.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+</head>
+<body data-course="amp" data-lesson="0022">
+<header class="topbar">
+  <nav class="crumbs"><a href="../../index.html">Portal</a><span class="sep">/</span><a href="../index.html">AMP</a><span class="sep">/</span><span>Unit 5 · L22</span></nav>
+  <span class="spacer"></span>
+  <a class="pill" href="../reference/unit45-formula-sheet.html">Formulas</a>
+</header>
+<main>
+<p class="kicker">Unit 5 · Lesson 22 · ~20 min</p>
+<h1>MRF and MRAFF: a fluid that turns solid on command</h1>
+<p class="lede">A magnetorheological fluid flows like paint until a magnetic field hits it, then stiffens in milliseconds. Put abrasive in it and you get a polishing tool whose stiffness you can dial.</p>
+<div class="meta"><span class="chip">CO5</span><span class="chip">Syllabus Unit 5</span></div>
+
+<div class="callout warn"><span class="label">Source note</span>
+<p>Jain (2002) predates these processes. MRF follows the QED Technologies patents (Jacobs, Kordonski et al., US 5,795,212); MRAFF follows Jha &amp; Jain, <em>Int. J. Machine Tools and Manufacture</em> 44 (2004) 1019–1029. Syllabus reading #4 (Jain, <em>Introduction to Micromachining</em>) covers both.</p></div>
+
+<div class="callout key"><span class="label">Your win today</span>
+<p>Explain the MR effect, sketch MRF and MRAFF, list parameters and applications, and state how MRAFF improves on AFM.</p></div>
+
+<h2>The MR fluid</h2>
+<p>A suspension of micron-sized <strong>carbonyl iron particles</strong> (CIPs) and <strong>non-magnetic abrasive</strong> (CeO₂, Al₂O₃, SiC, diamond) in a carrier (water, oil, or a viscoplastic base), with stabilisers. With no field it is a fluid. In a field the iron particles form <strong>chains along the field lines</strong> and the fluid behaves as a Bingham plastic with a <strong>yield stress that rises with flux density</strong>. The chains grip the abrasive and press it against the work; the field sets the "stiffness of the tool".</p>
+
+<figure><div class="sheet"><img src="../assets/diagrams/mrf.svg" alt="(a) MRF: MR fluid ribbon on a rotating wheel stiffened by a magnet under the optic. (b) MRAFF: MR polishing fluid extruded through a workpiece passage between two cylinders with an electromagnet around the passage."></div>
+<figcaption>MRF wheel (left) and MRAFF (right).</figcaption></figure>
+
+<h2>MRF: magnetorheological finishing</h2>
+<ol class="steps">
+<li>Unmagnetised MR fluid is extruded from a nozzle as a <strong>ribbon onto a rotating wheel</strong>.</li>
+<li>The wheel carries it into the gap under the workpiece (lens), where a magnet below stiffens it into a paste: a small, precisely shaped polishing spot.</li>
+<li>Abrasive in the stiffened ribbon shears off material where it contacts the lens.</li>
+<li>Leaving the field, the fluid becomes liquid again, is scraped off and recirculated with controlled viscosity.</li>
+</ol>
+<p>Because the spot's removal profile is stable, CNC controls the <strong>dwell time</strong> at each point to remove exactly the measured errors: <strong>deterministic</strong> finishing. It replaced iterative polishing by master opticians.</p>
+<ul>
+<li><strong>Parameters:</strong> flux density, wheel speed, ribbon height/immersion depth, CIP and abrasive concentration, fluid viscosity/pH, dwell time.</li>
+<li><strong>Applications:</strong> precision optics (aspheres, lenses, mirrors), laser optics, silicon and ceramic optics; sub-nm roughness and figure correction.</li>
+<li><strong>Limits:</strong> mostly external surfaces of optics; fluid management and cost.</li>
+</ul>
+
+<h2>MRAFF: magnetorheological abrasive flow finishing</h2>
+<p>Jha and Jain combined <strong>AFM's extrusion</strong> with an MR polishing fluid. The fluid is pushed back and forth through the workpiece passage by two cylinders, as in AFM, while an <strong>electromagnet around the passage</strong> stiffens it only in the finishing zone.</p>
+<ul>
+<li><strong>Why better than AFM:</strong> in AFM the media rheology is fixed when you mix it; in MRAFF the field <strong>controls the fluid's yield stress and the abrasive's bite in-process</strong>, giving controllable, repeatable nanofinishing of internal surfaces.</li>
+<li><strong>Parameters:</strong> flux density, extrusion pressure, number of cycles, CIP and abrasive concentration and size, carrier viscosity.</li>
+<li><strong>Results:</strong> finish down to about <strong>30 nm</strong> reported on stainless steel (Jha &amp; Jain, 2008).</li>
+<li><strong>Applications:</strong> internal passages, dies, nozzles, medical tubes needing nano finish.</li>
+</ul>
+
+<div class="table-wrap"><table class="wide compare">
+<thead><tr><th>Aspect</th><th>AFM</th><th>MRF</th><th>MRAFF</th></tr></thead>
+<tbody>
+<tr><td>Medium</td><td>Viscoelastic abrasive putty</td><td>MR fluid ribbon on wheel</td><td>MR polishing fluid extruded</td></tr>
+<tr><td>Control of abrasive force</td><td>Fixed by media</td><td>Magnetic field</td><td>Magnetic field + pressure</td></tr>
+<tr><td>Surfaces</td><td>Internal passages, complex</td><td>External, optics</td><td>Internal passages</td></tr>
+<tr><td>Finish</td><td>~50 nm</td><td>Sub-nm</td><td>~30 nm reported</td></tr>
+</tbody></table></div>
+
+<h2>Practise</h2>
+<div class="recall" data-id="l22-r1">
+<p class="q"><span class="marks">3 marks</span>How does MRAFF overcome the main limitation of AFM?</p>
+<div class="model"><p>In AFM the media's viscosity and abrasive grip are fixed by its composition and drift as it heats and wears, so finishing force cannot be adjusted during the process. MRAFF uses an MR polishing fluid whose yield stress depends on the applied field. An electromagnet around the finishing zone stiffens the fluid only there, so the field controls the abrasive's normal force in real time. Result: controllable, deterministic nanofinishing of internal surfaces (≈30 nm on stainless steel).</p></div></div>
+
+<h2>Quick check</h2>
+<div class="quiz">
+<p class="q">1. What makes MR fluid stiffen in a field?</p>
+<ol class="opts"><li>Abrasive grains melting together slowly</li>
+<li>The carrier fluid freezing locally</li>
+<li>Electrolysis producing many gas bubbles</li>
+<li data-correct>Iron particles forming field-aligned chains</li>
+</ol>
+<p class="why">Carbonyl iron particles chain along field lines, giving a yield stress.</p>
+</div>
+<div class="quiz">
+<p class="q">2. Why is MRF called "deterministic"?</p>
+<ol class="opts"><li>It needs no measurement data</li>
+<li data-correct>Dwell time sets removal exactly</li>
+<li>It removes the same everywhere</li>
+<li>It uses a solid lap</li>
+</ol>
+<p class="why">A stable removal spot lets CNC compute dwell time from measured errors.</p>
+</div>
+<div data-scoreboard></div>
+
+<div class="source"><span class="label">Primary source</span>
+S. Jha and V.K. Jain, "Design and development of the magnetorheological abrasive flow finishing (MRAFF) process", <em>Int. J. Machine Tools and Manufacture</em> 44 (2004) 1019–1029. MRF: QED patent <a href="https://patents.google.com/patent/US5795212">US 5,795,212, Deterministic magnetorheological finishing</a>.</div>
+<div class="ask"><strong>Ask your teacher:</strong> "What is a Bingham plastic?" or "Compare MRF with conventional pitch polishing."</div>
+
+<div class="done-box" data-done-slot></div>
+<nav class="pager">
+<a href="0021-magnetic-abrasive-finishing.html"><span>Previous</span>← Magnetic abrasive finishing</a>
+<a class="next" href="0023-chemical-mechanical-polishing.html"><span>Next</span>Chemical mechanical polishing →</a>
+</nav>
+</main>
+<script src="../../assets/learn.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" role="img" aria-label="Chemical mechanical polishing: wafer held face-down in a rotating carrier pressed onto a rotating polishing pad; slurry dispensed onto the pad; pad conditioner">
+<style> .s{stroke:#222;stroke-width:1.6;fill:none} .thin{stroke:#222;stroke-width:1.1;fill:none} .f{stroke:#1d5a8c;stroke-width:1.8;fill:none} text{font-family:Inter,Arial,sans-serif;font-size:12.5px;fill:#222} .sm{font-size:11px;fill:#444} .b{font-weight:700}</style><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker><marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d5a8c"/></marker></defs>
+<rect width="600" height="320" fill="#fff"/>
+<ellipse style="fill:#e0e0e0" cx="300" cy="230" rx="230" ry="40" class="s"/><text x="430" y="290" class="sm">rotating platen + polyurethane pad</text>
+<rect style="fill:#bdbdbd" x="160" y="140" width="120" height="40" class="s"/><text x="170" y="164" class="sm">wafer carrier</text>
+<rect style="fill:#90caf9" x="170" y="180" width="100" height="10" class="s"/><text x="60" y="200" class="sm">wafer (face down)</text>
+<line x1="220" y1="90" x2="220" y2="138" class="s" marker-end="url(#ar)"/><text x="230" y="110" class="sm">down-force P</text>
+<path d="M190,120 a30,12 0 1,0 60,0" class="thin" marker-end="url(#ar)"/>
+<path d="M360,60 L360,100 L380,120" class="s"/><circle cx="385" cy="135" r="4" fill="#8d6e63"/><circle cx="380" cy="150" r="4" fill="#8d6e63"/><text x="370" y="55" class="sm">slurry: abrasive (SiO₂/CeO₂/Al₂O₃)</text><text x="370" y="69" class="sm">+ chemicals (pH, oxidiser)</text>
+<rect style="fill:#ffcc80" x="440" y="170" width="40" height="20" class="s"/><text x="430" y="160" class="sm">pad conditioner</text>
+<text x="20" y="30" class="b">Preston: MRR = k<tspan font-size="9" dy="3">p</tspan><tspan dy="-3"> · P · V</tspan></text>
+</svg>

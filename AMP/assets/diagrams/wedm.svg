@@ -14,14 +14,14 @@
 <marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d5a8c"/></marker></defs>
 <rect width="680" height="440" fill="#fff"/>
 <!-- supply spool -->
-<circle cx="80" cy="70" r="34" class="s" fill="#f3e3c4"/><circle cx="80" cy="70" r="8" class="s"/>
+<circle style="fill:#f3e3c4" cx="80" cy="70" r="34" class="s"/><circle cx="80" cy="70" r="8" class="s"/>
 <text x="40" y="124" class="b">Supply spool</text>
 <!-- tension rollers -->
 <circle cx="170" cy="40" r="10" class="s"/><circle cx="200" cy="62" r="10" class="s"/>
 <text x="150" y="20" class="sm">tension / brake rollers</text>
 <path d="M80,36 L170,30 M178,48 L193,55 M210,62 L300,62 L300,150" class="w"/>
 <!-- upper head -->
-<rect x="270" y="110" width="60" height="38" class="s" fill="#eee"/>
+<rect style="fill:#eee" x="270" y="110" width="60" height="38" class="s"/>
 <text x="338" y="122" class="sm">upper guide</text>
 <text x="338" y="135" class="sm">(diamond / sapphire)</text>
 <text x="338" y="148" class="sm">+ U–V taper axes</text>
@@ -29,7 +29,7 @@
 <line x1="250" y1="130" x2="270" y2="130" class="f" marker-end="url(#fa)"/>
 <text x="188" y="121" class="sm">DI water jet</text>
 <!-- workpiece -->
-<rect x="210" y="170" width="180" height="90" class="s" fill="#d8d3c6"/>
+<rect style="fill:#d8d3c6" x="210" y="170" width="180" height="90" class="s"/>
 <text x="308" y="190" class="b">Workpiece (+)</text>
 <text x="308" y="205" class="sm">up to ~300 mm thick</text>
 <line x1="300" y1="150" x2="300" y2="282" class="w"/>
@@ -37,18 +37,18 @@
 <text x="216" y="246" class="sm">Ø 0.05–0.3 mm</text>
 <!-- lower head -->
 <path d="M276,280 L300,264 L324,280" class="f"/>
-<rect x="270" y="282" width="60" height="38" class="s" fill="#eee"/>
+<rect style="fill:#eee" x="270" y="282" width="60" height="38" class="s"/>
 <text x="338" y="300" class="sm">lower guide + nozzle</text>
 <!-- table -->
-<rect x="150" y="330" width="300" height="20" class="s" fill="#ddd"/>
+<rect style="fill:#ddd" x="150" y="330" width="300" height="20" class="s"/>
 <text x="160" y="345" class="sm">CNC X–Y table</text><text x="310" y="345" class="sm">(adaptive gap control)</text>
 <!-- take-up -->
 <path d="M300,320 L300,390 L520,390 L520,330" class="w"/>
-<circle cx="520" cy="300" r="34" class="s" fill="#f3e3c4"/><circle cx="520" cy="300" r="8" class="s"/>
+<circle style="fill:#f3e3c4" cx="520" cy="300" r="34" class="s"/><circle cx="520" cy="300" r="8" class="s"/>
 <text x="470" y="356" class="b">Take-up spool</text>
 <text x="470" y="370" class="sm">used wire discarded</text>
 <!-- power -->
-<rect x="20" y="210" width="120" height="66" rx="4" class="s" fill="#f1f1f1"/>
+<rect style="fill:#f1f1f1" x="20" y="210" width="120" height="66" rx="4" class="s"/>
 <text x="80" y="236" text-anchor="middle" class="b">Pulse</text>
 <text x="80" y="252" text-anchor="middle" class="b">generator</text>
 <text x="80" y="268" text-anchor="middle" class="sm">high freq, ≤ ~20–30 A</text>

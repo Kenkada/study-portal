@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abrasive Water Jet Machining · AMP Unit 4</title>
+<meta name="description" content="AWJM: principle, the four elements, effect of pressure, abrasive flow, size, traverse rate and SOD, applications, and jet-velocity numericals.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/portal.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+</head>
+<body data-course="amp" data-lesson="0016">
+<header class="topbar">
+  <nav class="crumbs"><a href="../../index.html">Portal</a><span class="sep">/</span><a href="../index.html">AMP</a><span class="sep">/</span><span>Unit 4 · L16</span></nav>
+  <span class="spacer"></span>
+  <a class="pill" href="../reference/unit45-formula-sheet.html">Formulas</a>
+</header>
+<main>
+<p class="kicker">Unit 4 · Lesson 16 · ~25 min</p>
+<h1>Abrasive water jet machining: a supersonic sandpaper</h1>
+<p class="lede">Water at up to 400 MPa leaves a jewel orifice near 800 m/s, drags abrasive grains to high speed in a mixing tube, and cuts almost anything, cold.</p>
+<div class="meta"><span class="chip exam">End-sem 2025 Q4(c) · 5 marks</span><span class="chip">MSE 2025 Q2(b)</span><span class="chip">Jain Ch 6</span></div>
+
+<div class="callout key"><span class="label">Your win today</span>
+<p>Sketch an AWJM nozzle, name the four elements, state the effect of each parameter on depth of cut, and solve jet velocity, flow rate, power and mixed-jet velocity problems.</p></div>
+
+<h2>Principle</h2>
+<p>A high-pressure water jet and a stream of abrasive meet in a <strong>mixing chamber</strong>. Part of the water jet's momentum is transferred to the abrasive, which accelerates in the <strong>focusing (mixing) tube</strong>. The abrasive-laden jet erodes the work: <strong>cutting wear</strong> at shallow impact angles near the top of the kerf, <strong>deformation wear</strong> at steep angles lower down (Jain, p.103–104, 116).</p>
+<p>It is a hybrid of fluid-jet and abrasive-jet machining: water carries far more abrasive (0.1–5 kg/min) than air can in AJM (≤ 100 g/min), and the jet is more coherent.</p>
+<figure><div class="sheet"><img src="../assets/diagrams/awjm.svg" alt="AWJM: intensifier pump, accumulator, high-pressure tubing, water orifice, mixing chamber with abrasive feed, focusing tube, workpiece and catcher."></div>
+<figcaption>AWJM elements (after Jain Fig 6.1).</figcaption></figure>
+
+<h2>Four elements</h2>
+<ol class="steps">
+<li><strong>Pumping system:</strong> intensifier raises water to ~415 MPa (≈ 75 hp motor; up to ~3 gpm). Accumulator smooths pressure pulses.</li>
+<li><strong>Abrasive feed system:</strong> dry abrasive sucked into the mixing chamber by the jet; flow set by a control orifice. Garnet, silica, SiC; 100–150 grit typical.</li>
+<li><strong>AWJ nozzle:</strong> sapphire water orifice (0.075–0.635 mm, life 250–500 h) + mixing chamber + WC/B₄C focusing tube. Single-jet side-feed nozzles are simple and cheap; multiple-jet central-feed nozzles mix better and last longer but cost more.</li>
+<li><strong>Catcher:</strong> long narrow tube under the cut (moving work) or a water tank (moving nozzle) to kill the spent jet.</li>
+</ol>
+
+<h2>Effect of parameters on depth of cut</h2>
+<div class="table-wrap"><table class="wide">
+<thead><tr><th>Parameter ↑</th><th>Effect</th></tr></thead>
+<tbody>
+<tr><td>Water pressure</td><td>No cutting below a <strong>critical (threshold) pressure</strong>; then depth rises and levels off. Higher pressure also raises nozzle wear and pump cost.</td></tr>
+<tr><td>Water flow rate</td><td>Q ∝ √P and ∝ d<sub>n</sub>²; depth rises less than proportionally.</td></tr>
+<tr><td>Abrasive flow rate</td><td>Depth ∝ ṁ<sub>a</sub> v<sub>p</sub>² up to a <strong>critical flow rate</strong>; beyond it particles crowd, velocity drops, depth falls.</td></tr>
+<tr><td>Abrasive size / material</td><td>An optimum size exists per material; harder work needs harder abrasive.</td></tr>
+<tr><td>Traverse speed</td><td>Slower → deeper cut, but there is an optimum for maximum kerf-area rate.</td></tr>
+<tr><td>Stand-off distance</td><td>Depth falls rapidly with SOD as the jet breaks up; keep SOD small.</td></tr>
+<tr><td>Number of passes</td><td>Cumulative depth grows; the kerf itself focuses later passes.</td></tr>
+</tbody></table></div>
+
+<h2>Capabilities and applications</h2>
+<ul>
+<li>Cuts up to ~200 mm thick; kerf 0.75–2.25 mm; no thermal or mechanical damage; no embedded abrasives seen under SEM (Jain, p.117–118).</li>
+<li>Metals (Cu, Al, Ti, WC), and non-metals (glass, composites, concrete, stone, graphite, honeycomb sandwich panels). Nuclear decommissioning; aerospace, automotive, glass and construction industries.</li>
+</ul>
+<div class="grid2">
+<div class="box pro"><h4>Advantages</h4><ul><li>Any material; no HAZ (cold)</li><li>No delamination of composites; omnidirectional, burr-free</li><li>No dust or fire hazard; easy CNC</li></ul></div>
+<div class="box con"><h4>Limitations</h4><ul><li>Noise; abrasive cost, not fully recyclable</li><li>Nozzle and focusing-tube wear</li><li>Taper and striations on thick cuts; frosting on glass</li></ul></div>
+</div>
+
+<h2>Numericals</h2>
+<div class="formula">\[ v_w = C_v\sqrt{\frac{2P}{\rho}}, \quad Q = C_d \frac{\pi d^2}{4} v_w, \quad P_{jet} = \tfrac12 \rho Q v_w^2 = P\,Q, \quad v_{awj} = \frac{\dot m_w v_w}{\dot m_w + \dot m_a} \]</div>
+
+<div class="numeric" data-answer="836.7" data-tol="0.01" data-unit="m/s">
+<p class="q">End-sem 2025 Q4(c). Water at 350 MPa through a 0.3 mm orifice; ρ = 1000 kg/m³, C<sub>d</sub> = 0.9. (1) Jet velocity.</p>
+<div class="solution">\[ v = \sqrt{\frac{2 \times 350\times10^6}{1000}} = 836.7 \text{ m/s} \]</div></div>
+<div class="numeric" data-answer="3.19" data-tol="0.02" data-unit="L/min">
+<p class="q">(2) Flow rate.</p>
+<div class="solution">\[ Q = 0.9 \times \frac{\pi}{4}(0.3\times10^{-3})^2 \times 836.7 = 5.32\times10^{-5}\ \text{m}^3/\text{s} = 3.19 \text{ L/min} \]</div></div>
+<div class="numeric" data-answer="18.6" data-tol="0.02" data-unit="kW">
+<p class="q">(3) Kinetic power of the jet.</p>
+<div class="solution">\[ P_{jet} = \tfrac12 \rho Q v^2 = \tfrac12 (1000)(5.32\times10^{-5})(836.7)^2 = 18.6 \text{ kW} \]
+<p>Check: P × Q = 350×10⁶ × 5.32×10⁻⁵ = 18.6 kW. Same answer, because all pressure becomes kinetic energy.</p></div></div>
+
+<div class="numeric" data-answer="242.7" data-tol="0.02" data-unit="m/s">
+<p class="q">MSE 2025 Q2(b). No losses; water at 3000 bar through a 0.1 mm orifice (all coefficients 1); abrasive flow 0.8 kg/min. Find the abrasive water jet velocity (no loss in mixing).</p>
+<div class="solution">
+\[ v_w = \sqrt{2(300\times10^6)/1000} = 774.6 \text{ m/s}, \quad \dot m_w = 1000 \times \frac{\pi}{4}(10^{-4})^2 \times 774.6 = 6.08\times10^{-3}\ \text{kg/s} = 0.365 \text{ kg/min} \]
+\[ v_{awj} = \frac{\dot m_w v_w}{\dot m_w + \dot m_a} = \frac{0.365 \times 774.6}{0.365 + 0.8} = 242.7 \text{ m/s} \]
+<p>Momentum conservation; note how heavy abrasive loading slows the jet.</p></div></div>
+
+<h2>Quick check</h2>
+<div class="quiz">
+<p class="q">1. Increasing abrasive flow rate beyond the critical value…</p>
+<ol class="opts">
+<li data-correct>Reduces the depth of cut</li>
+<li>Keeps raising the depth linearly</li>
+<li>Has no effect on depth</li>
+<li>Only raises the surface roughness</li>
+</ol>
+<p class="why">Too many particles share the water's momentum and collide, so particle velocity falls.</p>
+</div>
+<div class="quiz">
+<p class="q">2. The water orifice is usually made of…</p>
+<ol class="opts">
+<li>Hardened steel</li>
+<li>Tungsten carbide</li>
+<li data-correct>Sapphire crystal</li>
+<li>Copper tungsten</li>
+</ol>
+<p class="why">Sapphire orifices last 250–500 h; the focusing tube is WC or B₄C.</p>
+</div>
+<div class="quiz">
+<p class="q">3. Why is there a critical pressure in AWJM?</p>
+<ol class="opts">
+<li>The pump cannot start any lower</li>
+<li data-correct>Particles need minimum energy to cut</li>
+<li>Abrasive cannot be fed below it</li>
+<li>The catcher needs a minimum flow</li>
+</ol>
+<p class="why">Below a threshold particle velocity a given material simply is not eroded.</p>
+</div>
+<div data-scoreboard></div>
+
+<div class="source"><span class="label">Primary source</span>
+Jain, Ch 6 "Abrasive Water Jet Machining" (p.103–121), drawing on Hashish's work. Ch 5 (water jet cutting) for the plain-WJ baseline.</div>
+<div class="ask"><strong>Ask your teacher:</strong> "Why does kerf taper change direction for hard vs soft materials?" or "Give me an AWJM cutting-time problem."</div>
+
+<div class="done-box" data-done-slot></div>
+<nav class="pager">
+<a href="0015-ecam-and-ecdm.html"><span>Previous</span>← ECAM and ECDM</a>
+<a class="next" href="0017-vibration-and-laser-assisted-machining.html"><span>Next</span>Vibration- and laser-assisted machining →</a>
+</nav>
+</main>
+<script src="../../assets/learn.js"></script>
+</body>
+</html>

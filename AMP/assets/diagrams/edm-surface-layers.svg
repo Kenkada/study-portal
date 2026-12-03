@@ -15,7 +15,7 @@
 <rect x="20" y="110" width="280" height="40" fill="#e3d7c3"/>
 <rect x="20" y="150" width="280" height="90" fill="#cfc9bb"/>
 <line x1="20" y1="72" x2="300" y2="72" class="s"/><line x1="20" y1="110" x2="300" y2="110" class="s"/><line x1="20" y1="150" x2="300" y2="150" class="s"/>
-<rect style="stroke:none" x="20" y="22" width="280" height="218" class="s" fill="none"/>
+<rect style="fill:none;stroke:none" x="20" y="22" width="280" height="218" class="s"/>
 <line x1="300" y1="56" x2="330" y2="56" class="s"/>
 <text x="336" y="52" class="b">Recast (white) layer</text>
 <text x="336" y="66" class="sm">resolidified melt · 2.5–50 µm · very hard (~65 HRC), brittle, porous, microcracks</text>

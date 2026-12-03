@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Electrochemical Grinding · AMP Unit 4</title>
+<meta name="description" content="ECG: principle, three machining zones, equipment, parameters, MRR from Faraday's law, applications, ECG vs conventional grinding and ECM.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/portal.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+</head>
+<body data-course="amp" data-lesson="0014">
+<header class="topbar">
+  <nav class="crumbs"><a href="../../index.html">Portal</a><span class="sep">/</span><a href="../index.html">AMP</a><span class="sep">/</span><span>Unit 4 · L14</span></nav>
+  <span class="spacer"></span>
+  <a class="pill" href="../reference/unit45-formula-sheet.html">Formulas</a>
+</header>
+<main>
+<p class="kicker">Unit 4 · Lesson 14 · ~22 min</p>
+<h1>Electrochemical grinding: 90% dissolution, 10% abrasion</h1>
+<p class="lede">An ECG wheel looks like a grinding wheel, but most of the metal leaves as ions, not chips. That is why it grinds carbide without heat, burrs or much wheel wear.</p>
+<div class="meta"><span class="chip exam">End-sem 2025 Q4(a), Q4(b)</span><span class="chip">Jain Ch 12</span></div>
+
+<div class="callout key"><span class="label">Your win today</span>
+<p>Sketch ECG, explain its three zones, state the effect of each parameter, compute MRR with Faraday's law, and explain how ECG overcomes the limits of ECM and conventional grinding.</p></div>
+
+<h2>Principle</h2>
+<p>The workpiece is the <strong>anode (+)</strong>; a rotating <strong>metal-bonded abrasive wheel</strong> is the <strong>cathode (−)</strong>. Electrolyte (NaCl or NaNO₃) flows through the small gap. About <strong>90% of the material is removed by anodic dissolution</strong> and about 10% by abrasion (Jain, p.280; Jagadeesha quotes 95/5). The abrasive grits protrude from the bond and act as insulating <strong>spacers</strong> that set the inter-electrode gap (as small as ~0.025 mm), so short circuits are rare.</p>
+<figure><div class="sheet"><img src="../assets/diagrams/ecg.svg" alt="ECG setup: metal-bonded abrasive wheel as cathode, workpiece anode on table, electrolyte jet, DC supply, three machining zones."></div>
+<figcaption>ECG with its three zones (after Jain Figs 12.1–12.2).</figcaption></figure>
+
+<h2>The three zones</h2>
+<ol class="steps">
+<li><strong>Zone I (leading edge):</strong> pure electrochemical dissolution. Wheel rotation drags electrolyte in. Gas and sludge lower conductivity, so the effective gap shrinks and grits start touching the work.</li>
+<li><strong>Zone II (contact):</strong> grits scrape off the <strong>passive oxide film</strong> and remove a little metal as chips. Electrolyte trapped between grits and work forms tiny cells; high local pressure suppresses gas bubbles, so dissolution is fast. Hence "mechanically assisted electrochemical grinding".</li>
+<li><strong>Zone III (trailing edge):</strong> pressure is released; pure dissolution smooths away scratches and burrs left in zone II.</li>
+</ol>
+
+<h2>Machine and parameters</h2>
+<ul>
+<li><strong>Power:</strong> DC 4–15 V, 50–3000 A, fed to the wheel through brushes or a mercury coupling; spindle insulated.</li>
+<li><strong>Wheel:</strong> Cu, brass, Ni or Cu-impregnated resin bond; Al₂O₃ (60–80 grit) or diamond for carbides. Dressed electrochemically by reversing polarity. Wheel life ~10× a conventional wheel.</li>
+<li><strong>Electrolyte system:</strong> pump, filter, non-corrosive machining area.</li>
+<li><strong>Operations:</strong> EC surface, cylindrical, face, internal and form grinding. Face grinding is fastest (largest contact area), cylindrical slowest.</li>
+</ul>
+<div class="table-wrap"><table class="wide">
+<thead><tr><th>Parameter</th><th>Effect</th></tr></thead>
+<tbody>
+<tr><td>Current density ↑</td><td>MRR ↑ and finish improves (the dominant parameter)</td></tr>
+<tr><td>Voltage too high</td><td>Sparking at wheel front; finish worsens; wheel damage</td></tr>
+<tr><td>Feed too high</td><td>Grits pulled out, excess wheel wear</td></tr>
+<tr><td>Feed too low</td><td>Large overcut, poor tolerance and finish</td></tr>
+<tr><td>Wheel speed</td><td>1200–1800 m/min; drags electrolyte into the gap</td></tr>
+<tr><td>Depth of cut / arc of contact</td><td>Depth &lt; 2.5 mm; arc ≤ 19 mm, else gas and sludge choke the gap</td></tr>
+<tr><td>Electrolyte</td><td>Type, concentration and delivery set conductivity and film behaviour</td></tr>
+</tbody></table></div>
+<p class="small">Jain p.284–286.</p>
+
+<h2>MRR (Faraday's law, from Unit 2)</h2>
+<div class="formula boxed">\[ \text{MRR}_{vol} = \frac{\eta\, I\, A}{Z\, F\, \rho} \]</div>
+<p>A = atomic weight, Z = valency, F = 96,485 C/mol, ρ = density, η = current efficiency. This gives the electrochemical share; the small abrasive share adds to it.</p>
+<div class="numeric" data-answer="596" data-tol="0.02" data-unit="mm³/min">
+<p class="q">ECG of iron at 300 A, current efficiency 90%. A = 55.85 g/mol, Z = 2, ρ = 7.86 g/cm³. Find the electrochemical MRR.</p>
+<div class="solution">
+\[ \text{MRR} = \frac{0.9 \times 300 \times 55.85}{2 \times 96485 \times 7.86} = 9.94\times10^{-3}\ \text{cm}^3/\text{s} = 596\ \text{mm}^3/\text{min} \]
+</div></div>
+
+<h2>Performance and applications</h2>
+<ul>
+<li>MRR up to ~10× conventional grinding on very hard material (&gt; 65 HRC); Ra 0.12–0.8 µm; burr-free, scratch-free; tolerance about ±0.0025 mm (Jain, p.286).</li>
+<li>Cold process (bulk &lt; 100 °C): no thermal damage or grinding cracks. Fatigue strength can drop from stray-current pitting.</li>
+<li>Applications: <strong>carbide tool inserts</strong>, re-profiling worn locomotive gears (~0.38 mm removed), <strong>burr-free hypodermic needles</strong>, superalloy turbine blades, fragile aerospace honeycomb.</li>
+</ul>
+<div class="table-wrap"><table class="wide compare">
+<thead><tr><th>Aspect</th><th>ECG</th><th>Conventional grinding</th><th>ECM</th></tr></thead>
+<tbody>
+<tr><td>Removal</td><td>~90% ECD + ~10% abrasion</td><td>100% abrasion</td><td>100% ECD</td></tr>
+<tr><td>Heat, burrs, stress</td><td>None</td><td>Yes</td><td>None</td></tr>
+<tr><td>Tool wear</td><td>Low (wheel life ~10×)</td><td>High on hard work</td><td>None</td></tr>
+<tr><td>Passive film</td><td>Scraped off by grits</td><td>n/a</td><td>Slows dissolution</td></tr>
+<tr><td>Tooling</td><td>Standard wheel shape</td><td>Standard wheel</td><td>Complex shaped cathode</td></tr>
+<tr><td>Work</td><td>Conductive only</td><td>Any</td><td>Conductive only</td></tr>
+</tbody></table></div>
+
+<h2>Practise</h2>
+<div class="recall" data-id="l14-r1">
+<p class="q"><span class="marks">5 marks</span>End-sem 2025 Q4(a): Explain the need for HMPs. Discuss the working principle, equipment and applications of ECG. How does it overcome the limitations of conventional ECM and mechanical grinding?</p>
+<div class="model">
+<p><strong>Need (1):</strong> single processes hit limits on hard materials; combining mechanisms gives synergy (see Lesson 13).</p>
+<p><strong>Principle + sketch (1½):</strong> work anode, metal-bonded abrasive wheel cathode, electrolyte, 4–15 V DC; ~90% anodic dissolution, ~10% abrasion; grits set the gap. Three zones.</p>
+<p><strong>Equipment (1):</strong> DC supply with brush/mercury coupling, insulated spindle, conductive wheel, electrolyte pump/filter, corrosion-proof table.</p>
+<p><strong>Applications (½):</strong> carbide inserts, hypodermic needles, turbine blades, gear re-profiling, honeycomb.</p>
+<p><strong>Overcoming limits (1):</strong> <em>vs grinding</em> — little mechanical work, so no heat, burrs or residual stress, much lower wheel wear and force, 10× MRR on hard alloys. <em>vs ECM</em> — grits continuously remove the passive oxide film and set a small constant gap, so no complex shaped tool is needed and accuracy/finish improve.</p>
+</div></div>
+
+<h2>Quick check</h2>
+<div class="quiz">
+<p class="q">1. What sets the inter-electrode gap in ECG?</p>
+<ol class="opts">
+<li>A servo feeding the wheel</li>
+<li>Electrolyte pressure from the nozzle</li>
+<li data-correct>Protruding abrasive grits as spacers</li>
+<li>Magnetic field around the wheel</li>
+</ol>
+<p class="why">Insulating grits stick out of the conductive bond, so the gap equals their protrusion and short circuits are unlikely.</p>
+</div>
+<div class="quiz">
+<p class="q">2. Which zone removes burrs left by abrasion?</p>
+<ol class="opts">
+<li>Zone I</li>
+<li data-correct>Zone III</li>
+<li>Zone II</li>
+<li>No zone</li>
+</ol>
+<p class="why">At the trailing edge the wheel lifts off and pure dissolution smooths scratches and burrs.</p>
+</div>
+<div class="quiz">
+<p class="q">3. Why does an ECG wheel last much longer?</p>
+<ol class="opts">
+<li>Its grits are always diamond</li>
+<li>It rotates much more slowly</li>
+<li>It is replated every pass</li>
+<li data-correct>Abrasion does only about 10%</li>
+</ol>
+<p class="why">Most metal is dissolved, and the arc of contact is short, so grits do little work.</p>
+</div>
+<div data-scoreboard></div>
+
+<div class="source"><span class="label">Primary source</span>
+Jain, Ch 12 "Electrochemical Grinding" (p.280–289). Jagadeesha §4.14 for the ECG vs conventional grinding table.</div>
+<div class="ask"><strong>Ask your teacher:</strong> "How is ECG different from electrochemical honing?" or "Set me an ECG numerical with an alloy."</div>
+
+<div class="done-box" data-done-slot></div>
+<nav class="pager">
+<a href="0013-hybrid-machining-overview.html"><span>Previous</span>← Hybrid machining: why and how</a>
+<a class="next" href="0015-ecam-and-ecdm.html"><span>Next</span>ECAM and ECDM →</a>
+</nav>
+</main>
+<script src="../../assets/learn.js"></script>
+</body>
+</html>

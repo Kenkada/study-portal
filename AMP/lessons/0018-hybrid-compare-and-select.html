@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compare and Select HMPs · AMP Unit 4</title>
+<meta name="description" content="Comparison of ECG, ECDM, LAM, AWJM and VAM, and the End-sem 2025 Q4 model answers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/portal.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+</head>
+<body data-course="amp" data-lesson="0018">
+<header class="topbar">
+  <nav class="crumbs"><a href="../../index.html">Portal</a><span class="sep">/</span><a href="../index.html">AMP</a><span class="sep">/</span><span>Unit 4 · L18</span></nav>
+  <span class="spacer"></span>
+  <a class="pill" href="../reference/unit45-process-sheets.html">Formulas</a>
+</header>
+<main>
+<p class="kicker">Unit 4 · Lesson 18 · ~25 min · Exam drill</p>
+<h1>Compare and select hybrid processes</h1>
+<p class="lede">End-sem 2025 asked you to compare ECG, ECDM, LAM, AWJM and VAM, and then pick one for ceramic turbine nozzles. Here is the table and the reasoning.</p>
+<div class="meta"><span class="chip exam">End-sem 2025 Q4(b) · 5 marks</span><span class="chip">CO4</span></div>
+
+<div class="callout key"><span class="label">Your win today</span>
+<p>Write the five-process comparison from memory and defend a process choice for any part.</p></div>
+
+<h2>Master comparison</h2>
+<div class="table-wrap"><table class="wide">
+<thead><tr><th></th><th>ECG</th><th>ECDM</th><th>LAM</th><th>AWJM</th><th>VAM</th></tr></thead>
+<tbody>
+<tr><td><strong>Mechanism</strong></td><td>Anodic dissolution (~90%) + abrasion</td><td>Discharges across gas film (melting) + alkaline etching</td><td>Laser softens; tool cuts</td><td>Momentum of water-borne abrasive: erosion</td><td>Ultrasonic vibration makes cutting intermittent</td></tr>
+<tr><td><strong>Type</strong></td><td>Combined</td><td>Combined</td><td>Assisted</td><td>Combined</td><td>Assisted</td></tr>
+<tr><td><strong>Materials</strong></td><td>Conductive (carbides, superalloys)</td><td>Non-conductive (glass, quartz, ceramics)</td><td>Ceramics, superalloys, hardened steel</td><td>Almost anything incl. composites, stone</td><td>Brittle materials, Ti, Ni alloys, CFRP</td></tr>
+<tr><td><strong>Accuracy / finish</strong></td><td>±0.0025 mm; Ra 0.12–0.8 µm</td><td>Micro features; HAZ, cracks possible</td><td>Good; depends on temperature control</td><td>Kerf 0.75–2.25 mm; taper on thick parts</td><td>Very good; ductile-mode finish</td></tr>
+<tr><td><strong>Thermal damage</strong></td><td>None (cold)</td><td>Some</td><td>Risk if over-heated</td><td>None (cold)</td><td>Reduced</td></tr>
+<tr><td><strong>Typical application</strong></td><td>Carbide inserts, needles</td><td>Micro-holes in glass</td><td>Turning Si₃N₄, Inconel</td><td>Profile cutting composites, ceramics</td><td>Holes in ceramics, CFRP drilling</td></tr>
+</tbody></table></div>
+
+<h2>End-sem 2025 Q4(b)</h2>
+<div class="recall" data-id="l18-r1">
+<p class="q"><span class="marks">5 marks</span>Compare and contrast ECG, ECDM, LAM, AWJM and VAM based on mechanism, materials machined, accuracy and applications. Suggest an appropriate HMP for machining ceramic turbine nozzles and justify your selection.</p>
+<div class="model">
+<p><strong>Table (3 marks):</strong> the master comparison above.</p>
+<p><strong>Selection (2 marks).</strong> Ceramic is non-conductive, very hard and brittle, and a turbine nozzle needs accurate holes/passages without cracks.</p>
+<ul>
+<li>ECG is ruled out: needs a conductive work. ECDM handles only small features and leaves thermal microcracks in brittle ceramics.</li>
+<li><strong>Recommended: vibration-assisted (rotary ultrasonic) machining</strong> for the holes and internal features — non-conductive work is fine, removal is by brittle micro-chipping / ductile-mode cutting with low force, and there is no thermal damage.</li>
+<li>Use <strong>AWJM</strong> for cutting outer profiles (cold, any material), and <strong>LAM</strong> if the nozzle is turned (softening cuts forces and tool wear), provided heat input is controlled.</li>
+</ul>
+<p>Any choice earns marks if it is justified by: conductivity, brittleness/cracking, thermal damage, feature type and accuracy.</p>
+</div></div>
+
+<h2>Scenario drill</h2>
+<div class="recall" data-id="l18-s1"><p class="q">Burr-free sharpening of thousands of hypodermic needles.</p><div class="model"><p><strong>ECG</strong>: conductive stainless steel, burr-free, no heat, high rate, low wheel wear (Jain lists this application).</p></div></div>
+<div class="recall" data-id="l18-s2"><p class="q">0.3 mm micro-channels in a borosilicate glass lab-on-chip.</p><div class="model"><p><strong>ECDM</strong>: glass is non-conductive; discharges across the gas film plus alkaline etching cut micro features cheaply. Alternative: laser, with more cracking risk.</p></div></div>
+<div class="recall" data-id="l18-s3"><p class="q">Cut 40 mm thick CFRP aircraft panels without delamination or heat.</p><div class="model"><p><strong>AWJM</strong>: cold, any material, no delamination, omnidirectional. Thermal processes burn the resin.</p></div></div>
+<div class="recall" data-id="l18-s4"><p class="q">Turn a silicon nitride bearing roller economically.</p><div class="model"><p><strong>LAM</strong>: laser softens the layer ahead of the tool, so it cuts plastically with lower force and tool wear than grinding alone.</p></div></div>
+
+<h2>Quick check</h2>
+<div class="quiz">
+<p class="q">1. Which pair needs a conductive workpiece?</p>
+<ol class="opts"><li>ECDM and AWJM</li><li>LAM and VAM</li><li data-correct>ECG and ECAM</li><li>AWJM and VAM</li></ol>
+<p class="why">Both make the work the anode of an electrolytic cell.</p>
+</div>
+<div class="quiz">
+<p class="q">2. Which two hybrids are cold processes?</p>
+<ol class="opts"><li data-correct>ECG and AWJM</li><li>LAM and ECDM</li><li>ECAM and LAM</li><li>ECDM and ECAM</li></ol>
+<p class="why">ECG (bulk &lt; 100 °C) and AWJM (water-cooled erosion) leave no thermal damage.</p>
+</div>
+<div data-scoreboard></div>
+
+<div class="source"><span class="label">Primary source</span>
+Lessons 13–17 and their sources; Jain Ch 6 and 12 for AWJM and ECG numbers.</div>
+<div class="ask"><strong>Ask your teacher:</strong> "Mark my Q4(b) answer" (paste it), or "Give me five more hybrid-selection scenarios."</div>
+
+<div class="done-box" data-done-slot></div>
+<nav class="pager">
+<a href="0017-vibration-and-laser-assisted-machining.html"><span>Previous</span>← Vibration- and laser-assisted machining</a>
+<a class="next" href="0019-micromachining-overview.html"><span>Next</span>Micromachining overview →</a>
+</nav>
+</main>
+<script src="../../assets/learn.js"></script>
+</body>
+</html>

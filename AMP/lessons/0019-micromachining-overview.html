@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Micromachining Overview · AMP Unit 5</title>
+<meta name="description" content="What micromachining is, why industry needs it, how it is classified, and how micro differs from macro machining.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/portal.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+</head>
+<body data-course="amp" data-lesson="0019">
+<header class="topbar">
+  <nav class="crumbs"><a href="../../index.html">Portal</a><span class="sep">/</span><a href="../index.html">AMP</a><span class="sep">/</span><span>Unit 5 · L19</span></nav>
+  <span class="spacer"></span>
+  <a class="pill" href="../reference/unit45-formula-sheet.html">Formulas</a>
+</header>
+<main>
+<p class="kicker">Unit 5 · Lesson 19 · ~18 min</p>
+<h1>Micromachining: when the feature is smaller than a hair</h1>
+<p class="lede">Shrinking a process is not just scaling it down. At the micro scale, grain size, tool edge radius and measurement all start to matter in ways they never did before.</p>
+<div class="meta"><span class="chip exam">End-sem 2025 Q5(a) · 5 marks</span><span class="chip">CO5</span></div>
+
+<div class="callout key"><span class="label">Your win today</span>
+<p>Define micromachining, explain why industry needs it, classify the processes, and tabulate the differences between macro and micro machining.</p></div>
+
+<h2>What counts as micromachining</h2>
+<p><strong>Micromachining</strong> is removal of material to produce features whose critical dimensions lie roughly in the <strong>1–999 µm</strong> range, or where the material removed per pass is at the micrometre level. Below about 1 µm it becomes nanomachining or nanofinishing.</p>
+
+<h2>Why industry needs it</h2>
+<ul>
+<li><strong>Miniaturisation:</strong> MEMS sensors and actuators, micro-fluidic and lab-on-chip devices, hearing aids, implants and stents.</li>
+<li><strong>Electronics:</strong> printed circuit micro-vias, IC packaging, wafer planarisation.</li>
+<li><strong>Automotive and aerospace:</strong> fuel-injector spray holes, turbine cooling holes, inkjet nozzles.</li>
+<li><strong>Optics and moulds:</strong> micro-lens moulds, diffractive optics, nano-finished mirrors.</li>
+<li><strong>Performance:</strong> smaller parts save material, weight and energy; finer finish raises fatigue life and reduces friction.</li>
+</ul>
+
+<h2>Classification</h2>
+<div class="table-wrap"><table class="wide">
+<thead><tr><th>Group</th><th>Examples</th></tr></thead>
+<tbody>
+<tr><td>Traditional (mechanical) micromachining</td><td>Micro turning, micro milling, micro drilling, diamond turning, micro grinding</td></tr>
+<tr><td>Advanced: mechanical energy</td><td>Micro USM, micro AJM, micro AWJM</td></tr>
+<tr><td>Advanced: thermal energy</td><td>Micro EDM, micro wire EDM, laser (femtosecond/excimer), EBM, IBM / FIB</td></tr>
+<tr><td>Advanced: chemical / electrochemical</td><td>Photochemical machining, micro ECM, ECDM</td></tr>
+<tr><td>Advanced finishing (nanofinishing)</td><td>AFM, MAF, MRF, MRAFF, CMP, EEM, plasma-assisted polishing</td></tr>
+</tbody></table></div>
+<p class="small">The finishing group is the rest of this unit.</p>
+
+<h2>Macro vs micro machining</h2>
+<div class="table-wrap"><table class="wide compare">
+<thead><tr><th>Aspect</th><th>Macro</th><th>Micro</th></tr></thead>
+<tbody>
+<tr><td>Uncut chip thickness vs tool edge radius</td><td>Chip ≫ edge radius: clean shearing</td><td>Comparable: <strong>minimum chip thickness</strong> effect, ploughing and rubbing below it</td></tr>
+<tr><td>Specific cutting energy</td><td>Roughly constant</td><td>Rises sharply as chip thickness falls (<strong>size effect</strong>)</td></tr>
+<tr><td>Work material</td><td>Treated as homogeneous</td><td>Grain size comparable to feature: anisotropic, grain-by-grain cutting</td></tr>
+<tr><td>Tool</td><td>Rigid, robust</td><td>Tiny, deflects and breaks easily; runout matters</td></tr>
+<tr><td>Machine</td><td>Normal stiffness and accuracy</td><td>High stiffness, thermal stability, nm resolution, high spindle speeds</td></tr>
+<tr><td>Measurement</td><td>Gauges, CMM</td><td>Microscopes, AFM/SEM, white-light interferometry</td></tr>
+<tr><td>Burrs, chip disposal</td><td>Manageable</td><td>Burrs comparable to feature size; chips hard to remove</td></tr>
+<tr><td>Process energy</td><td>Large per event</td><td>Very small, precisely controlled per event (low-energy pulses)</td></tr>
+</tbody></table></div>
+
+<h2>Practise</h2>
+<div class="recall" data-id="l19-r1">
+<p class="q"><span class="marks">5 marks</span>End-sem 2025 Q5(a): Explain the need for micromachining in modern industries. Discuss the classification of micromachining processes and differentiate between macro and micromachining with suitable examples.</p>
+<div class="model">
+<p><strong>Need (1½):</strong> miniaturised products (MEMS, micro-fluidics, implants), electronics (micro-vias, wafer planarisation), injector and cooling holes, micro moulds and optics; better performance and less material.</p>
+<p><strong>Classification (1½):</strong> traditional (micro turning/milling/drilling) vs advanced: mechanical (µUSM, µAJM), thermal (µEDM, laser, EBM, IBM/FIB), chemical/electrochemical (PCM, µECM, ECDM), and nanofinishing (AFM, MAF, MRF, MRAFF, CMP, EEM).</p>
+<p><strong>Macro vs micro (2):</strong> table above with at least four rows: edge-radius/minimum chip thickness, size effect in specific energy, grain-size effect, tool deflection, machine stiffness, metrology. Example: drilling a 10 mm hole by twist drill vs a 50 µm injector hole by micro-EDM.</p>
+</div></div>
+
+<h2>Quick check</h2>
+<div class="quiz">
+<p class="q">1. The "size effect" in micromachining means…</p>
+<ol class="opts"><li>Parts shrink after cooling down</li>
+<li>Tools grow larger than features</li>
+<li>Chips weld onto the tool</li>
+<li data-correct>Specific cutting energy rises sharply</li>
+</ol>
+<p class="why">As uncut chip thickness approaches the edge radius, ploughing dominates and energy per unit volume climbs.</p>
+</div>
+<div class="quiz">
+<p class="q">2. Below the minimum chip thickness, the tool mostly…</p>
+<ol class="opts"><li>Shears a continuous chip cleanly</li>
+<li>Fractures the brittle work surface</li>
+<li data-correct>Ploughs and rubs the surface</li>
+<li>Melts a thin surface layer</li>
+</ol>
+<p class="why">No chip forms; material is pushed aside elastically/plastically.</p>
+</div>
+<div data-scoreboard></div>
+
+<div class="source"><span class="label">Primary source</span>
+Syllabus reading #4: V.K. Jain (ed.), <em>Introduction to Micromachining</em> (Alpha Science), opening chapters on classification and macro vs micro. Jain (2002) Ch 4 introduction for the case for fine finishing.</div>
+<div class="ask"><strong>Ask your teacher:</strong> "Explain minimum chip thickness with a sketch" or "Which micromachining process for a 50 µm hole in glass?"</div>
+
+<div class="done-box" data-done-slot></div>
+<nav class="pager">
+<a href="0018-hybrid-compare-and-select.html"><span>Previous</span>← Compare and select hybrid processes</a>
+<a class="next" href="0020-abrasive-flow-machining.html"><span>Next</span>Abrasive flow machining →</a>
+</nav>
+</main>
+<script src="../../assets/learn.js"></script>
+</body>
+</html>
