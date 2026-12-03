@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quick Revision · AMP</title>
+<meta name="description" content="One-hour revision of every Advanced Machining Processes topic: principle, key numbers, applications, advantages and limitations of 28 processes, plus the most-asked comparisons.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="../../assets/portal.css">
+<style>
+ .toc{display:flex;flex-wrap:wrap;gap:.35rem;font-family:var(--sans);font-size:.82rem;position:sticky;top:2.6rem;z-index:5;background:var(--paper);padding:.5rem 0;border-bottom:1px solid var(--rule)}
+ .toc a{border:1px solid var(--rule);border-radius:999px;padding:.15rem .6rem;text-decoration:none}
+ .tb{font-family:var(--sans);font-size:.75rem;font-weight:600;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:.05rem .5rem;vertical-align:middle}
+ .pcs{display:grid;gap:.7rem;grid-template-columns:1fr}
+ @media(min-width:760px){.pcs{grid-template-columns:1fr 1fr}}
+ .pc{border:1px solid var(--rule);border-radius:var(--radius);padding:.75rem .85rem;background:var(--paper-2);break-inside:avoid}
+ .pc h3{margin:0 0 .25rem;font-size:1rem;font-family:var(--sans)}
+ .pc .more{float:right;font-size:.75rem;font-weight:600}
+ .pc .pr{margin:.2rem 0 .4rem;font-size:.95rem}
+ .pc dl{margin:0;font-family:var(--sans);font-size:.82rem;line-height:1.45}
+ .pc dt{font-weight:700;color:var(--ink-2);margin-top:.3rem;font-size:.72rem;text-transform:uppercase;letter-spacing:.04em}
+ .pc dd{margin:0}
+ .pl{display:grid;gap:.3rem;margin-top:.45rem;font-family:var(--sans);font-size:.82rem;line-height:1.45}
+ .pl .ok{border-left:3px solid var(--good);padding-left:.45rem} .pl .ok b{color:var(--good)}
+ .pl .no{border-left:3px solid var(--bad);padding-left:.45rem} .pl .no b{color:var(--bad)}
+ .plan td:first-child{white-space:nowrap;font-weight:700}
+ @media print{.toc{position:static} .pc{background:#fff} .pcs{grid-template-columns:1fr 1fr} h2{break-before:page}}
+</style>
+</head>
+<body data-course="amp">
+<header class="topbar">
+  <nav class="crumbs"><a href="../../index.html">Portal</a><span class="sep">/</span><a href="../index.html">AMP</a><span class="sep">/</span><span>Quick revision</span></nav>
+  <span class="spacer"></span>
+  <a class="pill" href="parameter-graphs.html">Graphs</a>
+</header>
+<main class="wide">
+<p class="kicker">Reference · All units · 60 minutes</p>
+<h1>AMP in one hour: every process, every comparison</h1>
+<p class="lede">28 processes from all five units on one page: principle, key numbers, applications, advantages and limitations, then the comparisons examiners ask most.</p>
+
+<div class="callout exam"><span class="label">The 60-minute plan</span>
+<div class="table-wrap"><table class="plan"><tbody>
+<tr><td>0–10</td><td>Units 1–2: read each card, then cover it and say the principle + 2 applications aloud.</td></tr>
+<tr><td>10–30</td><td>Unit 3: same, plus redraw the EDM and RC sketches on paper once.</td></tr>
+<tr><td>30–42</td><td>Unit 4: cards, then the Q4(b) five-process comparison from memory.</td></tr>
+<tr><td>42–55</td><td>Unit 5: cards, then AFM vs MAF vs MRF vs MRAFF from memory.</td></tr>
+<tr><td>55–60</td><td>Selection table and formula strip. Anything you couldn't recall: open its lesson tonight.</td></tr>
+</tbody></table></div>
+<p>Also sketch 2–3 <a href="parameter-graphs.html">parameter graphs</a> per process when you write any "effect of parameters" answer.</p></div>
+
+<nav class="toc"><a href="#u1">Unit 1</a><a href="#u2">Unit 2</a><a href="#u3">Unit 3</a><a href="#u4">Unit 4</a><a href="#u5">Unit 5</a><a href="#cmp-tables">Comparisons</a><a href="#select">Selection</a><a href="#formulas">Formulas</a></nav>
+
+<h2 id="u1">Unit 1 · Mechanical energy <span class="tb">10 min</span></h2>
+<div class="pcs">
+<article class="pc" id="ajm"><h3>AJM · Abrasive jet machining</h3><p class="pr">Dry gas jet carries fine abrasive at high velocity; grains micro-chip brittle work.</p>
+<dl><dt>Key numbers · parameters</dt><dd>Jet 200–400 m/s · Al₂O₃/SiC, fine grains · nozzle pressure 2–8.5 kgf/cm² · SOD 0.75–1 mm for max MRR · MRR peaks then falls with abrasive flow</dd><dt>Applications</dt><dd>Cutting, drilling thin glass/ceramics · deburring, frosting, cleaning · etching marks</dd></dl>
+<div class="pl"><div class="ok"><b>✓</b> No heat · brittle &amp; heat-sensitive work · intricate shapes · cheap</div><div class="no"><b>✗</b> Low MRR · stray cutting &amp; taper · nozzle wear · dust, abrasive not reusable · poor on soft metals</div></div></article>
+<article class="pc" id="usm"><h3>USM · Ultrasonic machining</h3><p class="pr">Tool vibrating at ~20 kHz hammers abrasive slurry grains into brittle work → micro-chipping; tool shape copied.</p>
+<dl><dt>Key numbers · parameters</dt><dd>~20 kHz, small amplitude · transducer (piezo/magnetostrictive) + horn + tool · B₄C/SiC/Al₂O₃ slurry · coarse grit ↑MRR, ↓finish · optimum static load</dd><dt>Applications</dt><dd>Holes &amp; cavities in glass, ceramics, carbide, gems · coining · brittle dies</dd></dl>
+<div class="pl"><div class="ok"><b>✓</b> Non-conductive brittle work · no heat, no burrs · good finish</div><div class="no"><b>✗</b> Low MRR · tool wear · poor on ductile metals · limited depth</div></div></article>
+<article class="pc" id="wjm"><h3>WJM · Water jet machining</h3><p class="pr">Water at very high pressure through a jewel orifice; the jet&#x27;s momentum cuts soft material.</p>
+<dl><dt>Key numbers · parameters</dt><dd>Intensifier up to ~400 MPa · jet up to ~900 m/s · sapphire nozzle 0.07–0.5 mm · SOD 3–25 mm</dd><dt>Applications</dt><dd>Paper, food, rubber, foam, plastics, leather, wood, insulation, composites</dd></dl>
+<div class="pl"><div class="ok"><b>✓</b> Cold · no dust · omnidirectional, no start hole · narrow kerf</div><div class="no"><b>✗</b> Soft materials only (use AWJM for hard) · noise · nozzle wear · cost</div></div></article>
+</div>
+<h2 id="u2">Unit 2 · Chemical &amp; electrochemical <span class="tb">10 min</span></h2>
+<div class="pcs">
+<article class="pc" id="chm"><h3>CHM · Chemical machining</h3><p class="pr">Masked work dipped in etchant; exposed metal dissolves (chemical milling/blanking).</p>
+<dl><dt>Key numbers · parameters</dt><dd>Etch rate ~µm/min (e.g. 0.02 mm/min) · undercut sideways · etch factor = depth/undercut · cut-and-peel maskant</dd><dt>Applications</dt><dd>Aircraft skin weight reduction · thin parts, blanks · tapered sections</dd></dl>
+<div class="pl"><div class="ok"><b>✓</b> Stress &amp; burr free · large areas at once · any hardness</div><div class="no"><b>✗</b> Slow · undercut · hazardous chemicals · H₂ embrittlement · shallow only</div></div></article>
+<article class="pc" id="pcm"><h3>PCM · Photochemical machining</h3><p class="pr">CHM with a photoresist mask: UV through artwork → develop → etch → strip.</p>
+<dl><dt>Key numbers · parameters</dt><dd>Exposure dose = irradiance × time · photoresist + phototool · thin sheet</dd><dt>Applications</dt><dd>PCBs, lead frames, shims, meshes, encoder discs, fine thin parts</dd></dl>
+<div class="pl"><div class="ok"><b>✓</b> Fine detail · cheap tooling change · burr &amp; stress free</div><div class="no"><b>✗</b> Thin sheet only · undercut · chemical disposal</div></div></article>
+<article class="pc" id="ecm"><h3>ECM · Electrochemical machining</h3><p class="pr">Anodic dissolution (Faraday) of conductive work by a shaped cathode in fast-flowing electrolyte.</p>
+<dl><dt>Key numbers · parameters</dt><dd>DC 5–25 V, very high current · IEG &lt; 1 mm · NaCl/NaNO₃ at 20–30 m/s · MRR = ηIA/(ZFρ)</dd><dt>Applications</dt><dd>Turbine blades · forging dies · deep holes · superalloys</dd></dl>
+<div class="pl"><div class="ok"><b>✓</b> No tool wear · high MRR · stress, burr, heat free · hardness irrelevant</div><div class="no"><b>✗</b> Conductive only · complex tool design · corrosive electrolyte, sludge · sharp corners hard · high capital</div></div></article>
+<article class="pc" id="ech"><h3>ECH · Electrochemical honing</h3><p class="pr">Honing tool with insulating abrasive sticks on a cathode body; dissolution + honing that scrapes off passive film.</p>
+<dl><dt>Key numbers · parameters</dt><dd>Low-voltage DC · electrolyte through bore · most removal electrochemical</dd><dt>Applications</dt><dd>Hardened gears, cylinder bores, hydraulic bores</dd></dl>
+<div class="pl"><div class="ok"><b>✓</b> Faster than honing · no heat · good finish &amp; roundness</div><div class="no"><b>✗</b> Conductive only · equipment cost</div></div></article>
+<article class="pc" id="ecd"><h3>ECD · Electrochemical deburring</h3><p class="pr">Insulated cathode placed near the burr; localised dissolution removes burrs and rounds edges in seconds.</p>
+<dl><dt>Key numbers · parameters</dt><dd>Short cycle (seconds) · tool shaped per part · electrolyte NaCl/NaNO₃</dd><dt>Applications</dt><dd>Intersecting internal holes in valve bodies · gears · fuel system parts</dd></dl>
+<div class="pl"><div class="ok"><b>✓</b> Fast, selective · reaches internal burrs · no new burrs</div><div class="no"><b>✗</b> Conductive only · tooling per part</div></div></article>
+</div>
+<h2 id="u3">Unit 3 · Thermal energy <span class="tb">20 min</span></h2>
+<div class="pcs">
+<article class="pc" id="edm"><h3>EDM · Electric discharge machining <a class="more" href="../lessons/0006-edm-parameters-answer-numericals.html">lesson →</a></h3><p class="pr">Repetitive sparks in dielectric between tool (−) and work (+) melt &amp; vaporise craters; tool shape copied.</p>
+<dl><dt>Key numbers · parameters</dt><dd>IEG 12–50 µm · 80–100 V pulsed · ~10,000 °C · MRR 0.1–10 mm³/min·A · Ra 0.8–3.1 µm · recast 2.5–50 µm · Vb ≈ 0.72 V₀ (RC)</dd><dt>Applications</dt><dd>Hardened dies &amp; moulds · fine deep holes (injectors) · broken taps · splines, D-holes</dd></dl>
+<div class="pl"><div class="ok"><b>✓</b> Any conductive hardness · no force · complex shapes · burr-free</div><div class="no"><b>✗</b> Conductive only · low MRR · tool wear, overcut · recast/HAZ, fatigue ↓ ~15%</div></div></article>
+<article class="pc" id="wedm"><h3>Wire EDM <a class="more" href="../lessons/0007-wire-edm.html">lesson →</a></h3><p class="pr">Continuously fed wire (Ø0.05–0.3 mm) in DI water cuts CNC through-contours.</p>
+<dl><dt>Key numbers · parameters</dt><dd>~1 MHz pulses · ≤ ~20–30 A · ±7 µm · Ra ~0.1 µm · stratified Zn-coated wire · U–V taper axes</dd><dt>Applications</dt><dd>Punch/die sets · carbide, PCD tools · extrusion dies · gears</dd></dl>
+<div class="pl"><div class="ok"><b>✓</b> No tool to make · any 2D contour · high accuracy · die cost −30–70%</div><div class="no"><b>✗</b> Through-cuts only · slow · wire breakage · conductive only</div></div></article>
+<article class="pc" id="lbm"><h3>LBM · Laser beam machining <a class="more" href="../lessons/0008-laser-beam-machining.html">lesson →</a></h3><p class="pr">Coherent, monochromatic light focused (W = fθ) to 10⁶–10⁸ W/cm² melts and vaporises (ablation); assist gas clears melt.</p>
+<dl><dt>Key numbers · parameters</dt><dd>Ruby 0.69 µm · Nd:YAG 1.06 µm · CO₂ 10.6 µm · holes 0.125–1.25 mm, L/D ≤ 100:1 · efficiency &lt; 1%</dd><dt>Applications</dt><dd>Turbine cooling holes · diamond dies, jewel bearings · sheet cutting · marking, scribing</dd></dl>
+<div class="pl"><div class="ok"><b>✓</b> Any material · no contact · tiny holes · works in air</div><div class="no"><b>✗</b> Al/Cu reflect · very low efficiency · taper, recast, HAZ · thin sections</div></div></article>
+<article class="pc" id="ebm"><h3>EBM · Electron beam machining <a class="more" href="../lessons/0009-electron-beam-machining.html">lesson →</a></h3><p class="pr">Electrons from a hot cathode accelerated (≤150 kV), magnetically focused in vacuum; KE → heat → vaporisation.</p>
+<dl><dt>Key numbers · parameters</dt><dd>Vacuum 10⁻⁴–10⁻⁵ torr · beam current 100 µA–1 A · pulse 50 µs–10 ms · holes 0.1–1.4 mm · MRR = ηP/W</dd><dt>Applications</dt><dd>Mass perforation (filters, combustor domes) · spinnerets · injector holes · EB lithography</dd></dl>
+<div class="pl"><div class="ok"><b>✓</b> Any material · very fine, fast holes · electronic beam steering</div><div class="no"><b>✗</b> Vacuum time &amp; chamber size · X-rays · cost · thin work only</div></div></article>
+<article class="pc" id="pam"><h3>PAM · Plasma arc machining <a class="more" href="../lessons/0010-plasma-arc-machining.html">lesson →</a></h3><p class="pr">Arc ionises gas in a constricted nozzle; plasma jet (11,000–30,000 °C) melts work and blows melt out.</p>
+<dl><dt>Key numbers · parameters</dt><dd>Transferred (work +, 85–90%) vs non-transferred (nozzle +, 65–75%) · ≤1000 A ~200 V · S = 25.4/t · ±0.8–3 mm · HAZ 0.75–5 mm</dd><dt>Applications</dt><dd>SS, Al, Ti, Cu plate cutting · bevelling · plasma turning · spraying</dd></dl>
+<div class="pl"><div class="ok"><b>✓</b> Very fast · thick plate · cuts what oxy-fuel can&#x27;t</div><div class="no"><b>✗</b> Poor accuracy, wide kerf · large HAZ, dross · fumes, noise, UV</div></div></article>
+<article class="pc" id="ibm"><h3>IBM · Ion beam machining <a class="more" href="../lessons/0011-ion-beam-machining.html">lesson →</a></h3><p class="pr">Ar⁺ ions accelerated in vacuum knock surface atoms out (sputtering) — no melting.</p>
+<dl><dt>Key numbers · parameters</dt><dd>Sputter yield S = atoms/ion · ḣ = JSM/(ρF) · nm/min · neutraliser for insulators</dd><dt>Applications</dt><dd>Ion milling of ICs · gratings · optics figuring · TEM thinning</dd></dl>
+<div class="pl"><div class="ok"><b>✓</b> Any material · nm precision · no HAZ</div><div class="no"><b>✗</b> Extremely slow · costly vacuum · mask erosion, redeposition</div></div></article>
+</div>
+<h2 id="u4">Unit 4 · Hybrid processes <span class="tb">12 min</span></h2>
+<div class="pcs">
+<article class="pc" id="ecg"><h3>ECG · Electrochemical grinding <a class="more" href="../lessons/0014-electrochemical-grinding.html">lesson →</a></h3><p class="pr">Metal-bonded abrasive wheel (−), work (+), electrolyte: ~90% dissolution + ~10% abrasion; grits set the gap.</p>
+<dl><dt>Key numbers · parameters</dt><dd>4–15 V · 1200–1800 m/min · gap ~0.025 mm · Ra 0.12–0.8 µm · wheel life ~10× · three zones</dd><dt>Applications</dt><dd>Carbide inserts · hypodermic needles · turbine blades · honeycomb</dd></dl>
+<div class="pl"><div class="ok"><b>✓</b> No heat, burrs, stress · low wheel wear · ~10× MRR on hard alloys</div><div class="no"><b>✗</b> Conductive only · electrolyte corrosion · fatigue pitting</div></div></article>
+<article class="pc" id="ecam"><h3>ECAM · Electrochemical arc machining <a class="more" href="../lessons/0015-ecam-and-ecdm.html">lesson →</a></h3><p class="pr">Pulsed DC in electrolyte: dissolution plus arc/spark erosion in the same pulse.</p>
+<dl><dt>Key numbers · parameters</dt><dd>Pulsed power · electrolyte flow · conductive work</dd><dt>Applications</dt><dd>Fast drilling &amp; shaping of hard alloys</dd></dl>
+<div class="pl"><div class="ok"><b>✓</b> Combines ECM&#x27;s rate/finish with EDM-like erosion</div><div class="no"><b>✗</b> Thin recast · tool wear · harder control</div></div></article>
+<article class="pc" id="ecdm"><h3>ECDM · Electrochemical discharge machining <a class="more" href="../lessons/0015-ecam-and-ecdm.html">lesson →</a></h3><p class="pr">Small cathode + large anode in NaOH/KOH; H₂ gas film; sparks above critical voltage melt glass + alkali etches.</p>
+<dl><dt>Key numbers · parameters</dt><dd>Critical voltage · ~30–50 V DC · work outside the circuit</dd><dt>Applications</dt><dd>Micro-holes &amp; channels in glass, quartz, ceramics</dd></dl>
+<div class="pl"><div class="ok"><b>✓</b> Machines non-conductors · cheap micro features</div><div class="no"><b>✗</b> Low MRR · depth limit · cracks/HAZ</div></div></article>
+<article class="pc" id="awjm"><h3>AWJM · Abrasive water jet machining <a class="more" href="../lessons/0016-abrasive-water-jet-machining.html">lesson →</a></h3><p class="pr">~400 MPa water jet accelerates abrasive in a mixing tube; erosion cuts almost anything cold.</p>
+<dl><dt>Key numbers · parameters</dt><dd>v = √(2P/ρ) · critical pressure · optimum abrasive flow · small SOD · kerf 0.75–2.25 mm · up to 200 mm</dd><dt>Applications</dt><dd>Composites, ceramics, stone, metals · honeycomb · nuclear decommissioning</dd></dl>
+<div class="pl"><div class="ok"><b>✓</b> Any material · no HAZ · no delamination</div><div class="no"><b>✗</b> Noise · nozzle wear · taper on thick parts</div></div></article>
+<article class="pc" id="vam"><h3>VAM · Vibration-assisted machining <a class="more" href="../lessons/0017-vibration-and-laser-assisted-machining.html">lesson →</a></h3><p class="pr">Ultrasonic vibration (~20–40 kHz, µm amplitude) on tool → intermittent cutting if v_c &lt; 2πfa.</p>
+<dl><dt>Key numbers · parameters</dt><dd>Frequency, amplitude, direction · low cutting speed</dd><dt>Applications</dt><dd>Ti/Inconel turning · CFRP drilling · rotary ultrasonic machining of ceramics</dd></dl>
+<div class="pl"><div class="ok"><b>✓</b> Lower force &amp; heat · better finish · ductile-mode cutting of brittle work</div><div class="no"><b>✗</b> Speed ceiling · tuning, equipment</div></div></article>
+<article class="pc" id="lam"><h3>LAM · Laser-assisted machining <a class="more" href="../lessons/0017-vibration-and-laser-assisted-machining.html">lesson →</a></h3><p class="pr">Laser heats work just ahead of the tool; softened layer cut with lower force.</p>
+<dl><dt>Key numbers · parameters</dt><dd>Laser power · spot lead distance · speed, feed</dd><dt>Applications</dt><dd>Turning Si₃N₄ ceramics, Inconel, Ti</dd></dl>
+<div class="pl"><div class="ok"><b>✓</b> Lower force &amp; tool wear · plastic cutting of ceramics</div><div class="no"><b>✗</b> Cost · thermal damage risk</div></div></article>
+</div>
+<h2 id="u5">Unit 5 · Micromachining &amp; finishing <span class="tb">13 min</span></h2>
+<div class="pcs">
+<article class="pc" id="micro"><h3>Micromachining (overview) <a class="more" href="../lessons/0019-micromachining-overview.html">lesson →</a></h3><p class="pr">Features ~1–999 µm or µm-level removal; needs MEMS, medical, electronics, injectors, optics.</p>
+<dl><dt>Key points</dt><dd>Classes: traditional micro cutting · advanced mechanical/thermal/chemical · nanofinishing</dd><dt>Macro vs micro</dt><dd>Macro vs micro: minimum chip thickness &amp; ploughing · size effect · grain size · tool deflection · metrology</dd></dl></article>
+<article class="pc" id="afm"><h3>AFM · Abrasive flow machining <a class="more" href="../lessons/0020-abrasive-flow-machining.html">lesson →</a></h3><p class="pr">Viscoelastic abrasive putty extruded back and forth through passages; acts as a self-deforming stone.</p>
+<dl><dt>Key numbers · parameters</dt><dd>0.7–22 MPa · machine + tooling + media · Ra to 0.05 µm · ±5 µm · restriction → most finishing</dd><dt>Applications</dt><dd>Recast removal after EDM · extrusion dies · nozzles · valve bodies</dd></dl>
+<div class="pl"><div class="ok"><b>✓</b> Internal inaccessible passages · many parts at once</div><div class="no"><b>✗</b> Low MRR · can&#x27;t fix form errors · tooling per part</div></div></article>
+<article class="pc" id="maf"><h3>MAF · Magnetic abrasive finishing <a class="more" href="../lessons/0021-magnetic-abrasive-finishing.html">lesson →</a></h3><p class="pr">Iron + abrasive particles form a flexible brush between N–S poles; field sets pressure (P ∝ Hₐ²).</p>
+<dl><dt>Key numbers · parameters</dt><dd>Flux density ↑ → removal ↑ · clearance ↑ → removal ↓ · coarse grain ↑ removal, ↓ finish · Si₃N₄ 0.45 → 0.04 µm</dd><dt>Applications</dt><dd>Cylinders, tubes, flat ceramics · deburring</dd></dl>
+<div class="pl"><div class="ok"><b>✓</b> Controllable force · works on non-magnetic work</div><div class="no"><b>✗</b> Low MRR · limited geometries</div></div></article>
+<article class="pc" id="mrf"><h3>MRF · Magnetorheological finishing <a class="more" href="../lessons/0022-mrf-and-mraff.html">lesson →</a></h3><p class="pr">MR fluid ribbon on a wheel stiffens in a field under the optic; deterministic dwell-time polishing.</p>
+<dl><dt>Key numbers · parameters</dt><dd>Carbonyl iron + abrasive + carrier · field-controlled yield stress</dd><dt>Applications</dt><dd>Precision lenses, aspheres, mirrors</dd></dl>
+<div class="pl"><div class="ok"><b>✓</b> Sub-nm finish · deterministic figure correction</div><div class="no"><b>✗</b> Mostly external optics · fluid management</div></div></article>
+<article class="pc" id="mraff"><h3>MRAFF · Magnetorheological abrasive flow finishing <a class="more" href="../lessons/0022-mrf-and-mraff.html">lesson →</a></h3><p class="pr">AFM extrusion of MR polishing fluid; electromagnet stiffens it only in the finishing zone.</p>
+<dl><dt>Key numbers · parameters</dt><dd>Flux density · extrusion pressure · cycles · ~30 nm on stainless steel</dd><dt>Applications</dt><dd>Internal passages, dies, medical tubes</dd></dl>
+<div class="pl"><div class="ok"><b>✓</b> Field controls abrasive force in-process (AFM can&#x27;t)</div><div class="no"><b>✗</b> Equipment complexity</div></div></article>
+<article class="pc" id="cmp"><h3>CMP · Chemical mechanical polishing <a class="more" href="../lessons/0023-chemical-mechanical-polishing.html">lesson →</a></h3><p class="pr">Slurry chemistry softens the top layer; pad + abrasive remove it, high points first.</p>
+<dl><dt>Key numbers · parameters</dt><dd>Preston: MRR = k_p·P·V · pad, slurry pH, down-force, speed</dd><dt>Applications</dt><dd>IC planarisation · wafers · disks</dd></dl>
+<div class="pl"><div class="ok"><b>✓</b> Global flatness · low damage</div><div class="no"><b>✗</b> Dishing, erosion, scratches · consumables · slow on SiC</div></div></article>
+<article class="pc" id="eem"><h3>EEM · Elastic emission machining <a class="more" href="../lessons/0024-eem-and-plasma-assisted-polishing.html">lesson →</a></h3><p class="pr">Ultrafine particles carried without contact; they chemisorb to surface atoms and remove them one by one.</p>
+<dl><dt>Key numbers · parameters</dt><dd>No mechanical contact · powder chemistry decides removal</dd><dt>Applications</dt><dd>X-ray / EUV mirrors · Si surfaces</dd></dl>
+<div class="pl"><div class="ok"><b>✓</b> Atomically smooth, defect-free</div><div class="no"><b>✗</b> Extremely slow</div></div></article>
+<article class="pc" id="pap"><h3>PAP · Plasma-assisted polishing <a class="more" href="../lessons/0024-eem-and-plasma-assisted-polishing.html">lesson →</a></h3><p class="pr">Atmospheric water-vapour plasma oxidises SiC (≈10× softer); soft CeO₂ removes only the oxide.</p>
+<dl><dt>Key numbers · parameters</dt><dd>~0.1 nm rms · no subsurface damage</dd><dt>Applications</dt><dd>SiC, GaN, diamond wafers</dd></dl>
+<div class="pl"><div class="ok"><b>✓</b> Damage-free atomically flat hard crystals</div><div class="no"><b>✗</b> Rate limited by plasma modification</div></div></article>
+</div>
+
+<h2 id="cmp-tables">Most-asked comparisons</h2>
+<h3>Conventional vs non-traditional (NTM)</h3>
+<div class="table-wrap"><table class="compare"><thead><tr><th>Aspect</th><th>Conventional</th><th>NTM</th></tr></thead><tbody>
+<tr><td>Tool</td><td>Harder than work, contact</td><td>No contact / energy as tool</td></tr>
+<tr><td>Hardness limit</td><td>Work must be softer than tool</td><td>Hardness irrelevant</td></tr>
+<tr><td>Forces, stresses</td><td>Large</td><td>Small or none</td></tr>
+<tr><td>Shapes</td><td>Limited by tool path</td><td>Intricate, micro, internal</td></tr>
+<tr><td>MRR, cost</td><td>High MRR, low cost</td><td>Low MRR (mostly), high cost</td></tr>
+</tbody></table></div>
+<h3>AJM vs USM vs WJM/AWJM</h3>
+<div class="table-wrap"><table class="wide compare"><thead><tr><th>Aspect</th><th>AJM</th><th>USM</th><th>WJM / AWJM</th></tr></thead><tbody>
+<tr><td>Carrier / tool</td><td>Dry gas + abrasive</td><td>Vibrating tool + slurry</td><td>Water (+ abrasive)</td></tr>
+<tr><td>Mechanism</td><td>Erosion, micro-chipping</td><td>Hammering, micro-chipping</td><td>Jet erosion / shear</td></tr>
+<tr><td>Best on</td><td>Thin brittle</td><td>Brittle cavities, holes</td><td>Soft (WJM); anything (AWJM)</td></tr>
+<tr><td>Shape</td><td>Cutting, deburring</td><td>Shaped tool → cavity copy</td><td>2D profiles</td></tr>
+</tbody></table></div>
+<h3>ECM vs EDM</h3>
+<div class="table-wrap"><table class="compare"><thead><tr><th>Aspect</th><th>ECM</th><th>EDM</th></tr></thead><tbody>
+<tr><td>Principle</td><td>Anodic dissolution (Faraday)</td><td>Spark erosion: melt + vaporise</td></tr>
+<tr><td>Medium</td><td>Electrolyte (conductor)</td><td>Dielectric (insulator until breakdown)</td></tr>
+<tr><td>Power</td><td>Continuous DC 5–25 V, huge current</td><td>Pulsed DC ~80–100 V</td></tr>
+<tr><td>Tool wear</td><td>None</td><td>Yes</td></tr>
+<tr><td>Surface</td><td>Stress-free, no HAZ</td><td>Recast, HAZ, microcracks</td></tr>
+<tr><td>MRR</td><td>High</td><td>Low</td></tr>
+<tr><td>Accuracy</td><td>Lower (gap varies)</td><td>Better</td></tr>
+</tbody></table></div>
+<h3>EDM vs Wire EDM</h3>
+<div class="table-wrap"><table class="compare"><thead><tr><th>Aspect</th><th>Die-sinking EDM</th><th>Wire EDM</th></tr></thead><tbody>
+<tr><td>Tool</td><td>Shaped Cu/graphite electrode</td><td>Fresh wire Ø0.05–0.3 mm</td></tr>
+<tr><td>Dielectric</td><td>Oil, work submerged</td><td>DI water jets</td></tr>
+<tr><td>Feature</td><td>Blind 3D cavities</td><td>Through contours</td></tr>
+<tr><td>Tool wear issue</td><td>Overcut, corner wear</td><td>None (wire used once)</td></tr>
+</tbody></table></div>
+<h3>LBM vs EBM</h3>
+<div class="table-wrap"><table class="compare"><thead><tr><th>Aspect</th><th>LBM</th><th>EBM</th></tr></thead><tbody>
+<tr><td>Energy</td><td>Photons</td><td>Electrons</td></tr>
+<tr><td>Medium</td><td>Air / any transparent</td><td>Vacuum</td></tr>
+<tr><td>Materials</td><td>Any non-reflective (Al, Cu hard)</td><td>Any (reflectivity irrelevant)</td></tr>
+<tr><td>Efficiency</td><td>Very low (&lt;1%)</td><td>Higher</td></tr>
+<tr><td>Hazard</td><td>Eye/skin radiation</td><td>X-rays</td></tr>
+<tr><td>Throughput</td><td>Open air, flexible</td><td>Batch-limited by pump-down</td></tr>
+</tbody></table></div>
+<h3>PAM vs EBM vs IBM (End-sem 2025 Q3b)</h3>
+<div class="table-wrap"><table class="wide compare"><thead><tr><th>Aspect</th><th>PAM</th><th>EBM</th><th>IBM</th></tr></thead><tbody>
+<tr><td>Removal</td><td>Melting, jet blows out</td><td>Vaporisation</td><td>Sputtering (no melt)</td></tr>
+<tr><td>Medium</td><td>Gas</td><td>Vacuum</td><td>Vacuum</td></tr>
+<tr><td>Scale</td><td>mm kerf, ±0.8–3 mm</td><td>µm holes</td><td>nm</td></tr>
+<tr><td>HAZ</td><td>0.75–5 mm</td><td>Small</td><td>None</td></tr>
+<tr><td>Micro / nano</td><td>Unsuitable</td><td>Micro: yes</td><td>Nano: best</td></tr>
+</tbody></table></div>
+<h3>ECG vs grinding vs ECM</h3>
+<div class="table-wrap"><table class="wide compare"><thead><tr><th>Aspect</th><th>ECG</th><th>Grinding</th><th>ECM</th></tr></thead><tbody>
+<tr><td>Removal</td><td>~90% ECD + 10% abrasion</td><td>100% abrasion</td><td>100% ECD</td></tr>
+<tr><td>Heat, burrs</td><td>None</td><td>Yes</td><td>None</td></tr>
+<tr><td>Tool wear</td><td>Low</td><td>High on hard work</td><td>None</td></tr>
+<tr><td>Passive film</td><td>Scraped by grits</td><td>—</td><td>Slows removal</td></tr>
+<tr><td>Tooling</td><td>Standard wheel</td><td>Standard wheel</td><td>Complex shaped cathode</td></tr>
+</tbody></table></div>
+<h3>ECG vs ECDM vs LAM vs AWJM vs VAM (End-sem 2025 Q4b)</h3>
+<div class="table-wrap"><table class="wide compare"><thead><tr><th>Aspect</th><th>ECG</th><th>ECDM</th><th>LAM</th><th>AWJM</th><th>VAM</th></tr></thead><tbody>
+<tr><td>Mechanism</td><td>ECD + abrasion</td><td>Discharge + etching</td><td>Laser softens, tool cuts</td><td>Abrasive erosion</td><td>Intermittent cutting</td></tr>
+<tr><td>Work</td><td>Conductive</td><td>Glass, ceramics</td><td>Ceramics, superalloys</td><td>Any</td><td>Brittle, Ti, CFRP</td></tr>
+<tr><td>Thermal damage</td><td>None</td><td>Some</td><td>Risk</td><td>None</td><td>Reduced</td></tr>
+<tr><td>Pick for</td><td>Carbide tools</td><td>Micro holes in glass</td><td>Turning Si₃N₄</td><td>Cutting composites</td><td>Holes in ceramics</td></tr>
+</tbody></table></div>
+<h3>VAM vs LAM</h3>
+<div class="table-wrap"><table class="compare"><thead><tr><th>Aspect</th><th>VAM</th><th>LAM</th></tr></thead><tbody>
+<tr><td>Assist</td><td>Ultrasonic vibration</td><td>Laser heat</td></tr>
+<tr><td>Effect</td><td>Lower force &amp; heat</td><td>Softens work</td></tr>
+<tr><td>Heat in work</td><td>Reduced</td><td>Raised deliberately</td></tr>
+<tr><td>Risk</td><td>Speed limit</td><td>Thermal damage, cost</td></tr>
+</tbody></table></div>
+<h3>AFM vs MAF vs MRF vs MRAFF</h3>
+<div class="table-wrap"><table class="wide compare"><thead><tr><th>Aspect</th><th>AFM</th><th>MAF</th><th>MRF</th><th>MRAFF</th></tr></thead><tbody>
+<tr><td>Tool</td><td>Abrasive putty</td><td>Magnetic abrasive brush</td><td>MR ribbon on wheel</td><td>MR fluid extruded</td></tr>
+<tr><td>Force control</td><td>Pressure only</td><td>Magnetic field</td><td>Magnetic field</td><td>Field + pressure</td></tr>
+<tr><td>Surfaces</td><td>Internal passages</td><td>Cylinders, flats</td><td>Optics (external)</td><td>Internal passages</td></tr>
+<tr><td>Finish</td><td>~50 nm</td><td>~40 nm</td><td>sub-nm</td><td>~30 nm</td></tr>
+</tbody></table></div>
+<h3>CMP vs EEM vs PAP</h3>
+<div class="table-wrap"><table class="wide compare"><thead><tr><th>Aspect</th><th>CMP</th><th>EEM</th><th>PAP</th></tr></thead><tbody>
+<tr><td>Softening</td><td>Slurry chemistry</td><td>Chemical bonding of particles</td><td>Plasma oxidation</td></tr>
+<tr><td>Contact</td><td>Pad + abrasive</td><td>None (fluid film)</td><td>Soft abrasive on oxide</td></tr>
+<tr><td>Use</td><td>IC planarisation</td><td>X-ray/EUV optics</td><td>SiC wafers</td></tr>
+</tbody></table></div>
+<h3>Macro vs micro machining</h3>
+<div class="table-wrap"><table class="compare"><thead><tr><th>Aspect</th><th>Macro</th><th>Micro</th></tr></thead><tbody>
+<tr><td>Chip vs edge radius</td><td>Chip ≫ edge radius</td><td>Comparable: ploughing</td></tr>
+<tr><td>Specific energy</td><td>~Constant</td><td>Rises sharply (size effect)</td></tr>
+<tr><td>Material</td><td>Homogeneous</td><td>Grain size matters</td></tr>
+<tr><td>Tool / machine</td><td>Rigid, normal</td><td>Deflects; ultra-stiff, precise machine</td></tr>
+</tbody></table></div>
+<h3>Thermal vs non-thermal processes</h3>
+<div class="table-wrap"><table class="compare"><thead><tr><th>Aspect</th><th>Thermal (EDM, LBM, EBM, PAM)</th><th>Non-thermal (USM, AJM, ECM, CHM)</th></tr></thead><tbody>
+<tr><td>Removal</td><td>Melting, vaporisation</td><td>Abrasion, erosion, dissolution</td></tr>
+<tr><td>Surface</td><td>Recast, HAZ</td><td>No thermal damage</td></tr>
+<tr><td>Typical use</td><td>Holes, slots, cutting</td><td>Brittle shaping, stress-free surfaces</td></tr>
+</tbody></table></div>
+
+<h2 id="select">Which process? (scenario questions)</h2>
+<div class="table-wrap"><table class="compare"><thead><tr><th>If the job is…</th><th>Choose</th></tr></thead><tbody>
+<tr><td>Non-conductive &amp; brittle (glass, ceramics)</td><td><strong>USM, AJM, AWJM, LBM; ECDM for micro glass; VAM / LAM for ceramics</strong></td></tr>
+<tr><td>Hard conductive, blind 3D cavity</td><td><strong>Die-sinking EDM</strong></td></tr>
+<tr><td>Hard conductive, through contour</td><td><strong>Wire EDM</strong></td></tr>
+<tr><td>Many tiny holes in thin sheet</td><td><strong>EBM (or LBM)</strong></td></tr>
+<tr><td>Thick SS / Al / Ti plate, fast</td><td><strong>PAM (transferred arc)</strong></td></tr>
+<tr><td>Reflective Al / Cu, deep holes</td><td><strong>EDM or EBM — not LBM</strong></td></tr>
+<tr><td>No heat allowed, conductive</td><td><strong>ECM, ECG, CHM</strong></td></tr>
+<tr><td>Heat-sensitive composites</td><td><strong>AWJM / WJM</strong></td></tr>
+<tr><td>Large thin aerospace panels, weight cut</td><td><strong>CHM (chemical milling)</strong></td></tr>
+<tr><td>Burrs inside intersecting holes</td><td><strong>ECD or AFM</strong></td></tr>
+<tr><td>Carbide tool sharpening</td><td><strong>ECG (or EDG)</strong></td></tr>
+<tr><td>Internal passage nanofinish</td><td><strong>AFM → MRAFF</strong></td></tr>
+<tr><td>Optics figure correction</td><td><strong>MRF; atomic smoothness → EEM</strong></td></tr>
+<tr><td>Wafer planarisation</td><td><strong>CMP; SiC → plasma-assisted polishing</strong></td></tr>
+<tr><td>Nano patterning</td><td><strong>IBM / FIB</strong></td></tr>
+</tbody></table></div>
+<p class="small">Always justify with: conductivity, hardness/brittleness, heat damage allowed?, feature type (hole, cavity, profile, finish), size and volume.</p>
+
+<h2 id="formulas">Formula strip</h2>
+<div class="table-wrap"><table class="compare"><tbody>
+<tr><td>ECM / ECG</td><td><code>MRR = ηIA/(ZFρ)</code></td></tr>
+<tr><td>EDM RC</td><td><code>Vc = V₀(1 − e^(−t/RC)) · max power at Vb ≈ 0.72 V₀ · spark energy ½CVb² · MRR ∝ 1/Rc</code></td></tr>
+<tr><td>EDM finish</td><td><code>H = K·Vb^0.5·C^0.33 (experimental) · h ∝ C^(1/3)Vb^(2/3)</code></td></tr>
+<tr><td>EDM energy → MRR</td><td><code>MRR = η·E·f/(ρu) or η·VI·duty/(ρu)</code></td></tr>
+<tr><td>EBM</td><td><code>MRR = ηP/W · W = ρ[cₛΔTₛ + L_f + c_lΔT_l + L_v] · P = VI</code></td></tr>
+<tr><td>LBM</td><td><code>I = P/(πd²/4) · E_pulse = P_avg/f · W = fθ · δ ≈ √(αt)</code></td></tr>
+<tr><td>PAM</td><td><code>S = 25.4/t (500 A) · P_gas = ṁc_pΔT</code></td></tr>
+<tr><td>IBM</td><td><code>ḣ = JSM/(ρF)</code></td></tr>
+<tr><td>AWJM / WJM</td><td><code>v = √(2P/ρ) · Q = C_d(πd²/4)v · P_jet = PQ · v_awj = ṁ_w v_w/(ṁ_w + ṁ_a)</code></td></tr>
+<tr><td>VAM</td><td><code>separation if v_c &lt; 2πfa</code></td></tr>
+<tr><td>MAF</td><td><code>F = (πD³/6)κH ∂H/∂x · P ∝ Hₐ²</code></td></tr>
+<tr><td>CMP</td><td><code>MRR = k_p·P·V</code></td></tr>
+<tr><td>CHM / PCM</td><td><code>etch time = depth/etch rate · undercut = lateral rate × time · exposure = irradiance × time</code></td></tr>
+</tbody></table></div>
+<p class="small">Full derivations and worked answers: <a href="unit3-formula-sheet.html">Unit 3 formulas</a> · <a href="unit45-formula-sheet.html">Units 4–5 formulas</a>. Units 1–2 numbers summarised from Jain Ch 2, 3, 5, 11 and Jagadeesha Ch 2–5; these units have no lessons on the portal yet.</p>
+</main>
+<script src="../../assets/learn.js"></script>
+</body>
+</html>
