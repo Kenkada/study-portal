@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Robust Design and Taguchi Loss · PDD Unit 3</title>
+<meta name="description" content="Robust design: noise and control factors, the P-diagram, Taguchi's quadratic loss function and its derivation, the constant k numerical, S/N ratios and the seven-step robust design method. End-sem 2025 Q3(b).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/portal.css">
+<link rel="stylesheet" href="../assets/pdd.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+</head>
+<body data-course="pdd" data-lesson="0002">
+<header class="topbar">
+  <nav class="crumbs"><a href="../../index.html">Portal</a><span class="sep">/</span><a href="../index.html">PDD</a><span class="sep">/</span><span>Unit 3 · L2</span></nav>
+  <span class="spacer"></span>
+  <a class="pill" href="../reference/qna.html">Q&amp;A</a>
+</header>
+<main>
+<p class="kicker">Unit 3 · Lesson 2 · ~25 min · Derivation + numerical</p>
+<h1>Robust design and the Taguchi loss function</h1>
+<p class="lede">A product that is "within spec" can still cost money. Taguchi's idea: every step away from the target loses something, and a robust design makes the product insensitive to the things you cannot control.</p>
+<div class="meta"><span class="chip exam">End-sem 2025 Q3(b) · 5 marks</span><span class="chip">Ulrich Ch 15</span><span class="chip">CO3</span></div>
+
+<div class="callout key"><span class="label">Your win today</span>
+<p>Define robust design, give a noise factor and a control factor, draw the P-diagram and loss curve, derive L = k(y − m)², and find k from a given loss.</p></div>
+
+<h2>What is robust design?</h2>
+<p>A <strong>robust product</strong> performs as intended even under non-ideal conditions such as manufacturing variation or a range of operating situations. <strong>Robust design</strong> is the development activity of improving the desired performance while minimising the effect of <strong>noise</strong>: uncontrolled variation. Experiments find <strong>robust setpoints</strong>, values of the controllable parameters at which performance stays on target across that variation (Ulrich, p.314).</p>
+<div class="vs">
+<div><h4>Control factor</h4><p>A design variable the engineer sets.</p><ul><li>Seat belt: webbing stiffness, anchor geometry</li><li>Injection moulding: mould temperature, hold time</li></ul></div>
+<div><h4>Noise factor</h4><p>A variable that cannot, or will not, be controlled.</p><ul><li>Seat belt: passenger size, crash severity, clothing</li><li>Moulding: ambient humidity, resin lot variation</li></ul></div>
+</div>
+<figure><div class="sheet"><img src="../assets/diagrams/p-diagram.svg" alt="P-diagram: signal input enters the product or process box, response exits to the right, control factors act from above, noise factors from below."></div>
+<figcaption>The parameter (P) diagram, step 1 of every robust design study (Ulrich Exhibit 15-4 style).</figcaption></figure>
+
+<p><strong>Two shooters analogy.</strong> Sam's shots are tightly grouped but off-centre; John's are centred but scattered. Sam is the better shooter: he only needs to adjust his sights (shift the mean). John needs lengthy training (reduce variance). Robust design first <em>reduces variation</em>, then <em>moves the mean onto target</em> with a scaling factor: Taguchi's <strong>two-step optimisation</strong>.</p>
+<p><strong>Exploit non-linearity.</strong> If a response is flat in one region of a factor and steep in another, set the factor in the flat region: noise in that factor then barely moves the output. Use a factor with a linear effect to bring the mean back to target.</p>
+
+<h2>The Taguchi loss function</h2>
+<p>The traditional "goalpost" view says a part inside the limits m ± Δ₀ is perfect and one just outside is scrap. Taguchi argued that loss to society (rework, warranty, customer dissatisfaction) grows <em>continuously</em> as the characteristic y moves away from its target m.</p>
+<figure><div class="sheet"><img src="../assets/diagrams/taguchi-loss.svg" alt="Quadratic loss curve L equals k times y minus m squared, compared with a red step function that is zero inside the specification limits and A-nought outside."></div>
+<figcaption>Quadratic loss vs goalpost loss. At the limit m ± Δ₀ both give A₀; inside, Taguchi still counts a loss.</figcaption></figure>
+
+<h3>Derivation</h3>
+<p>Expand the loss L(y) in a Taylor series about the target m:</p>
+<div class="formula">\[ L(y) = L(m) + L'(m)(y-m) + \frac{L''(m)}{2!}(y-m)^2 + \dots \]</div>
+<ol>
+<li>At target the loss is zero: \(L(m) = 0\).</li>
+<li>Loss is a minimum at target, so the slope is zero: \(L'(m) = 0\).</li>
+<li>Neglect third- and higher-order terms (small deviations).</li>
+</ol>
+<div class="formula boxed">\[ L(y) = k\,(y-m)^2, \qquad k = \frac{L''(m)}{2} \]</div>
+<p><strong>Finding k:</strong> if the loss is A₀ when the deviation is Δ₀ (for example the cost of repair or replacement at the specification limit),</p>
+<div class="formula">\[ A_0 = k\,\Delta_0^2 \;\Rightarrow\; k = \frac{A_0}{\Delta_0^2} \]</div>
+<p><strong>Average loss for a batch</strong> with mean ȳ and standard deviation σ: \( \bar L = k\,[\sigma^2 + (\bar y - m)^2] \). Loss falls by cutting variance <em>and</em> by centring the mean, exactly the two-step idea.</p>
+
+<div class="table-wrap"><table>
+<thead><tr><th>Characteristic</th><th>Loss function</th><th>S/N ratio to maximise</th><th>Example</th></tr></thead>
+<tbody>
+<tr><td>Nominal-the-best</td><td>k(y − m)²</td><td>10 log(ȳ² / s²)</td><td>Shaft diameter, voltage</td></tr>
+<tr><td>Smaller-the-better</td><td>k y²</td><td>−10 log(Σy² / n)</td><td>Wear, noise, shrinkage</td></tr>
+<tr><td>Larger-the-better</td><td>k / y²</td><td>−10 log(Σ(1/y²) / n)</td><td>Weld strength, fuel economy</td></tr>
+</tbody></table></div>
+
+<div class="numeric" data-answer="50000" data-tol="0.01" data-unit="₹ per unit²">
+<p class="q">End-sem 2025 Q3(b): the economic loss at a deviation of 0.2 units is ₹2000. Find the Taguchi constant k.</p>
+<div class="solution"><p>k = A₀ / Δ₀² = 2000 / (0.2)² = 2000 / 0.04 = <strong>₹50,000 per unit²</strong>. Then L(y) = 50,000 (y − m)². Check: at deviation 0.1, L = 50,000 × 0.01 = ₹500, a quarter of the loss at 0.2.</p></div>
+</div>
+<div class="numeric" data-answer="625" data-tol="0.01" data-unit="₹">
+<p class="q">Same k. Batch 1 is centred on target with σ = 0.05. Batch 2 has the same σ but its mean is 0.1 off target. What is the average loss per unit of batch 2?</p>
+<div class="solution"><p>L̄ = k[σ² + (ȳ − m)²] = 50,000 × (0.05² + 0.1²) = 50,000 × (0.0025 + 0.01) = <strong>₹625</strong>. Batch 1 loses only 50,000 × 0.0025 = ₹125, so centring the mean saves ₹500 per unit.</p></div>
+</div>
+
+<h2>The robust design method (seven steps)</h2>
+<div class="flow">
+<div><b>1. Identify control factors, noise factors and performance metrics</b>draw the P-diagram</div>
+<div><b>2. Formulate an objective function</b>maximise, minimise, hit target, or S/N ratio</div>
+<div><b>3. Develop the experimental plan</b>orthogonal array (inner) × noise array (outer)</div>
+<div><b>4. Run the experiment</b>vary control and noise factors, record responses</div>
+<div><b>5. Conduct the analysis</b>analysis of means (ANOM): factor-effect plots</div>
+<div><b>6. Select and confirm factor setpoints</b>best levels, then a confirmation run</div>
+<div class="back">7. Reflect and repeat: if confirmation fails, look for interactions and iterate</div>
+</div>
+<p><strong>Why orthogonal arrays?</strong> 4 factors at 3 levels need 3⁴ = 81 runs as a full factorial, but only 1 + k(n − 1) = 1 + 4 × 2 = 9 runs as an L9 orthogonal array, which still tests every level of every factor in a balanced way. Crossing the L9 inner array with an L4 noise outer array gives 36 trials. The price: interactions are confounded with main effects.</p>
+<p>Taguchi's three design stages: <strong>system design</strong> (choose the concept), <strong>parameter design</strong> (pick robust setpoints, the step above), <strong>tolerance design</strong> (tighten tolerances only where the loss justifies the cost).</p>
+
+<figure><div class="sheet"><img src="../assets/diagrams/fish-variation.svg" alt="Fishbone diagram: performance varies because of manufacturing, environment, usage, deterioration, design and supply causes."></div>
+<figcaption>Cause-and-effect diagram of noise: these are the factors a robust design must tolerate.</figcaption></figure>
+
+<h2>Applications</h2>
+<ul>
+<li><strong>Car seat belt restraint</strong> (Ulrich's chapter example): find webbing stiffness, friction and anchor settings that restrain passengers of every size in crashes of varying severity.</li>
+<li><strong>Ina Tile Company</strong> (classic Taguchi case): kiln temperature varied across the stack; instead of rebuilding the kiln, raising the lime content made tile size insensitive to temperature.</li>
+<li><strong>Machining</strong>: choosing speed, feed and coolant so surface finish stays good as tool wear and material hardness vary.</li>
+</ul>
+
+<h2>Practise</h2>
+<div class="recall" data-id="pdd-l2-r1">
+<p class="q"><span class="marks">5 marks</span>End-sem 2025 Q3(b): Define robust design. Give one example of a noise factor and one control factor in a robust design experiment. Explain the Taguchi loss function and derive the constant k if the economic loss at a deviation of 0.2 units is ₹2000.</p>
+<div class="model">
+<p><strong>Definition (1):</strong> robust product performs as intended under noise (manufacturing variation, environment, usage); robust design finds control-factor setpoints that minimise sensitivity to noise. P-diagram sketch.</p>
+<p><strong>Factors (1):</strong> seat belt: control = webbing stiffness; noise = passenger size (or crash severity).</p>
+<p><strong>Loss function (2):</strong> goalpost vs quadratic sketch; Taylor expansion about m with L(m) = 0, L′(m) = 0 → L = k(y − m)²; k = A₀/Δ₀².</p>
+<p><strong>Numerical (1):</strong> k = 2000/0.2² = ₹50,000 per unit²; L = 50,000(y − m)².</p>
+</div></div>
+
+<h2>Quick check</h2>
+<div class="quiz">
+<p class="q">1. If the deviation from target doubles, Taguchi loss becomes…</p>
+<ol class="opts"><li>Twice as large</li>
+<li>Half as large</li>
+<li>Exactly the same</li>
+<li data-correct>Four times larger</li>
+</ol>
+<p class="why">L ∝ (y − m)², so 2× deviation gives 4× loss.</p>
+</div>
+<div class="quiz">
+<p class="q">2. Which is a noise factor for a domestic refrigerator's cooling performance?</p>
+<ol class="opts"><li>Compressor motor rating chosen</li>
+<li data-correct>Kitchen ambient room temperature</li>
+<li>Insulation wall thickness specified</li>
+<li>Refrigerant charge mass specified</li>
+</ol>
+<p class="why">The designer cannot control the user's kitchen temperature; the others are design choices.</p>
+</div>
+<div class="quiz">
+<p class="q">3. An L9 orthogonal array for four three-level factors needs…</p>
+<ol class="opts"><li>81 runs</li>
+<li>12 runs</li>
+<li data-correct>9 runs</li>
+<li>27 runs</li>
+</ol>
+<p class="why">1 + k(n − 1) = 1 + 4 × 2 = 9, versus 3⁴ = 81 for a full factorial.</p>
+</div>
+<div data-scoreboard></div>
+
+<div class="source"><span class="label">Primary source</span>
+Ulrich &amp; Eppinger 6e, Ch 15 "Robust Design" (p.313–331); robust design slides in your folder (P-diagram, orthogonal arrays); Taguchi &amp; Clausing, "Robust Quality", <em>Harvard Business Review</em>, Jan–Feb 1990.</div>
+<div class="ask"><strong>Ask your teacher:</strong> "Show me how to read a factor-effects (ANOM) plot" or "Derive the average loss k[σ² + (ȳ − m)²]".</div>
+
+<div class="done-box" data-done-slot></div>
+<nav class="pager">
+<a href="0001-dfm-and-dfa.html"><span>Previous</span>← DFM and DFA</a>
+<a class="next" href="0003-industrial-design.html"><span>Next</span>Industrial design →</a>
+</nav>
+</main>
+<script src="../../assets/learn.js"></script>
+</body>
+</html>

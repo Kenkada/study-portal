@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Product Development Economics · PDD Unit 5</title>
+<meta name="description" content="Product development economics: cost structure, fixed and variable cost, break-even, pricing, target costing, life-cycle costing, NPV, payback, make-or-buy and a worked cost-benefit analysis. End-sem 2025 Q5(a).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/portal.css">
+<link rel="stylesheet" href="../assets/pdd.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+</head>
+<body data-course="pdd" data-lesson="0008">
+<header class="topbar">
+  <nav class="crumbs"><a href="../../index.html">Portal</a><span class="sep">/</span><a href="../index.html">PDD</a><span class="sep">/</span><span>Unit 5 · L8</span></nav>
+  <span class="spacer"></span>
+  <a class="pill" href="../reference/qna.html">Q&amp;A</a>
+</header>
+<main>
+<p class="kicker">Unit 5 · Lesson 8 · ~30 min · Numericals</p>
+<h1>Product development economics and cost-benefit analysis</h1>
+<p class="lede">A product must work, and it must pay. Economics links each design decision (material, process, part count, automation) to cost, price, investment and profit.</p>
+<div class="meta"><span class="chip exam">End-sem 2025 Q5(a) · 5 marks</span><span class="chip">Professor's Unit V slides</span><span class="chip">Ulrich Ch 18</span><span class="chip">CO5</span></div>
+
+<div class="callout key"><span class="label">Your win today</span>
+<p>Define PD economics, draw the break-even chart and the cash-flow curve, and solve break-even, NPV, payback and a full cost-benefit example.</p></div>
+
+<h2>What it is</h2>
+<p><strong>Product development economics</strong> is the systematic evaluation of the costs, investments, revenues, risks and financial returns of developing, manufacturing, marketing and supporting a product over its life cycle. It tells the team whether a concept can be developed and sold profitably (professor's slides, Unit V).</p>
+<p><strong>Why engineers need it</strong>: an e-bike with a premium battery, aluminium frame and regenerative braking that costs ₹90,000 to make will fail if the target market pays only ₹65,000. Material, process, part count, tolerances, automation and packaging are all economic decisions taken on the drawing board.</p>
+<p><strong>Objectives</strong>: estimate development and production cost; test economic feasibility; pick cost-effective materials and processes; set price and expected profit; find break-even volume; compare design alternatives; assess financial risk; support go/no-go decisions.</p>
+
+<h2>Cost structure</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Cost</th><th>Includes</th></tr></thead>
+<tbody>
+<tr><td>R&amp;D (development) cost</td><td>Market research, concept work, CAD and simulation, prototypes, testing, certification. Non-recurring.</td></tr>
+<tr><td>Manufacturing cost</td><td>Direct material + direct labour + manufacturing overhead</td></tr>
+<tr><td>Fixed cost F</td><td>Independent of volume: rent, depreciation, insurance, licences, tooling</td></tr>
+<tr><td>Variable cost v per unit</td><td>Material, packaging, consumables, piece-rate labour</td></tr>
+</tbody></table></div>
+<div class="formula">\[ C_{total} = F + vQ, \qquad \text{average unit cost} = \frac{F}{Q} + v \]</div>
+<p class="small">Slide example: F = ₹4,00,000/month, v = ₹600, Q = 2,000 → total ₹16,00,000, average ₹800 per part. Spreading F over more units is <strong>economies of scale</strong>.</p>
+
+<h2>Break-even analysis</h2>
+<figure><div class="sheet"><img src="../assets/diagrams/break-even.svg" alt="Break-even chart with fixed cost, total cost and revenue lines crossing at Q equals F over p minus v."></div>
+<figcaption>At break-even, revenue = total cost: pQ = F + vQ.</figcaption></figure>
+<div class="formula">\[ Q_{BE} = \frac{F}{p - v}, \qquad \text{contribution per unit} = p - v, \qquad \text{CM ratio} = \frac{p-v}{p} \]</div>
+<div class="numeric" data-answer="400" data-tol="0.001" data-unit="motors">
+<p class="q">Electric motor (slide Example 2): F = ₹12,00,000, v = ₹2,000, p = ₹5,000. Break-even quantity?</p>
+<div class="solution"><p>Contribution = 5000 − 2000 = ₹3000. Q<sub>BE</sub> = 12,00,000 / 3000 = <strong>400 motors</strong>. Break-even sales = 400 × 5000 = ₹20,00,000; CM ratio = 3000/5000 = 60 %.</p></div>
+</div>
+<p class="small"><strong>Limits</strong>: assumes constant price and unit variable cost, fixed cost constant within the relevant range, production = sales, fixed product mix.</p>
+
+<h2>Pricing and target costing</h2>
+<ul>
+<li><strong>Cost-plus</strong>: price = cost × (1 + markup). Markup is on cost; margin is on price: 25 % markup = 20 % margin.</li>
+<li><strong>Market-based</strong>: price set by competitors and demand.</li>
+<li><strong>Value-based</strong>: price set by value to the customer (an efficient motor saves electricity for years).</li>
+<li><strong>Target costing</strong> starts from the market: <em>target cost = expected selling price − desired profit</em>. E-scooter: 90,000 − 18,000 = ₹72,000. If the current design costs ₹80,000, the ₹8,000 gap is closed by fewer parts, better material use, standard parts and simpler assembly, not by cheaper, worse material.</li>
+</ul>
+
+<h2>Time value of money: PV, NPV, IRR, payback</h2>
+<figure><div class="sheet"><img src="../assets/diagrams/cash-flow.svg" alt="Cumulative cash flow curve dips during development to a minimum at launch, then rises and crosses zero at break-even time."></div>
+<figcaption>Cumulative cash flow of a development project (after Ulrich Ch 18).</figcaption></figure>
+<div class="formula">\[ PV = \frac{FV}{(1+r)^t}, \qquad NPV = \sum_{t=0}^{n}\frac{CF_t}{(1+r)^t} \]</div>
+<p>Decision: NPV &gt; 0 accept; NPV = 0 earns exactly the required return; NPV &lt; 0 reject. <strong>IRR</strong> is the discount rate at which NPV = 0; accept if IRR &gt; required return. <strong>Payback period</strong> = initial investment ÷ annual cash inflow (simple, but ignores the time value of money and cash after payback).</p>
+<div class="numeric" data-answer="-21037" data-tol="0.002" data-unit="₹">
+<p class="q">Slide Example 4: invest ₹10,00,000 now; inflows ₹3,00,000, ₹4,00,000, ₹5,00,000 in years 1–3; r = 10 %. NPV?</p>
+<div class="solution"><p>PV = 3,00,000/1.1 + 4,00,000/1.21 + 5,00,000/1.331 = 2,72,727 + 3,30,579 + 3,75,657 = 9,78,963. NPV = 9,78,963 − 10,00,000 = <strong>−₹21,037</strong>. Slightly negative: the project does not meet the 10 % return.</p></div>
+</div>
+
+<h2>Other tools from the slides</h2>
+<div class="table-wrap"><table class="wide">
+<thead><tr><th>Tool</th><th>Idea</th><th>Slide example</th></tr></thead>
+<tbody>
+<tr><td>Life-cycle costing</td><td>Purchase + operating + maintenance + disposal over the whole life</td><td>Motor A: 50,000 + 10(30,000 + 5,000) = ₹4,00,000; Motor B: 65,000 + 10(24,000 + 3,000) = ₹3,35,000 → B is cheaper over life</td></tr>
+<tr><td>Make-or-buy</td><td>Compare F + vQ (make) with supplier price × Q (buy)</td><td>10,000 brackets: make 5,00,000 + 80 × 10,000 = ₹13,00,000; buy 125 × 10,000 = ₹12,50,000 → buy. Indifference Q = 5,00,000/(125 − 80) ≈ 11,112</td></tr>
+<tr><td>Learning curve</td><td>Each doubling of cumulative output cuts average time to the learning rate</td><td>100 h first unit, 80 %: 4 units → 100 × 0.8² = 64 h average</td></tr>
+<tr><td>Sensitivity analysis</td><td>Change one input, see the effect on profit/NPV</td><td>+10 % material cost drops profit from ₹10 lakh to ₹7 lakh → material is a key risk</td></tr>
+<tr><td>Scenario analysis</td><td>Optimistic, most likely, pessimistic cases</td><td>Demand and material cost combinations</td></tr>
+</tbody></table></div>
+
+<h2>Cost-benefit analysis: a worked example</h2>
+<p><strong>Cost-benefit analysis</strong> lists all costs and all benefits of a decision in money terms, discounts them to the present, and accepts the option if benefits exceed costs (benefit-cost ratio BCR &gt; 1, or NPV &gt; 0).</p>
+<p><strong>Decision</strong>: after a DFA study, should a firm spend ₹8,00,000 now on a new injection mould that integrates five parts into one housing? Savings in assembly labour and parts: ₹3,00,000 per year for 4 years. Discount rate 10 %.</p>
+<div class="flow">
+<div><b>1. Identify alternatives</b>keep old design (do-nothing) vs new mould</div>
+<div><b>2. List costs</b>mould ₹8,00,000 at year 0 (non-recurring)</div>
+<div><b>3. List benefits</b>₹3,00,000/year saved, years 1–4</div>
+<div><b>4. Discount</b>PV of benefits = 3,00,000 × (0.909 + 0.826 + 0.751 + 0.683) = ₹9,50,960</div>
+<div><b>5. Compare</b>NPV = 9,50,960 − 8,00,000 = ₹1,50,960; BCR = 9,50,960 / 8,00,000 = 1.19; payback = 8/3 = 2.67 years</div>
+<div class="gate"><b>6. Decide</b>NPV &gt; 0 and BCR &gt; 1 → invest; check sensitivity (what if volume falls 30 %?) and qualitative factors</div>
+</div>
+<div class="numeric" data-answer="1.19" data-tol="0.01">
+<p class="q">Recompute the benefit-cost ratio of the mould example.</p>
+<div class="solution"><p>Annuity factor at 10 % for 4 years = 3.1699. PV benefits = 3,00,000 × 3.1699 = 9,50,960. BCR = 9,50,960 / 8,00,000 = <strong>1.19</strong>.</p></div>
+</div>
+<p><strong>Ulrich's four-step economic analysis</strong>: (1) build a base-case financial model (development, ramp-up, marketing, production costs and sales revenue by period → NPV); (2) run sensitivity analysis (tornado chart); (3) use it to understand trade-offs among the four objectives: development time, development cost, product performance, unit cost; (4) consider qualitative factors (strategy, competitors, environment).</p>
+<figure><div class="sheet"><img src="../assets/diagrams/fish-economics.svg" alt="Fishbone: a product loses money due to cost, market, time, investment, risk and design causes."></div>
+<figcaption>Cause-and-effect diagram: why a product's NPV turns negative.</figcaption></figure>
+
+<h2>Practise</h2>
+<div class="recall" data-id="pdd-l8-r1">
+<p class="q"><span class="marks">5 marks</span>End-sem 2025 Q5(a): Explain Product Development Economics with an example of cost-benefit analysis.</p>
+<div class="model">
+<p><strong>Concept (1.5):</strong> definition, objectives, design decisions fix cost early; cost elements (R&amp;D, manufacturing, fixed/variable); tools (break-even, NPV, payback, target and life-cycle costing).</p>
+<p><strong>Diagram (1):</strong> break-even chart or cumulative cash-flow curve.</p>
+<p><strong>Example (2.5):</strong> the mould investment: costs, benefits, PV, NPV ₹1.51 lakh, BCR 1.19, payback 2.67 yr → accept; add sensitivity and qualitative check.</p>
+</div></div>
+
+<h2>Quick check</h2>
+<div class="quiz">
+<p class="q">1. Raising the selling price while costs stay fixed makes break-even quantity…</p>
+<ol class="opts"><li data-correct>Fall</li>
+<li>Rise</li>
+<li>Double</li>
+<li>Unchanged</li>
+</ol>
+<p class="why">Q<sub>BE</sub> = F/(p − v): larger contribution, fewer units needed.</p>
+</div>
+<div class="quiz">
+<p class="q">2. The main weakness of the simple payback period is that it…</p>
+<ol class="opts"><li>needs a discount rate first</li>
+<li>uses only fixed cost data</li>
+<li>cannot compare two different projects</li>
+<li data-correct>ignores time value of money</li>
+</ol>
+<p class="why">It also ignores cash after payback. Discounted payback fixes the first problem.</p>
+</div>
+<div data-scoreboard></div>
+
+<div class="source"><span class="label">Primary source</span>
+Dr. A. Narasimhulu, MEMEE503 Unit V slides part 1 (NSUT), examples 1–6; Ulrich &amp; Eppinger 6e, Ch 18 "Product Development Economics".</div>
+<div class="ask"><strong>Ask your teacher:</strong> "Give me an IRR problem to solve by trial" or "Why is NPV preferred over payback?"</div>
+
+<div class="done-box" data-done-slot></div>
+<nav class="pager">
+<a href="0007-managing-projects.html"><span>Previous</span>← Managing projects</a>
+<a class="next" href="0009-economic-analysis-democratization.html"><span>Next</span>Economic analysis and democratization →</a>
+</nav>
+</main>
+<script src="../../assets/learn.js"></script>
+</body>
+</html>

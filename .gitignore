@@ -23,6 +23,13 @@
 !/MD/reference/
 !/MD/assets/
 
+!/PDD/
+/PDD/*
+!/PDD/index.html
+!/PDD/lessons/
+!/PDD/reference/
+!/PDD/assets/
+
 # To add a course later (e.g. BEV), copy the AMP lines above and change AMP to the course folder.
 
 # Never publish source documents, even if one lands inside a published folder.

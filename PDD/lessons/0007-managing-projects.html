@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Managing Projects · PDD Unit 4</title>
+<meta name="description" content="Managing product development projects: task dependencies, design structure matrix, Gantt and PERT charts, the critical path, the baseline project plan, accelerating projects, execution and post-mortem review.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="../../assets/portal.css">
+<link rel="stylesheet" href="../assets/pdd.css">
+</head>
+<body data-course="pdd" data-lesson="0007">
+<header class="topbar">
+  <nav class="crumbs"><a href="../../index.html">Portal</a><span class="sep">/</span><a href="../index.html">PDD</a><span class="sep">/</span><span>Unit 4 · L7</span></nav>
+  <span class="spacer"></span>
+  <a class="pill" href="../reference/qna.html">Q&amp;A</a>
+</header>
+<main>
+<p class="kicker">Unit 4 · Lesson 7 · ~22 min</p>
+<h1>Managing projects: dependencies, the critical path and the plan</h1>
+<p class="lede">A development project is a network of tasks. Find which tasks wait on which, find the longest chain, and you know how long the project takes and where to push to finish sooner.</p>
+<div class="meta"><span class="chip">Syllabus Unit 4 · not asked in 2025, likely as a part question</span><span class="chip">Ulrich Ch 19</span><span class="chip">CO4</span></div>
+
+<div class="callout key"><span class="label">Your win today</span>
+<p>Name the three task relationships, read a DSM, draw a PERT chart and find the critical path, and list five ways to accelerate a project.</p></div>
+
+<h2>How tasks relate</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Relationship</th><th>Meaning</th><th>Example</th></tr></thead>
+<tbody>
+<tr><td><strong>Sequential</strong></td><td>B needs A's output, so A must finish first</td><td>Specs before concept design</td></tr>
+<tr><td><strong>Parallel</strong></td><td>Both depend on a common task but not on each other</td><td>Housing design and PCB design after architecture</td></tr>
+<tr><td><strong>Coupled</strong></td><td>Each needs the other's output; they iterate together</td><td>Motor sizing and battery sizing</td></tr>
+</tbody></table></div>
+<h3>Design structure matrix (DSM)</h3>
+<p>List the tasks in order as rows and columns. A mark in row B, column A means "B needs information from A". Marks <strong>below the diagonal</strong> are normal sequential flow; marks <strong>above the diagonal</strong> show feedback, i.e. coupled tasks that will iterate. Re-ordering the DSM to push marks below the diagonal and to cluster coupled tasks into blocks is how teams plan iterations (Ulrich Ch 19).</p>
+
+<h2>Gantt and PERT charts</h2>
+<div class="vs">
+<div><h4>Gantt chart</h4><p>Horizontal time line with one bar per task; shaded part shows progress. Easy to read and to track status. <strong>Does not show dependencies</strong> explicitly.</p></div>
+<div><h4>PERT chart</h4><p>Network of task boxes with arrows for dependencies and durations. Shows the <strong>critical path</strong>. Cannot show loops (coupled tasks are lumped into one box).</p></div>
+</div>
+<figure><div class="sheet"><img src="../assets/diagrams/pert.svg" alt="PERT chart: A specs 2 weeks leads to B design 6 and C tooling RFQ 3; B to D prototype 5; C to E order tools 4; D and E to F test 3; F to G launch 1. Critical path A-B-D-F-G is 17 weeks."></div>
+<figcaption>The <strong>critical path</strong> is the longest chain of dependent tasks. Any delay on it delays the whole project; tasks off it have slack.</figcaption></figure>
+<div class="numeric" data-answer="4" data-tol="0.001" data-unit="weeks">
+<p class="q">In the chart above, task C (tooling RFQ) slips by 3 weeks. By how many weeks can C slip in total before the launch date moves?</p>
+<div class="solution"><p>Path A-C-E-F-G = 2 + 3 + 4 + 3 + 1 = 13 weeks; critical path = 17 weeks. Slack = 17 − 13 = <strong>4 weeks</strong>. A 3-week slip is absorbed; a 5-week slip would make A-C-E-F-G = 18 weeks, the new critical path.</p></div>
+</div>
+
+<h2>The baseline project plan (contract book)</h2>
+<div class="flow">
+<div><b>Project mission statement</b>goals, target market, constraints</div>
+<div><b>Task list</b>all tasks with effort estimates</div>
+<div><b>Team staffing and organisation</b>who, how much time, which structure</div>
+<div><b>Schedule</b>DSM → PERT/critical path → Gantt with milestones</div>
+<div><b>Budget</b>staff, prototypes, tooling, testing, outside services</div>
+<div><b>Risk plan</b>major risks and how each will be reduced</div>
+<div class="back">Modification rules: how the plan is changed and who signs off</div>
+</div>
+
+<h2>Accelerating a project</h2>
+<p>The only way to finish sooner is to <strong>shorten the critical path</strong> (Ulrich Ch 19):</p>
+<ul>
+<li>Start the project early; a week saved at the start is worth the same as one at the end.</li>
+<li>Manage scope: resist adding features ("feature creep").</li>
+<li>Facilitate the exchange of essential information; co-locate the team.</li>
+<li>Complete critical-path tasks faster: add people or effort there, not elsewhere.</li>
+<li>Overlap sequential tasks using early, partial information; build a prototype to restructure dependencies.</li>
+<li>Remove tasks: reuse parts and platforms, buy standard components, outsource well-defined tasks.</li>
+</ul>
+<h3>Executing and closing</h3>
+<p><strong>Coordination</strong>: weekly meetings, status reports, informal communication, the schedule display. <strong>Corrective actions</strong> when late: change the timing or the number of meetings, change staff, co-locate, ask for more effort, focus effort on critical tasks, engage outside resources, or finally change scope or schedule. <strong>Post-mortem</strong>: after the project, review strengths and weaknesses of the plan, process and results, so the next project learns.</p>
+<figure><div class="sheet"><img src="../assets/diagrams/fish-project.svg" alt="Fishbone: project late and over budget due to planning, tasks, people, technical, suppliers and scope causes."></div>
+<figcaption>Cause-and-effect diagram for a late, over-budget development project.</figcaption></figure>
+
+<h2>Practise</h2>
+<div class="recall" data-id="pdd-l7-r1">
+<p class="q"><span class="marks">5 marks</span>Explain the tools used for planning a product development project. What is the critical path and why is it important?</p>
+<div class="model">
+<p>Task relationships (sequential, parallel, coupled); DSM (marks above diagonal = iteration); Gantt (timing, progress) vs PERT (dependencies, critical path), with a small PERT sketch; critical path = longest chain, sets project duration, delays on it delay launch, focus acceleration there; baseline plan contents (mission, tasks, staffing, schedule, budget, risks).</p>
+</div></div>
+
+<h2>Quick check</h2>
+<div class="quiz">
+<p class="q">1. A DSM mark above the diagonal indicates…</p>
+<ol class="opts"><li>A purely parallel task pair here</li>
+<li>A task that can be removed</li>
+<li data-correct>Feedback from a later task here</li>
+<li>A task off the critical path</li>
+</ol>
+<p class="why">An earlier task needs information from a later one, so the two are coupled and will iterate.</p>
+</div>
+<div class="quiz">
+<p class="q">2. Adding engineers to a non-critical task usually…</p>
+<ol class="opts"><li>Shortens the whole project duration</li>
+<li data-correct>Leaves the launch date unchanged</li>
+<li>Creates a new critical path</li>
+<li>Removes all the task coupling</li>
+</ol>
+<p class="why">The project length is set by the critical path; a non-critical task already has slack.</p>
+</div>
+<div data-scoreboard></div>
+
+<div class="source"><span class="label">Primary source</span>
+Ulrich &amp; Eppinger 6e, Ch 19 "Managing Projects" (p.393–420), Cheetah cartridge project example.</div>
+<div class="ask"><strong>Ask your teacher:</strong> "Give me a 6-task network to find the critical path" or "How do I re-order a DSM?"</div>
+
+<div class="done-box" data-done-slot></div>
+<nav class="pager">
+<a href="0006-life-cycle-design-plm.html"><span>Previous</span>← Life cycle design and PLM</a>
+<a class="next" href="0008-pd-economics-cost-benefit.html"><span>Next</span>Product development economics →</a>
+</nav>
+</main>
+<script src="../../assets/learn.js"></script>
+</body>
+</html>

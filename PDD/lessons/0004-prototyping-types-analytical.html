@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prototyping and Analytical Prototypes · PDD Unit 4</title>
+<meta name="description" content="Prototypes: physical vs analytical, focused vs comprehensive, low vs high fidelity with use cases, horizontal and vertical prototypes, the four uses and five principles, and how simulation complements physical testing. End-sem 2025 Q4(a), Q4(b).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="../../assets/portal.css">
+<link rel="stylesheet" href="../assets/pdd.css">
+</head>
+<body data-course="pdd" data-lesson="0004">
+<header class="topbar">
+  <nav class="crumbs"><a href="../../index.html">Portal</a><span class="sep">/</span><a href="../index.html">PDD</a><span class="sep">/</span><span>Unit 4 · L4</span></nav>
+  <span class="spacer"></span>
+  <a class="pill" href="../reference/qna.html">Q&amp;A</a>
+</header>
+<main>
+<p class="kicker">Unit 4 · Lesson 4 · ~25 min</p>
+<h1>Prototyping: what to build, how real to make it, and when to simulate</h1>
+<p class="lede">A prototype is any approximation of the product along one or more dimensions of interest. That includes a foam block, a spreadsheet and a full pre-production car.</p>
+<div class="meta"><span class="chip exam">End-sem 2025 Q4(a) and Q4(b) · 5 + 5 marks</span><span class="chip">Ulrich Ch 14</span><span class="chip">CO4</span></div>
+
+<div class="callout key"><span class="label">Your win today</span>
+<p>Classify any prototype on the 2 × 2 map, differentiate low- and high-fidelity prototypes with two use cases each, and explain how simulation and physical testing work together.</p></div>
+
+<h2>Two dimensions of a prototype</h2>
+<p><strong>Physical prototypes</strong> are tangible artefacts built to approximate the product: looks-like models, proof-of-concept rigs, experimental hardware. <strong>Analytical prototypes</strong> represent the product in a non-tangible, usually mathematical or visual, way: simulations, equations in a spreadsheet, 3D CAD models (Ulrich, p.293).</p>
+<p><strong>Comprehensive prototypes</strong> implement most or all attributes of the product (a full-scale working version, e.g. a beta unit given to customers). <strong>Focused prototypes</strong> implement one or a few attributes, e.g. a foam "looks-like" model plus a separate "works-like" breadboard.</p>
+<figure><div class="sheet"><img src="../assets/diagrams/prototype-map.svg" alt="Two-by-two map: physical-focused (foam model, test rig), physical-comprehensive (alpha, beta prototypes), analytical-focused (FEA, CFD), analytical-comprehensive (full digital mock-up)."></div>
+<figcaption>Classifying prototypes (after Ulrich Exhibit 14-5, iRobot PackBot example).</figcaption></figure>
+
+<h2>Low fidelity vs high fidelity</h2>
+<p><strong>Fidelity</strong> = how closely the prototype resembles the final product in look, feel, material and function.</p>
+<div class="table-wrap"><table class="wide">
+<thead><tr><th>Basis</th><th>Low-fidelity prototype</th><th>High-fidelity prototype</th></tr></thead>
+<tbody>
+<tr><td>Medium</td><td>Unlike final: paper, cardboard, foam, clay, sticky notes</td><td>Final or near-final materials and processes</td></tr>
+<tr><td>Cost and time</td><td>Minutes to hours, almost free</td><td>Days to weeks, expensive</td></tr>
+<tr><td>Stage</td><td>Early concept exploration</td><td>Late validation, pre-production</td></tr>
+<tr><td>Changes</td><td>Easy; designers happily throw it away</td><td>Costly; teams resist changing it</td></tr>
+<tr><td>Feedback</td><td>Layout, flow, size, concept appeal</td><td>Performance, usability detail, reliability, approval</td></tr>
+<tr><td>Risk</td><td>May not reveal real-world problems</td><td>Users may think the product is finished</td></tr>
+<tr><td>Examples</td><td>Sketches, storyboards, card mock-ups, Wizard-of-Oz</td><td>3D-printed and painted hard model, alpha/beta units</td></tr>
+</tbody></table></div>
+<div class="vs">
+<div><h4>Two use cases: low fidelity</h4><ul>
+<li><strong>Cardboard mock-up of a kiosk or ATM</strong> to test reach, screen height and button layout with users in an afternoon.</li>
+<li><strong>Paper storyboard of an app or appliance UI</strong> to check the task sequence before any code or tooling.</li></ul></div>
+<div><h4>Two use cases: high fidelity</h4><ul>
+<li><strong>Beta prototypes of a car or drone</strong> for field testing, certification and crash or drop tests.</li>
+<li><strong>Painted 3D-printed hard model of a phone</strong> for executive approval, marketing photos and focus groups.</li></ul></div>
+</div>
+<figure><div class="sheet"><img src="../assets/diagrams/venn-fidelity.svg" alt="Venn diagram of low- and high-fidelity prototypes; both test with users, find problems and guide decisions."></div>
+<figcaption>Low vs high fidelity: different cost and stage, same purpose.</figcaption></figure>
+<p><strong>Horizontal vs vertical prototypes</strong> (compromises in the Prototyping handout): a <em>horizontal</em> prototype shows a wide range of functions with little detail; a <em>vertical</em> one gives full detail for only a few functions.</p>
+
+<h2>Why build prototypes: four uses</h2>
+<ol class="steps">
+<li><strong>Learning</strong>: "Will it work?" and "How well does it meet customer needs?"</li>
+<li><strong>Communication</strong>: with management, vendors, partners, customers; physical models are best.</li>
+<li><strong>Integration</strong>: make sure parts and subsystems work together; comprehensive prototypes are best.</li>
+<li><strong>Milestones</strong>: show the product has reached a level of functionality (alpha, beta) to pass a gate.</li>
+</ol>
+<h3>Five principles of prototyping (Ulrich, p.299–303)</h3>
+<ul>
+<li>Analytical prototypes are generally more <strong>flexible</strong> than physical ones.</li>
+<li>Physical prototypes are required to <strong>detect unanticipated phenomena</strong>.</li>
+<li>A prototype may <strong>reduce the risk of costly iterations</strong> (build one when a failed test late would be expensive).</li>
+<li>A prototype may <strong>expedite other development steps</strong>.</li>
+<li>A prototype may <strong>restructure task dependencies</strong>: a hand-built circuit board lets software testing start before production boards arrive, pulling a task off the critical path.</li>
+</ul>
+
+<h2>Analytical prototyping and simulation</h2>
+<p>An <strong>analytical prototype</strong> is a mathematical or computer model that predicts behaviour: FEA for stress and heat, CFD for flow, multibody dynamics for mechanisms, virtual crash tests, spreadsheet models of cost or performance. With CAE tools a 3D CAD model becomes an analytical prototype.</p>
+<div class="flow">
+<div><b>Analytical prototype</b>parametric model, FEA/CFD; sweep many design variables cheaply</div>
+<div><b>Narrow the feasible range</b>discard weak options, pick best parameters</div>
+<div><b>Physical prototype</b>build one or two candidates; test in the real environment</div>
+<div><b>Find surprises and measure</b>unmodelled effects: friction, vibration, assembly, user behaviour</div>
+<div class="back">Feed test data back to calibrate (validate) the model, then iterate</div>
+</div>
+<figure><div class="sheet"><img src="../assets/diagrams/venn-prototypes.svg" alt="Venn: physical prototypes are tangible and detect surprises; analytical prototypes are flexible and cheap; both approximate the product to learn, communicate and decide."></div>
+<figcaption>Physical vs analytical prototypes.</figcaption></figure>
+<p><strong>How simulation complements physical prototyping</strong>:</p>
+<ol>
+<li><strong>Speed and cost</strong>: hundreds of virtual variants for the cost of one physical part.</li>
+<li><strong>Flexibility</strong>: change a parameter (wall thickness, motor stall torque) and re-solve; the physical part would have to be rebuilt.</li>
+<li><strong>Insight</strong>: shows internal stresses and temperatures that sensors cannot reach.</li>
+<li><strong>Fewer physical builds</strong>: Boeing's 777 and 787 used a full digital mock-up to check interferences instead of a full-scale wooden model.</li>
+<li><strong>But</strong>: a model only predicts what it contains. Physical tests catch the unanticipated (PackBot gripper coatings that gripped well wore out fast) and validate the model.</li>
+</ol>
+
+<h2>Planning a prototype (four steps)</h2>
+<div class="flow row">
+<div><b>1. Define the purpose</b>learning, communication, integration, milestone?</div>
+<div><b>2. Set the level of approximation</b>physical or analytical; what can be left out</div>
+<div><b>3. Outline an experimental plan</b>variables, tests, analysis</div>
+<div><b>4. Schedule procurement, build and test</b>dates for parts, assembly, testing</div>
+</div>
+
+<h2>Practise</h2>
+<div class="recall" data-id="pdd-l4-r1">
+<p class="q"><span class="marks">5 marks</span>End-sem 2025 Q4(a): Differentiate low-fidelity and high-fidelity prototypes. Give two appropriate use cases for each.</p>
+<div class="model">
+<p><strong>Definition (1):</strong> fidelity = closeness to final product in look, feel, material, function.</p>
+<p><strong>Differences (2):</strong> 5–6 row table: medium, cost/time, stage, ease of change, type of feedback, risk. Venn sketch.</p>
+<p><strong>Use cases (2):</strong> low: cardboard kiosk mock-up for reach and layout; paper storyboard of UI. High: beta units for field and certification tests; painted hard model for approval and marketing.</p>
+</div></div>
+<div class="recall" data-id="pdd-l4-r2">
+<p class="q"><span class="marks">5 marks</span>End-sem 2025 Q4(b): Explain analytical prototyping and describe how simulation complements physical prototyping.</p>
+<div class="model">
+<p><strong>Analytical prototype (1.5):</strong> non-tangible mathematical/visual model (FEA, CFD, dynamics, spreadsheet, CAD); position on the 2 × 2 map.</p>
+<p><strong>Complement (2.5):</strong> flowchart: simulate many variants → narrow → build physical → test, catch unanticipated phenomena → calibrate model. Points: cheaper and faster, more flexible, internal insight, fewer physical builds (Boeing digital mock-up); physical still needed for surprises and validation.</p>
+<p><strong>Example (1):</strong> PackBot: FEA of side-plate impact, then physical drop tests; or car crash simulation then a few real crash tests.</p>
+</div></div>
+
+<h2>Quick check</h2>
+<div class="quiz">
+<p class="q">1. A foam block shaped like a new drill, used to test grip, is…</p>
+<ol class="opts"><li>Analytical and comprehensive</li>
+<li data-correct>Physical and focused</li>
+<li>Physical and comprehensive</li>
+<li>Analytical and focused</li>
+</ol>
+<p class="why">It is tangible and tests only one attribute (form and feel).</p>
+</div>
+<div class="quiz">
+<p class="q">2. Which can only a physical prototype do?</p>
+<ol class="opts"><li>Vary a parameter instantly</li>
+<li>Show internal stress fields</li>
+<li data-correct>Reveal unmodelled real phenomena</li>
+<li>Test hundreds of variants</li>
+</ol>
+<p class="why">An analytical model can never show what is not in its equations.</p>
+</div>
+<div data-scoreboard></div>
+
+<div class="source"><span class="label">Primary source</span>
+Ulrich &amp; Eppinger 6e, Ch 14 "Prototyping" (p.291–310); the "Prototyping" handout in your folder (low/high fidelity, horizontal/vertical).</div>
+<div class="ask"><strong>Ask your teacher:</strong> "Is a 3D-printed bracket high or low fidelity?" or "Give me a Wizard-of-Oz prototype example for a mechanical product".</div>
+
+<div class="done-box" data-done-slot></div>
+<nav class="pager">
+<a href="0003-industrial-design.html"><span>Previous</span>← Industrial design</a>
+<a class="next" href="0005-rapid-prototyping-cad.html"><span>Next</span>Rapid prototyping and CAD →</a>
+</nav>
+</main>
+<script src="../../assets/learn.js"></script>
+</body>
+</html>

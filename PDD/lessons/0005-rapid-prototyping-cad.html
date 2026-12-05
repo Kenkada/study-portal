@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rapid Prototyping and CAD · PDD Unit 4</title>
+<meta name="description" content="Rapid prototyping process chain and technologies (SLA, FDM, SLS, SLM, LOM), iterative design, and 3D CAD modelling: wireframe, surface and solid models, parametric feature-based modelling and the benefits of CAD. End-sem 2025 Q4(c).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="../../assets/portal.css">
+<link rel="stylesheet" href="../assets/pdd.css">
+</head>
+<body data-course="pdd" data-lesson="0005">
+<header class="topbar">
+  <nav class="crumbs"><a href="../../index.html">Portal</a><span class="sep">/</span><a href="../index.html">PDD</a><span class="sep">/</span><span>Unit 4 · L5</span></nav>
+  <span class="spacer"></span>
+  <a class="pill" href="../reference/qna.html">Q&amp;A</a>
+</header>
+<main>
+<p class="kicker">Unit 4 · Lesson 5 · ~22 min</p>
+<h1>Rapid prototyping, iterative design and 3D CAD</h1>
+<p class="lede">3D CAD gives one digital description of the product. Rapid prototyping turns that file into a part overnight. Together they make each design loop cheap enough to repeat many times.</p>
+<div class="meta"><span class="chip exam">End-sem 2025 Q4(c) option 1 · 5 marks</span><span class="chip">Ulrich Ch 14</span><span class="chip">CO4</span></div>
+
+<div class="callout key"><span class="label">Your win today</span>
+<p>Draw the RP process chain and the iterative design loop, name four RP processes, and write a 5-mark note on 3D CAD modelling.</p></div>
+
+<h2>Rapid prototyping (RP)</h2>
+<p><strong>Rapid prototyping</strong> is a group of additive ("3D printing") processes that build a physical part directly from a 3D CAD model, one cross-sectional layer at a time, by depositing material or by selectively solidifying a liquid or powder. The first commercial system, stereolithography, was introduced by 3D Systems in 1984 (Ulrich, p.304).</p>
+<div class="flow">
+<div class="start"><b>3D CAD solid model</b></div>
+<div><b>Convert to STL</b>surface approximated by triangles (tessellation)</div>
+<div><b>Orient and add supports</b>choose build direction, support overhangs</div>
+<div><b>Slice</b>software cuts the model into thin layers (≈0.05–0.3 mm)</div>
+<div><b>Build layer by layer</b>deposit, cure or sinter each layer</div>
+<div><b>Post-process</b>remove supports, clean, cure, sand, paint</div>
+<div class="end"><b>Prototype part</b>test, show, or use as a pattern for moulds</div>
+</div>
+<div class="table-wrap"><table class="wide">
+<thead><tr><th>Process</th><th>Raw material</th><th>How a layer forms</th><th>Typical use</th></tr></thead>
+<tbody>
+<tr><td>Stereolithography (SLA)</td><td>Liquid photopolymer</td><td>UV laser cures resin</td><td>Fine-detail, smooth appearance models</td></tr>
+<tr><td>Fused deposition modelling (FDM)</td><td>Thermoplastic filament (ABS, PLA)</td><td>Heated nozzle extrudes beads</td><td>Cheap functional parts, jigs, fixtures</td></tr>
+<tr><td>Selective laser sintering (SLS)</td><td>Polymer powder (nylon)</td><td>Laser sinters powder; unsintered powder supports</td><td>Snap fits, hinges, small batches</td></tr>
+<tr><td>Selective laser melting / DMLS</td><td>Metal powder</td><td>Laser fully melts powder</td><td>Metal brackets, implants, conformal-cooled tooling</td></tr>
+<tr><td>Laminated object manufacturing (LOM)</td><td>Paper or plastic sheets</td><td>Sheets glued and laser-cut</td><td>Large, cheap form models</td></tr>
+</tbody></table></div>
+<div class="vs">
+<div><h4>Advantages</h4><ul><li>Complex shapes with no tooling</li><li>Part in hours: cheap design iterations</li><li>Customised one-offs (implants, hearing aids)</li><li>Patterns for casting and moulds (rapid tooling)</li></ul></div>
+<div><h4>Limitations</h4><ul><li>Limited materials and strength; anisotropy</li><li>Stair-step surface finish, post-processing</li><li>Slow and costly for large quantities</li><li>Size limited by the build chamber</li></ul></div>
+</div>
+
+<h2>Iterative design</h2>
+<p><strong>Iterative design</strong> repeats a short cycle of design, prototype, test, analyse and refine until the design meets its specifications. Each loop reduces uncertainty; RP and CAD make each loop fast and cheap.</p>
+<figure><div class="sheet"><img src="../assets/diagrams/iterative-loop.svg" alt="Circular loop: design/CAD, build prototype, test with users, analyse results, refine design, repeat until specs are met."></div>
+<figcaption>The iterative design loop.</figcaption></figure>
+<ul>
+<li><strong>Benefits</strong>: finds problems early when they are cheap to fix; keeps users in the loop; lowers the risk of a costly late iteration (one of Ulrich's prototyping principles).</li>
+<li><strong>Risks</strong>: endless loops without a stopping rule; set exit criteria from the target specifications.</li>
+<li><strong>Application</strong>: James Dyson built thousands of prototypes of his cyclonic vacuum cleaner, changing one thing at a time, before the design worked.</li>
+</ul>
+
+<h2>3D modelling and CAD tools</h2>
+<p><strong>Computer-aided design (CAD)</strong> uses software to create, modify, analyse and document a design. 3D CAD represents the product as a collection of solid entities built from primitives (blocks, cylinders, holes) and features.</p>
+<figure><div class="sheet"><img src="../assets/diagrams/cad-types.svg" alt="The same block shown as a wireframe model, a surface model and a solid model."></div>
+<figcaption>Wireframe, surface and solid models.</figcaption></figure>
+<div class="table-wrap"><table>
+<thead><tr><th>Model</th><th>Stores</th><th>Good for</th><th>Weakness</th></tr></thead>
+<tbody>
+<tr><td>Wireframe</td><td>Edges and vertices</td><td>Quick layouts</td><td>Ambiguous; no surfaces or volume</td></tr>
+<tr><td>Surface</td><td>Outer skin (NURBS)</td><td>Car bodies, styling, ID control surfaces</td><td>No inside: no mass properties</td></tr>
+<tr><td>Solid</td><td>Complete volume (B-rep or CSG)</td><td>Mass properties, FEA, CAM, assemblies</td><td>Larger files, more computing</td></tr>
+</tbody></table></div>
+<h3>Parametric, feature-based modelling workflow</h3>
+<div class="flow row">
+<div><b>2D sketch</b>on a plane</div>
+<div><b>Constraints</b>dimensions, relations</div>
+<div><b>Features</b>extrude, revolve, hole, fillet</div>
+<div><b>Part (history tree)</b>edit a dimension, model updates</div>
+<div><b>Assembly</b>mates, interference check</div>
+<div><b>Drawings, CAE, CAM</b>from the same model</div>
+</div>
+<h3>Benefits of 3D CAD (Ulrich, p.303)</h3>
+<ol>
+<li>Easy visualisation of 3D form; photo-realistic renderings for appearance reviews.</li>
+<li>Automatic calculation of mass, volume, centre of gravity, inertia.</li>
+<li>One canonical description from which sections and fabrication drawings are generated.</li>
+<li>Serves as an analytical prototype through CAE: FEA, thermal, kinematics, virtual crash tests.</li>
+<li>Interference detection in assemblies: a <strong>digital mock-up</strong> can replace a full-scale physical model (Boeing 777, 787).</li>
+<li>Direct link to CAM (CNC toolpaths) and to RP (STL export).</li>
+</ol>
+<p><strong>Common tools</strong>: SolidWorks, CATIA, Siemens NX, PTC Creo, Autodesk Fusion and Inventor, plus open-source FreeCAD.</p>
+<p><strong>Limitations</strong>: software and training cost; models can look "finished" and hide unvalidated assumptions; file-format translation problems between tools.</p>
+
+<h2>Practise</h2>
+<div class="recall" data-id="pdd-l5-r1">
+<p class="q"><span class="marks">5 marks</span>End-sem 2025 Q4(c): Explain 3D CAD modelling.</p>
+<div class="model">
+<p><strong>Definition (1):</strong> software representation of the product as 3D solid entities built from primitives and features; one canonical description.</p>
+<p><strong>Types (1):</strong> wireframe, surface, solid (sketch the three cubes); solid via B-rep or CSG.</p>
+<p><strong>Workflow (1):</strong> sketch → constraints → features → part history tree → assembly → drawings/CAE/CAM (flowchart).</p>
+<p><strong>Benefits and applications (2):</strong> visualisation and rendering, mass properties, interference check/digital mock-up (Boeing 777), FEA and CFD as analytical prototype, CAM and 3D printing via STL; tools: SolidWorks, CATIA, Fusion.</p>
+</div></div>
+<div class="recall" data-id="pdd-l5-r2">
+<p class="q"><span class="marks">5 marks</span>Explain rapid prototyping and its role in iterative design.</p>
+<div class="model">
+<p>Definition (additive, layer by layer from CAD); process chain flowchart (CAD → STL → orient/support → slice → build → post-process); 3–4 processes in a table; iterative loop diagram; RP shortens each loop so more iterations fit in the schedule; applications: form/fit models, functional tests, casting patterns, custom implants; limitations.</p>
+</div></div>
+
+<h2>Quick check</h2>
+<div class="quiz">
+<p class="q">1. Which RP process uses a UV laser on liquid resin?</p>
+<ol class="opts"><li>FDM</li>
+<li>SLS</li>
+<li data-correct>SLA</li>
+<li>LOM</li>
+</ol>
+<p class="why">Stereolithography cures photopolymer resin with a UV laser.</p>
+</div>
+<div class="quiz">
+<p class="q">2. Which CAD model can compute the mass of a part?</p>
+<ol class="opts"><li data-correct>Solid</li>
+<li>Surface</li>
+<li>Wireframe</li>
+<li>Sketch</li>
+</ol>
+<p class="why">Only a solid model stores the enclosed volume.</p>
+</div>
+<div data-scoreboard></div>
+
+<div class="source"><span class="label">Primary source</span>
+Ulrich &amp; Eppinger 6e, Ch 14, "Prototyping Technologies: 3D CAD Modeling and Analysis; 3D Printing" (p.303–305).</div>
+<div class="ask"><strong>Ask your teacher:</strong> "What is the difference between B-rep and CSG?" or "Which RP process would you pick for a snap-fit enclosure?"</div>
+
+<div class="done-box" data-done-slot></div>
+<nav class="pager">
+<a href="0004-prototyping-types-analytical.html"><span>Previous</span>← Prototyping</a>
+<a class="next" href="0006-life-cycle-design-plm.html"><span>Next</span>Life cycle design and PLM →</a>
+</nav>
+</main>
+<script src="../../assets/learn.js"></script>
+</body>
+</html>

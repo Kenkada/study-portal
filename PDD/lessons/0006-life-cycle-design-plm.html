@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Life Cycle Design and PLM · PDD Unit 4</title>
+<meta name="description" content="The product life cycle curve and its five phases, life cycle design from raw material to end of life, and product life cycle management (PLM) systems: functions, change management, benefits and tools. End-sem 2025 Q4(c).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="../../assets/portal.css">
+<link rel="stylesheet" href="../assets/pdd.css">
+</head>
+<body data-course="pdd" data-lesson="0006">
+<header class="topbar">
+  <nav class="crumbs"><a href="../../index.html">Portal</a><span class="sep">/</span><a href="../index.html">PDD</a><span class="sep">/</span><span>Unit 4 · L6</span></nav>
+  <span class="spacer"></span>
+  <a class="pill" href="../reference/qna.html">Q&amp;A</a>
+</header>
+<main>
+<p class="kicker">Unit 4 · Lesson 6 · ~22 min</p>
+<h1>Life cycle design and product life cycle management</h1>
+<p class="lede">"Life cycle" means two things in this unit: the <em>market</em> life of a product (sales rise and fall) and its <em>physical</em> life (raw material to scrap). PLM software manages the data that ties both together.</p>
+<div class="meta"><span class="chip exam">End-sem 2025 Q4(c) option 2 · 5 marks</span><span class="chip">Komninos (2002), Ulrich Ch 12</span><span class="chip">CO4</span></div>
+
+<div class="callout key"><span class="label">Your win today</span>
+<p>Draw the PLC curve with its five phases, list design actions for each stage of the physical life, and write a 5-mark note on PLM systems.</p></div>
+
+<h2>The product life cycle (market view)</h2>
+<p>The <strong>product life cycle</strong> is the period from a product's first launch until its withdrawal, split into phases that show how sales and profit behave (Komninos, <em>Product Life Cycle Management</em>, 2002).</p>
+<figure><div class="sheet"><img src="../assets/diagrams/plc-curve.svg" alt="Product life cycle curve: development with zero sales and losses, introduction with slow sales, growth with rising sales and profit, maturity with peak sales, decline."></div>
+<figcaption>Product life cycle: sales (blue) and profit (red).</figcaption></figure>
+<div class="table-wrap"><table class="wide">
+<thead><tr><th>Phase</th><th>Sales and profit</th><th>What the firm does</th></tr></thead>
+<tbody>
+<tr><td>Development</td><td>Zero sales, negative cash</td><td>Idea → design → test market. "Spending with absolutely no return."</td></tr>
+<tr><td>Introduction</td><td>Slow sales, losses</td><td>Launch, heavy promotion, set up distribution; skimming or penetration pricing</td></tr>
+<tr><td>Growth</td><td>Sales rise fast, profit turns positive</td><td>Competitors enter; add features, widen distribution, scale production</td></tr>
+<tr><td>Maturity</td><td>Sales peak and flatten; profit peaks then falls</td><td>Price competition, cost reduction (DFM), variants, product refresh</td></tr>
+<tr><td>Decline</td><td>Sales and profit fall</td><td>Harvest, cut costs, reposition, or withdraw and replace</td></tr>
+</tbody></table></div>
+<p><strong>Example</strong>: film cameras declined as digital cameras grew; digital compacts in turn declined as phone cameras matured. Firms plan the next product so its growth starts as the current one matures; when the new product deliberately takes the old one's sales, that is <strong>cannibalisation</strong>.</p>
+
+<h2>Life cycle design (physical view)</h2>
+<p><strong>Life cycle design</strong> considers the product's whole physical life at the design stage, so that cost and environmental impact are reduced from raw material extraction to end of life. Ulrich's related chapter is <em>Design for Environment</em> (DFE).</p>
+<div class="flow">
+<div><b>1. Raw material extraction</b>choose recycled, renewable, non-toxic, fewer material types</div>
+<div><b>2. Manufacturing</b>DFM: less scrap and energy, fewer process steps</div>
+<div><b>3. Distribution</b>light, compact, stackable; minimal packaging</div>
+<div><b>4. Use</b>energy efficiency, durability, easy maintenance and upgrade</div>
+<div><b>5. End of life</b>design for disassembly; reuse, remanufacture, recycle, then safe disposal</div>
+<div class="back">Closed loop: recovered materials and parts go back to step 1 (circular economy)</div>
+</div>
+<ul>
+<li><strong>Tools</strong>: life cycle assessment (LCA, ISO 14040) measures impact per stage; <strong>life cycle costing</strong> adds purchase, operating, maintenance and disposal cost (see <a href="0008-pd-economics-cost-benefit.html">economics</a>).</li>
+<li><strong>Applications</strong>: Herman Miller's Mirra chair (Ulrich's DFE example) designed for disassembly and recyclable materials; snap-fit (no glue) electronics casings; remanufactured engines and toner cartridges.</li>
+</ul>
+
+<h2>Product life cycle management (PLM) systems</h2>
+<p><strong>PLM</strong> is the business approach, and the software that supports it, for managing all product information and processes across the product's life: concept, design, manufacture, service and retirement. It gives every department one "single source of truth" for product data.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>PLM function</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td>Product data management (PDM)</td><td>Secure vault for CAD files and documents; check-in/check-out, versions and revisions</td></tr>
+<tr><td>BOM management</td><td>Engineering BOM → manufacturing BOM; part numbers, variants</td></tr>
+<tr><td>Change management</td><td>Engineering change request (ECR) → order (ECO) workflow with approvals and traceability</td></tr>
+<tr><td>Workflow and collaboration</td><td>Routes tasks and approvals; shares data with suppliers and global teams</td></tr>
+<tr><td>Requirements and compliance</td><td>Links needs and specs to design; tracks RoHS, safety, certification</td></tr>
+<tr><td>Integration</td><td>Connects CAD/CAE, ERP (purchasing, inventory), MES (shop floor), CRM (service, feedback)</td></tr>
+</tbody></table></div>
+<h3>Engineering change process in a PLM system</h3>
+<div class="flow row">
+<div><b>Change request (ECR)</b>problem raised</div>
+<div><b>Impact analysis</b>parts, cost, stock, tooling</div>
+<div class="gate"><b>Change board approval</b></div>
+<div><b>Change order (ECO)</b>update CAD and BOM</div>
+<div><b>Release</b>new revision to ERP and plant</div>
+</div>
+<div class="vs">
+<div><h4>Benefits</h4><ul><li>Faster time to market; less rework from wrong revisions</li><li>Lower cost: part reuse, fewer duplicate parts</li><li>Quality and regulatory traceability</li><li>Global collaboration with suppliers</li><li>Field and service data feed the next design</li></ul></div>
+<div><h4>Challenges</h4><ul><li>High software and implementation cost</li><li>Data migration and clean-up</li><li>Training and change of work habits</li><li>Integration with existing ERP/CAD</li></ul></div>
+</div>
+<p><strong>Tools</strong>: Siemens Teamcenter, PTC Windchill, Dassault Systèmes ENOVIA/3DEXPERIENCE, SAP PLM, Autodesk Fusion Manage. <strong>Applications</strong>: automotive and aerospace OEMs managing thousands of part revisions across suppliers; medical device firms keeping the design history file for regulators.</p>
+
+<h2>Practise</h2>
+<div class="recall" data-id="pdd-l6-r1">
+<p class="q"><span class="marks">5 marks</span>End-sem 2025 Q4(c): Explain Product Life Cycle Management (PLM).</p>
+<div class="model">
+<p><strong>Definition (1):</strong> business approach + software managing all product data/processes from concept to retirement; single source of truth.</p>
+<p><strong>PLC link (1):</strong> sketch PLC curve: development, introduction, growth, maturity, decline; PLM supports each (design data early, change and service data later).</p>
+<p><strong>Functions (2):</strong> PDM vault, BOM, change management (ECR → ECO flowchart), workflow, requirements/compliance, integration with CAD/ERP/MES/CRM.</p>
+<p><strong>Benefits + tools (1):</strong> faster launch, fewer errors, traceability, reuse; Teamcenter, Windchill, 3DEXPERIENCE.</p>
+</div></div>
+<div class="recall" data-id="pdd-l6-r2">
+<p class="q"><span class="marks">5 marks</span>What is life cycle design? Explain the design considerations at each stage of a product's life.</p>
+<div class="model">
+<p>Definition; five-stage flowchart with the closed loop; one design action per stage (materials, DFM, packaging, efficiency/durability, design for disassembly/recycling); tools LCA and life cycle costing; example Mirra chair or remanufactured engines.</p>
+</div></div>
+
+<h2>Quick check</h2>
+<div class="quiz">
+<p class="q">1. In which phase does profit usually peak?</p>
+<ol class="opts"><li>Introduction</li>
+<li>Development</li>
+<li data-correct>Maturity</li>
+<li>Decline</li>
+</ol>
+<p class="why">Sales and profit peak in maturity, then fall as competition and substitutes grow.</p>
+</div>
+<div class="quiz">
+<p class="q">2. The PLM function that controls revisions through ECR and ECO is…</p>
+<ol class="opts"><li>BOM management</li>
+<li data-correct>Change management</li>
+<li>Requirements management</li>
+<li>Supplier collaboration</li>
+</ol>
+<p class="why">Engineering change management routes requests and orders through approval and releases a new revision.</p>
+</div>
+<div data-scoreboard></div>
+
+<div class="source"><span class="label">Primary source</span>
+I. Komninos, <em>Product Life Cycle Management</em>, URENIO, Aristotle University of Thessaloniki (2002), in your folder; Ulrich &amp; Eppinger 6e, Ch 12 "Design for Environment".</div>
+<div class="ask"><strong>Ask your teacher:</strong> "How is PLM different from ERP?" or "Explain offensive and defensive cannibalisation".</div>
+
+<div class="done-box" data-done-slot></div>
+<nav class="pager">
+<a href="0005-rapid-prototyping-cad.html"><span>Previous</span>← Rapid prototyping and CAD</a>
+<a class="next" href="0007-managing-projects.html"><span>Next</span>Managing projects →</a>
+</nav>
+</main>
+<script src="../../assets/learn.js"></script>
+</body>
+</html>

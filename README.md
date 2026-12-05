@@ -19,6 +19,11 @@ MD/                     MEMEC502 Mechanical Design
   lessons/              0001-…html, one lesson each (Units 1–4; Unit 5 planned)
   reference/            one formula and procedure sheet per unit
   assets/               the course's own stylesheet, lesson runtime, course map and fatigue widgets
+PDD/                    MEMEE503 Product Design and Development
+  index.html            course page: Units 3–5 lessons
+  lessons/              0001-….html, one diagram-first lesson each (Units 3–5)
+  reference/qna.html    Q&A bank for every syllabus topic, Units 1–5
+  assets/               pdd.css (flowcharts, comparisons) and diagrams/ SVGs
 ```
 
 Only the files above are published. The whitelist `.gitignore` keeps everything else in the folder (textbook PDFs, past papers, personal notes, other course material) off GitHub.

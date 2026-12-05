@@ -1,0 +1,66 @@
+/* PDD course components, loaded after ../../assets/portal.css.
+   .flow      vertical flowchart: each child div is one box, arrows drawn between boxes.
+              <div class="flow"><div><b>Step</b>text<span class="out">deliverable</span></div>...</div>
+              .flow > .back  dashed box for an iteration / feedback note
+              .flow > .gate  decision box (amber)
+   .flow.row  horizontal on wide screens (wraps, arrows point right), vertical on phones
+   .vs        two-column comparison card with a centre label (use for "differentiate" answers)
+   .marks-plan  small "how the 5 marks split" strip */
+
+:root { --accent: #1d5a8c; --accent-soft: #e2edf7; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --accent: #8cc2f0; --accent-soft: #172a3b; }
+}
+:root[data-theme="dark"] { --accent: #8cc2f0; --accent-soft: #172a3b; }
+
+/* ---------- flowchart ---------- */
+.flow { display: flex; flex-direction: column; align-items: center; margin: 1.2rem 0 1.6rem; font-family: var(--sans); font-size: .9rem; }
+.flow > div {
+  position: relative; width: 100%; max-width: 30rem; margin-bottom: 1.7rem; padding: .55rem .9rem;
+  border: 1.5px solid var(--accent); border-radius: 8px; background: var(--accent-soft); color: var(--ink); text-align: center; line-height: 1.4;
+}
+.flow > div:last-child { margin-bottom: 0; }
+.flow > div:not(:last-child)::after {
+  content: ""; position: absolute; left: 50%; bottom: -1.55rem; width: 2px; height: 1.15rem; background: var(--accent); transform: translateX(-50%);
+}
+.flow > div:not(:last-child)::before {
+  content: ""; position: absolute; left: 50%; bottom: -1.6rem; transform: translateX(-50%);
+  border: 6px solid transparent; border-top: 8px solid var(--accent); border-bottom: 0;
+}
+.flow > div b { display: block; font-weight: 700; }
+.flow > div .out { display: block; margin-top: .25rem; font-size: .78rem; color: var(--ink-2); }
+.flow > div .out::before { content: "Output: "; font-weight: 700; color: var(--good); }
+.flow > .back { border-style: dashed; background: transparent; color: var(--ink-2); font-size: .82rem; }
+.flow > .gate { border-color: var(--warn); background: var(--warn-soft); }
+.flow > .start, .flow > .end { border-radius: 999px; }
+
+@media (min-width: 760px) {
+  .flow.row { flex-direction: row; flex-wrap: wrap; justify-content: center; align-items: stretch; gap: 0; }
+  .flow.row > div { width: auto; flex: 1 1 8.5rem; max-width: 11rem; margin: 0 1.5rem .8rem 0; display: flex; flex-direction: column; justify-content: center; }
+  .flow.row > div:last-child { margin-right: 0; }
+  .flow.row > div:not(:last-child)::after { left: auto; right: -1.3rem; bottom: 50%; width: 1rem; height: 2px; transform: translateY(50%); }
+  .flow.row > div:not(:last-child)::before { left: auto; right: -1.5rem; bottom: 50%; transform: translateY(50%); border: 6px solid transparent; border-left: 8px solid var(--accent); border-right: 0; }
+}
+
+/* ---------- comparison card ---------- */
+.vs { display: grid; gap: .6rem; margin: 1rem 0; font-size: .93rem; }
+@media (min-width: 640px) { .vs { grid-template-columns: 1fr 1fr; } }
+.vs > div { border: 1px solid var(--rule); border-radius: var(--radius); padding: .7rem .9rem; background: var(--paper-2); }
+.vs > div h4 { margin: 0 0 .3rem; font-family: var(--sans); font-size: .9rem; color: var(--accent); }
+.vs > div ul { margin: 0; padding-left: 1.1rem; }
+
+/* ---------- answer plan ---------- */
+.marks-plan { display: flex; flex-wrap: wrap; gap: .35rem; margin: .6rem 0 1rem; font-family: var(--sans); font-size: .78rem; }
+.marks-plan span { border: 1px solid var(--rule); border-radius: 999px; padding: .15rem .6rem; background: var(--paper-2); }
+.marks-plan span b { color: var(--accent); }
+
+/* ---------- Q&A bank ---------- */
+.qa { border-top: 1px solid var(--rule); padding: .4rem 0; }
+.qa > summary { cursor: pointer; font-weight: 600; padding: .45rem 0; list-style: none; }
+.qa > summary::-webkit-details-marker { display: none; }
+.qa > summary::before { content: "Q"; display: inline-block; min-width: 1.6rem; color: var(--accent); font-family: var(--sans); font-weight: 700; }
+.qa[open] > summary { color: var(--accent); }
+.qa > div { padding: 0 0 .6rem 1.6rem; }
+.qa .tag { font-family: var(--sans); font-size: .7rem; font-weight: 700; color: var(--warn); background: var(--warn-soft); border-radius: 4px; padding: .05rem .35rem; margin-left: .3rem; vertical-align: middle; }
+.qa-tools { display: flex; gap: .5rem; flex-wrap: wrap; margin: .6rem 0 1rem; }
+@media print { .qa > div { display: block !important; } .qa-tools { display: none; } }

@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DFM and DFA · PDD Unit 3</title>
+<meta name="description" content="Design for manufacturing and assembly: the five-step DFM method, manufacturing cost elements, the DFA index, part integration and the rules that cut assembly time. End-sem 2025 Q3(a).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="../../assets/portal.css">
+<link rel="stylesheet" href="../assets/pdd.css">
+</head>
+<body data-course="pdd" data-lesson="0001">
+<header class="topbar">
+  <nav class="crumbs"><a href="../../index.html">Portal</a><span class="sep">/</span><a href="../index.html">PDD</a><span class="sep">/</span><span>Unit 3 · L1</span></nav>
+  <span class="spacer"></span>
+  <a class="pill" href="../reference/qna.html">Q&amp;A</a>
+</header>
+<main>
+<p class="kicker">Unit 3 · Lesson 1 · ~20 min</p>
+<h1>DFM and DFA: design the cost out before the factory sees it</h1>
+<p class="lede">Most of a product's cost is decided on the drawing board, long before anything is bought or machined. DFM attacks the cost of making the parts; DFA attacks the cost of putting them together.</p>
+<div class="meta"><span class="chip exam">End-sem 2025 Q3(a) · 5 marks</span><span class="chip">Ulrich Ch 13</span><span class="chip">CO3</span></div>
+
+<div class="callout key"><span class="label">Your win today</span>
+<p>Define DFM and DFA, draw the five-step DFM flowchart, compute a DFA index, and state two DFA rules with an example of each.</p></div>
+
+<h2>Definitions</h2>
+<p><strong>Design for Manufacturing (DFM)</strong> is a design method that lowers manufacturing cost while keeping, or improving, product quality, development time and development cost. It is the most common of the "design for X" (DFX) methods, because it attacks cost directly (Ulrich, p.257).</p>
+<p><strong>Design for Assembly (DFA)</strong> is the part of DFM that reduces the cost of <em>assembling</em> the product: fewer parts, and parts that are easy to grasp, orient and insert (Boothroyd and Dewhurst, quoted in Ulrich, p.270).</p>
+<p>Why it matters: the professor's slides stress that "a significant proportion of the final product cost is determined during the design stage". A complex shape forces CNC machining; many parts force many assembly operations; a tight tolerance forces extra inspection.</p>
+
+<figure><div class="sheet"><img src="../assets/diagrams/venn-dfm-dfa.svg" alt="Venn diagram: DFM covers component cost, process selection, standard parts and economic scale; DFA covers assembly time, self-aligning parts, z-axis insertion and no-tool assembly; both share fewer parts and lower total cost."></div>
+<figcaption>DFM vs DFA. DFA sits inside the wider DFM effort; both aim at fewer, simpler parts.</figcaption></figure>
+
+<h2>What makes up manufacturing cost</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Element</th><th>Includes</th><th>Example</th></tr></thead>
+<tbody>
+<tr><td><strong>Components</strong></td><td>Standard parts (bought) and custom parts (made in-house or by a supplier to our design)</td><td>Screws, motors; a moulded housing</td></tr>
+<tr><td><strong>Assembly</strong></td><td>Labour, assembly equipment and tooling</td><td>Line workers, screwdrivers, fixtures</td></tr>
+<tr><td><strong>Overhead</strong></td><td>Support costs (handling, QA, purchasing) and indirect allocations (rent, depreciation)</td><td>Inspection, factory electricity</td></tr>
+</tbody></table></div>
+<p class="small">Each element is either <strong>fixed</strong> (paid once: tooling, moulds) or <strong>variable</strong> (paid per unit: material, labour). Unit cost = (total fixed costs + total variable costs) ÷ number of units (Ulrich, p.260).</p>
+
+<h2>The DFM method: five steps and a loop</h2>
+<div class="flow">
+<div class="start"><b>Proposed design</b>concept, sketches, bill of materials</div>
+<div><b>1. Estimate the manufacturing costs</b>components + assembly + overhead</div>
+<div><b>2. Reduce the costs of components</b>respect process limits, remove processing steps, pick the right economic scale, standardise parts, use black-box suppliers</div>
+<div><b>3. Reduce the costs of assembly</b>integrate parts, maximise ease of assembly (DFA), consider customer assembly</div>
+<div><b>4. Reduce the costs of supporting production</b>minimise systemic complexity, error-proof (poka-yoke)</div>
+<div><b>5. Consider the impact on other factors</b>development time, development cost, quality, external factors (reuse, life-cycle cost)</div>
+<div class="gate"><b>Recompute costs: good enough?</b>No → loop back to step 1 · Yes → acceptable design</div>
+</div>
+<p class="small">After Ulrich Exhibit 13-2. DFM runs through the whole development process, from concept selection to detail design, and needs a cross-functional team: designers, manufacturing engineers, cost accountants, production staff.</p>
+
+<h2>DFA: keep score with the DFA index</h2>
+<div class="formula">DFA index = (theoretical minimum number of parts × 3 s) ÷ (estimated total assembly time)</div>
+<p>3 s is the time to handle and insert one ideal part, as easy as dropping a ball into a hole with clearance. A part is <strong>theoretically necessary</strong> only if one of three answers is "yes":</p>
+<ol>
+<li>Does it <strong>move</strong> relative to the rest of the assembly?</li>
+<li>Must it be a <strong>different material</strong> for fundamental physical reasons?</li>
+<li>Must it be <strong>separate</strong> for assembly access, replacement or repair?</li>
+</ol>
+<p>Every other part is a candidate for <strong>integration</strong>: merge it into a neighbour. A moulded or stamped part can carry extra features (snap hooks, bosses, ribs) at almost no extra cost, needs no assembly, and holds the critical geometry more accurately than an assembled stack.</p>
+
+<div class="numeric" data-answer="0.2" data-tol="0.02">
+<p class="q">A remote-control housing has 12 parts and takes 60 s to assemble. Only 4 parts pass the three questions. What is its DFA index (as a fraction)?</p>
+<div class="solution"><p>Index = (4 × 3 s) ÷ 60 s = 12 ÷ 60 = <strong>0.20</strong> (20 %). Eight parts are candidates for integration, for example screws replaced by snap fits moulded into the case halves.</p></div>
+</div>
+
+<h2>Rules that cut assembly time</h2>
+<p>Two products with the same number of parts can differ in assembly time by a factor of two or three, because grasping, orienting and inserting depend on part shape (Ulrich, p.271). The ideal part:</p>
+<ol class="steps">
+<li><strong>Is inserted from the top (z-axis assembly).</strong> Gravity holds it, the assembly never has to be turned over, and the worker can see the location. <em>Example: stacking a PCB, then a cover, onto a base.</em></li>
+<li><strong>Is self-aligning.</strong> Chamfers and lead-ins guide it home without fine hand control. <em>Example: tapered pin, conical hole entry.</em></li>
+<li><strong>Needs no orientation.</strong> A sphere needs none; a capped, keyed cylinder needs three. Make parts symmetric, or obviously asymmetric.</li>
+<li><strong>Needs only one hand.</strong> Small, light parts beat two-handed parts, which beat parts needing a hoist.</li>
+<li><strong>Needs no tools.</strong> Snap rings, springs and cotter pins slow the line.</li>
+<li><strong>Goes in with one linear motion.</strong> Pushing a pin beats driving a screw. <em>Example: snap-fit battery cover.</em></li>
+<li><strong>Is secured on insertion.</strong> No later tightening or curing step, so the sub-assembly is stable at once.</li>
+</ol>
+<p>Also: <strong>minimise part count</strong> (the single biggest lever), <strong>standardise fasteners</strong>, and <strong>error-proof</strong> look-alike parts: either remove the small difference or exaggerate it, as on the left and right reel locks of a videocassette (Ulrich, p.273–274).</p>
+
+<figure><div class="sheet"><img src="../assets/diagrams/fish-assembly.svg" alt="Fishbone diagram: causes of high assembly time and cost grouped as part count, handling, insertion, securing, variety and access."></div>
+<figcaption>Cause-and-effect (fishbone) diagram for high assembly cost. Each bone is a DFA rule turned inside out.</figcaption></figure>
+
+<h2>Applications</h2>
+<ul>
+<li><strong>Automotive intake manifold</strong> (Ulrich's chapter example): a machined cast part replaced by injection-moulded pieces, with the EGR and vacuum ports moulded in as "push in and turn" features, removing several threaded fasteners.</li>
+<li><strong>Consumer electronics</strong>: snap-fit housings, one-screw or screwless laptop and printer covers.</li>
+<li><strong>Flat-pack furniture</strong>: designed for <em>customer assembly</em>, with one tool and self-locating dowels.</li>
+<li><strong>Your CD-player DFMA lab</strong> (Exp 10): count parts, apply the three questions, compute the index before and after redesign.</li>
+</ul>
+
+<h2>Practise</h2>
+<div class="recall" data-id="pdd-l1-r1">
+<p class="q"><span class="marks">5 marks</span>End-sem 2025 Q3(a): Explain Design for Manufacturing (DFM) and Design for Assembly (DFA). Describe two rules for DFA that reduce assembly time.</p>
+<div class="model">
+<p><strong>DFM (1.5):</strong> method to reduce manufacturing cost (components + assembly + overhead) without hurting quality; done early by a cross-functional team; five steps: estimate cost → reduce component cost → reduce assembly cost → reduce support cost → check impact on other factors → recompute (draw the flowchart).</p>
+<p><strong>DFA (1.5):</strong> reduces assembly cost by cutting part count and easing handling/insertion; measured by DFA index = (N<sub>min</sub> × 3 s)/total assembly time; N<sub>min</sub> from the three questions (moves? different material? must be separate?).</p>
+<p><strong>Two rules (2):</strong> (i) <em>z-axis, top-down insertion</em>: gravity locates the part, no re-orientation (e.g. stacked PCB and cover); (ii) <em>single linear motion, secured on insertion</em>: snap fit instead of screw (e.g. remote battery cover). Draw the fishbone or a before/after sketch for full marks.</p>
+</div></div>
+
+<h2>Quick check</h2>
+<div class="quiz">
+<p class="q">1. Which part must stay separate under the DFA questions?</p>
+<ol class="opts"><li>A cover screw holding two halves</li>
+<li data-correct>A rubber seal between metal parts</li>
+<li>A bracket bolted to a frame</li>
+<li>A spacer washer under a nut</li>
+</ol>
+<p class="why">Rubber must be a different material from the metal for physical reasons (question 2). The others are integration candidates.</p>
+</div>
+<div class="quiz">
+<p class="q">2. The DFA index of an ideal design approaches…</p>
+<ol class="opts"><li>Zero</li>
+<li>Three</li>
+<li>Ten</li>
+<li data-correct>One</li>
+</ol>
+<p class="why">When every part is necessary and each takes the ideal 3 s, numerator equals denominator.</p>
+</div>
+<div class="quiz">
+<p class="q">3. DFM step 4, "reduce the costs of supporting production", mainly works by…</p>
+<ol class="opts"><li data-correct>cutting complexity and error-proofing confusable parts</li>
+<li>buying cheaper raw material in bulk</li>
+<li>adding more inspection stations after assembly</li>
+<li>raising the selling price of products</li>
+</ol>
+<p class="why">Fewer part numbers, vendors and processes, plus poka-yoke, cut handling, inventory and QA overhead.</p>
+</div>
+<div data-scoreboard></div>
+
+<div class="source"><span class="label">Primary source</span>
+Ulrich &amp; Eppinger, <em>Product Design and Development</em> 6e, Ch 13 "Design for Manufacturing" (p.255–289); DFA rules p.270–272.</div>
+<div class="ask"><strong>Ask your teacher:</strong> "Walk me through the DFA index for my CD-player lab" or "When is part integration a bad idea?"</div>
+
+<div class="done-box" data-done-slot></div>
+<nav class="pager">
+<a href="../index.html"><span>Back</span>← Course page</a>
+<a class="next" href="0002-robust-design-taguchi.html"><span>Next</span>Robust design and Taguchi loss →</a>
+</nav>
+</main>
+<script src="../../assets/learn.js"></script>
+</body>
+</html>
